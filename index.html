@@ -1,0 +1,2902 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bài tập cuối chương II — Toán 12 (KNTT)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['$', '$'], ['\\(', '\\)']],
+        displayMath: [['$$', '$$'], ['\\[', '\\]']],
+        processEscapes: true
+      },
+      options: {
+        skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']
+      },
+      startup: {
+        pageReady: () => MathJax.startup.defaultPageReady().catch(() => {})
+      }
+    };
+  </script>
+  <script id="MathJax-script" async="" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js" crossorigin="anonymous" onerror="document.getElementById('mjNotice').style.display='block'"></script>
+  <style>
+    /* =====================================================================
+       BỘ KHUNG MẪU v2 (PRO LMS + SGK KNTT TOÁN 12 – MẶC ĐỊNH SÁNG)
+       ===================================================================== */
+    :root {
+      --bg-950: #f1f5f9;
+      --bg-900: #e2e8f0;
+      --bg-850: #ffffff;
+      --bg-800: #f8fafc;
+      --bg-700: #e2e8f0;
+      --sky-300: #0369a1;
+      --sky-400: #0284c7;
+      --sky-500: #0ea5e9;
+      --sky-600: #0369a1;
+      --teal-600: #0d9488;
+      --orange-600: #ea580c;
+      --orange-bg: #fff7ed;
+      --orange-bd: #fdba74;
+      --gold-600: #b45309;
+      --gold-bg: #fefce8;
+      --gold-bd: #fde047;
+      --kn-blue-bg: #f0f9ff;
+      --kn-blue-bd: #7dd3fc;
+      --emerald-300: #047857;
+      --emerald-400: #059669;
+      --emerald-bg: #ecfdf5;
+      --emerald-bd: #6ee7b7;
+      --violet-600: #6d28d9;
+      --violet-bg: #f5f3ff;
+      --violet-bd: #c4b5fd;
+      --rose-300: #be123c;
+      --rose-400: #e11d48;
+      --rose-bg: #fff1f2;
+      --rose-bd: #fda4af;
+      --text-main: #1e293b;
+      --text-sub: #475569;
+      --text-muted: #64748b;
+      --border-soft: rgba(15, 23, 42, 0.09);
+      --border-sky: rgba(3, 105, 161, 0.2);
+      --card-bg: #ffffff;
+      --card-shadow: 0 2px 12px rgba(15, 23, 42, 0.05);
+      --topbar-bg: rgba(255, 255, 255, 0.92);
+      --sidebar-bg: #ffffff;
+      --sidebar-hover: #f1f5f9;
+      --sidebar-active: #e0f2fe;
+      --surface-inset: #f8fbff;
+      --heading-ink: #0f172a;
+      --badge-bg: #e0f2fe;
+      --badge-ink: #0369a1;
+      --badge-alt-bg: #ccfbf1;
+      --badge-alt-ink: #0f766e;
+      --sidebar-w: 284px;
+    }
+
+    body.dark-theme {
+      --bg-950: #060a14;
+      --bg-900: #0b1120;
+      --bg-850: #0f172a;
+      --bg-800: #131c31;
+      --bg-700: #1e293b;
+      --sky-300: #7dd3fc;
+      --sky-400: #38bdf8;
+      --sky-500: #0ea5e9;
+      --sky-600: #0284c7;
+      --teal-600: #14b8a6;
+      --orange-600: #fb923c;
+      --orange-bg: rgba(234, 88, 12, 0.13);
+      --orange-bd: rgba(251, 146, 60, 0.35);
+      --gold-600: #fcd34d;
+      --gold-bg: rgba(234, 179, 8, 0.12);
+      --gold-bd: rgba(250, 204, 21, 0.32);
+      --kn-blue-bg: rgba(14, 165, 233, 0.13);
+      --kn-blue-bd: rgba(56, 189, 248, 0.32);
+      --emerald-300: #6ee7b7;
+      --emerald-400: #34d399;
+      --emerald-bg: rgba(16, 185, 129, 0.13);
+      --emerald-bd: rgba(52, 211, 153, 0.32);
+      --violet-600: #c4b5fd;
+      --violet-bg: rgba(124, 58, 237, 0.15);
+      --violet-bd: rgba(167, 139, 250, 0.35);
+      --rose-300: #fda4af;
+      --rose-400: #fb7185;
+      --rose-bg: rgba(225, 29, 72, 0.13);
+      --rose-bd: rgba(251, 113, 133, 0.35);
+      --text-main: #e2e8f0;
+      --text-sub: #cbd5e1;
+      --text-muted: #94a3b8;
+      --border-soft: rgba(148, 163, 184, 0.14);
+      --border-sky: rgba(56, 189, 248, 0.22);
+      --card-bg: #0f172a;
+      --card-shadow: 0 6px 24px rgba(0, 0, 0, 0.42);
+      --topbar-bg: rgba(11, 17, 32, 0.9);
+      --sidebar-bg: #0b1120;
+      --sidebar-hover: rgba(30, 41, 59, 0.72);
+      --sidebar-active: rgba(14, 165, 233, 0.18);
+      --surface-inset: #090f1d;
+      --heading-ink: #f8fafc;
+      --badge-bg: rgba(14, 165, 233, 0.16);
+      --badge-ink: #7dd3fc;
+      --badge-alt-bg: rgba(20, 184, 166, 0.16);
+      --badge-alt-ink: #5eead4;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      background-color: var(--bg-950);
+      color: var(--text-main);
+      font-family: "Segoe UI", Roboto, "Noto Sans", Arial, sans-serif;
+      line-height: 1.58;
+      min-height: 100vh;
+      overflow-x: hidden;
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+    mjx-container { max-width: 100%; overflow-x: auto; overflow-y: hidden; }
+    .hidden { display: none !important; }
+
+    /* =====================================================================
+       APP SHELL: PRO LMS LEFT SIDEBAR + WORKSPACE
+       ===================================================================== */
+    .app-shell {
+      display: flex;
+      min-height: 100vh;
+      width: 100%;
+    }
+
+    .lms-sidebar {
+      width: var(--sidebar-w);
+      flex-shrink: 0;
+      position: sticky;
+      top: 0;
+      height: 100vh;
+      background: var(--sidebar-bg);
+      border-right: 1px solid var(--border-soft);
+      display: flex;
+      flex-direction: column;
+      z-index: 50;
+      transition: width 0.22s ease, transform 0.24s ease;
+    }
+    body.sidebar-collapsed .lms-sidebar {
+      width: 74px;
+    }
+
+    .sb-top {
+      padding: 14px 14px 12px;
+      border-bottom: 1px solid var(--border-soft);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .sb-brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
+    }
+    .brand-badge {
+      width: 38px; height: 38px;
+      border-radius: 11px;
+      background: linear-gradient(135deg, #0284c7, #0d9488);
+      display: flex; align-items: center; justify-content: center;
+      font-weight: 800; font-size: 14px; color: #fff;
+      box-shadow: 0 4px 12px rgba(2, 132, 199, 0.28);
+      flex-shrink: 0;
+    }
+    .sb-brand-txt { min-width: 0; }
+    .sb-brand-title {
+      font-size: 13.5px; font-weight: 800; color: var(--heading-ink);
+      white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+    }
+    .sb-brand-sub {
+      font-size: 11px; color: var(--text-muted);
+      white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+    }
+    .sb-collapse-btn {
+      width: 30px; height: 30px; border-radius: 8px; border: 1px solid var(--border-soft);
+      background: var(--bg-800); color: var(--text-sub);
+      display: flex; align-items: center; justify-content: center;
+      cursor: pointer; font-size: 13px; flex-shrink: 0;
+      transition: all 0.15s ease;
+    }
+    .sb-collapse-btn:hover { border-color: var(--sky-400); color: var(--sky-400); }
+
+    body.sidebar-collapsed .sb-brand-txt,
+    body.sidebar-collapsed .sb-progress-card,
+    body.sidebar-collapsed .sb-group-title,
+    body.sidebar-collapsed .sb-nav-label,
+    body.sidebar-collapsed .sb-nav-meta,
+    body.sidebar-collapsed .sb-foot-full { display: none; }
+    body.sidebar-collapsed .sb-top { justify-content: center; padding: 14px 8px; flex-direction: column; gap: 8px; }
+    body.sidebar-collapsed .sb-nav-btn { justify-content: center; padding: 10px 0; }
+    body.sidebar-collapsed .sb-nav-btn::before { left: 2px; }
+    body.sidebar-collapsed .sb-foot-mini { display: flex; }
+
+    /* Progress card inside sidebar */
+    .sb-progress-card {
+      margin: 12px 12px 6px;
+      padding: 12px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, var(--kn-blue-bg), var(--surface-inset));
+      border: 1px solid var(--kn-blue-bd);
+    }
+    .sb-prog-head {
+      display: flex; align-items: center; justify-content: space-between;
+      font-size: 11.5px; font-weight: 700; color: var(--sky-300); margin-bottom: 6px;
+    }
+    .sb-prog-track {
+      height: 7px; border-radius: 999px; background: var(--bg-900); overflow: hidden;
+    }
+    .sb-prog-fill {
+      height: 100%; width: 0%;
+      background: linear-gradient(90deg, #0284c7, #0d9488);
+      border-radius: 999px;
+      transition: width 0.35s ease;
+    }
+    .sb-stats-row {
+      display: flex; gap: 6px; margin-top: 9px;
+    }
+    .sb-stat-pill {
+      flex: 1; padding: 4px 7px; border-radius: 8px;
+      background: var(--card-bg); border: 1px solid var(--border-soft);
+      font-size: 11px; font-weight: 700; color: var(--text-sub);
+      display: flex; align-items: center; justify-content: center; gap: 4px;
+      white-space: nowrap;
+    }
+
+    /* Sidebar navigation scroll area */
+    .sb-scroll {
+      flex: 1;
+      overflow-y: auto;
+      padding: 6px 10px 12px;
+    }
+    .sb-group-title {
+      font-size: 10.5px; font-weight: 800; letter-spacing: 0.07em;
+      text-transform: uppercase; color: var(--text-muted);
+      padding: 12px 10px 5px;
+    }
+    .sb-nav-btn {
+      position: relative;
+      width: 100%;
+      border: 0;
+      background: transparent;
+      color: var(--text-sub);
+      font: inherit;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 9px 10px 9px 12px;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      cursor: pointer;
+      text-align: left;
+      margin-bottom: 2px;
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+    .sb-nav-btn:hover {
+      background: var(--sidebar-hover);
+      color: var(--heading-ink);
+    }
+    .sb-nav-btn.active {
+      background: var(--sidebar-active);
+      color: var(--sky-300);
+      font-weight: 700;
+    }
+    .sb-nav-btn.active::before {
+      content: "";
+      position: absolute;
+      left: 0; top: 7px; bottom: 7px;
+      width: 3.5px;
+      border-radius: 0 4px 4px 0;
+      background: var(--sky-500);
+    }
+    .sb-nav-ico {
+      font-size: 15px; width: 20px; text-align: center; flex-shrink: 0;
+    }
+    .sb-nav-label {
+      flex: 1; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+    }
+    .sb-nav-meta {
+      display: flex; align-items: center; gap: 4px; flex-shrink: 0;
+    }
+    .sb-chip {
+      font-size: 10.5px; font-weight: 700; padding: 1.5px 6px; border-radius: 999px;
+      background: var(--bg-900); color: var(--text-sub);
+    }
+    .sb-chip.done {
+      background: var(--emerald-bg); color: var(--emerald-300); border: 1px solid var(--emerald-bd);
+    }
+    .sb-check {
+      width: 18px; height: 18px; border-radius: 50%;
+      display: inline-flex; align-items: center; justify-content: center;
+      font-size: 10.5px; font-weight: 900;
+      background: var(--emerald-400); color: #fff;
+    }
+
+    /* Sidebar footer utilities */
+    .sb-footer {
+      border-top: 1px solid var(--border-soft);
+      padding: 10px 12px 12px;
+      background: var(--sidebar-bg);
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+    .sb-util-row {
+      display: flex; gap: 6px;
+    }
+    .pill-group {
+      flex: 1; display: flex; align-items: center; gap: 2px;
+      background: var(--bg-800); padding: 3px; border-radius: 9px;
+      border: 1px solid var(--border-soft);
+    }
+    .pill-group button {
+      flex: 1; border: 0; border-radius: 7px; padding: 5px 6px;
+      font: inherit; font-size: 11.5px; font-weight: 700;
+      cursor: pointer; background: transparent; color: var(--text-muted);
+      transition: all 0.15s ease;
+    }
+    .pill-group button.active { background: var(--sky-600); color: #fff; }
+    .sb-foot-mini {
+      display: none; flex-direction: column; align-items: center; gap: 6px;
+    }
+    .sb-mini-btn {
+      width: 40px; height: 36px; border-radius: 9px;
+      border: 1px solid var(--border-soft); background: var(--bg-800);
+      color: var(--text-main); cursor: pointer; font-size: 15px;
+      display: flex; align-items: center; justify-content: center;
+    }
+    .sb-mini-btn:hover { border-color: var(--sky-400); }
+
+    /* Mobile backdrop */
+    .sidebar-backdrop {
+      position: fixed; inset: 0; background: rgba(15, 23, 42, 0.55);
+      backdrop-filter: blur(2px); z-index: 45;
+    }
+
+    /* =====================================================================
+       MAIN WORKSPACE + SLIM TOPBAR
+       ===================================================================== */
+    .workspace {
+      flex: 1;
+      min-width: 0;
+      display: flex;
+      flex-direction: column;
+    }
+    .main-topbar {
+      position: sticky;
+      top: 0;
+      z-index: 35;
+      height: 58px;
+      background: var(--topbar-bg);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border-soft);
+      padding: 0 22px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .topbar-left {
+      display: flex; align-items: center; gap: 10px; min-width: 0;
+    }
+    .mobile-menu-btn {
+      display: none;
+      width: 36px; height: 36px; border-radius: 9px;
+      border: 1px solid var(--border-soft); background: var(--card-bg);
+      color: var(--heading-ink); font-size: 17px; cursor: pointer;
+      align-items: center; justify-content: center; flex-shrink: 0;
+    }
+    .breadcrumb {
+      display: flex; align-items: center; gap: 7px;
+      font-size: 13px; color: var(--text-muted);
+      white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+    }
+    .breadcrumb b { color: var(--heading-ink); font-weight: 700; }
+    .topbar-right {
+      display: flex; align-items: center; gap: 8px; flex-shrink: 0;
+    }
+
+    .main-content {
+      flex: 1;
+      width: 100%;
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 20px 24px 44px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    /* Common buttons & cards */
+    .glass-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border-soft);
+      box-shadow: var(--card-shadow);
+      border-radius: 16px;
+    }
+    .btn {
+      border: 0; border-radius: 10px; padding: 8px 14px;
+      font: inherit; font-size: 13px; font-weight: 600; cursor: pointer;
+      transition: all 0.16s ease;
+      display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+    }
+    .btn:focus-visible, input:focus-visible, select:focus-visible {
+      outline: 2px solid var(--sky-400); outline-offset: 2px;
+    }
+    .btn-sm { padding: 6px 11px; font-size: 12px; border-radius: 8px; }
+    .btn-primary { background: var(--sky-600); color: #fff; }
+    .btn-primary:hover { filter: brightness(1.06); }
+    .btn-grad { background: linear-gradient(90deg, #0284c7, #0d9488); color: #fff; }
+    .btn-grad:hover { filter: brightness(1.06); }
+    .btn-dark { background: var(--bg-800); color: var(--text-sub); border: 1px solid var(--border-soft); }
+    .btn-dark:hover { color: var(--heading-ink); border-color: var(--sky-400); }
+    .btn-soft { background: var(--kn-blue-bg); color: var(--sky-300); border: 1px solid var(--kn-blue-bd); }
+    .btn-soft:hover { filter: brightness(0.97); }
+    .btn-pdf { background: linear-gradient(90deg, #059669, #0284c7); color: #fff; }
+    .btn-danger-soft { background: var(--rose-bg); color: var(--rose-300); border: 1px solid var(--rose-bd); }
+
+    #mjNotice, #ttsNotice {
+      display: none; padding: 9px 14px; border-radius: 10px;
+      background: var(--orange-bg); border: 1px solid var(--orange-bd);
+      color: var(--orange-600); font-size: 13px;
+    }
+
+    .lesson-hero {
+      padding: 18px 22px;
+      border-top: 4px solid var(--sky-600);
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px;
+    }
+    .badges { display: flex; flex-wrap: wrap; gap: 7px; margin-bottom: 6px; }
+    .badge {
+      padding: 3px 10px; border-radius: 999px; font-size: 11.5px; font-weight: 700;
+      background: var(--badge-bg); color: var(--badge-ink); border: 1px solid var(--kn-blue-bd);
+    }
+    .badge-alt { background: var(--badge-alt-bg); color: var(--badge-alt-ink); border-color: var(--emerald-bd); }
+    .lesson-h1 { font-size: 21px; font-weight: 800; color: var(--heading-ink); }
+    .lesson-goal { font-size: 13.5px; color: var(--text-sub); margin-top: 4px; }
+
+    .view-stack { display: flex; flex-direction: column; gap: 14px; }
+
+    /* =====================================================================
+       VIEW 1: VIDEO BÀI GIẢNG YOUTUBE (CHUẨN XUẤT SITE)
+       ===================================================================== */
+    .video-card { padding: 18px 20px; display: flex; flex-direction: column; gap: 14px; }
+    .video-grid { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(260px, 1fr); gap: 16px; align-items: start; }
+    .video-stage {
+      position: relative; width: 100%; aspect-ratio: 16 / 9;
+      border-radius: 14px; overflow: hidden;
+      background: linear-gradient(135deg, #0f172a, #1e293b);
+      border: 1.5px solid var(--border-sky);
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      color: #f8fafc; text-align: center; padding: 20px;
+    }
+    .video-stage iframe {
+      position: absolute; inset: 0; width: 100%; height: 100%; border: 0;
+    }
+    .video-placeholder-ico {
+      width: 62px; height: 62px; border-radius: 50%;
+      background: rgba(239, 68, 68, 0.9); color: #fff;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 24px; margin-bottom: 12px;
+      box-shadow: 0 10px 25px rgba(239, 68, 68, 0.35);
+    }
+    .video-url-bar {
+      display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; width: 100%; max-width: 460px;
+    }
+    .video-url-input {
+      flex: 1; min-width: 200px; padding: 8px 12px; border-radius: 9px;
+      border: 1px solid rgba(148, 163, 184, 0.4); background: rgba(15, 23, 42, 0.75);
+      color: #fff; font: inherit; font-size: 13px;
+    }
+    .chapter-panel {
+      background: var(--surface-inset); border: 1px solid var(--border-soft);
+      border-radius: 13px; padding: 12px; display: flex; flex-direction: column; gap: 7px;
+    }
+    .chapter-btn {
+      width: 100%; text-align: left; padding: 8px 10px; border-radius: 9px;
+      border: 1px solid var(--border-soft); background: var(--card-bg);
+      color: var(--text-main); font: inherit; font-size: 12.5px; font-weight: 600;
+      cursor: pointer; transition: all 0.15s ease;
+    }
+    .chapter-btn:hover { border-color: var(--sky-400); color: var(--sky-300); }
+    .chapter-btn.active { background: var(--kn-blue-bg); border-color: var(--sky-500); color: var(--sky-300); font-weight: 700; }
+
+    /* =====================================================================
+       SGK & THEORY + BẪY THI THPT
+       ===================================================================== */
+    .sgk-card { padding: 18px 20px; display: flex; flex-direction: column; gap: 12px; }
+    .sgk-step-head { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+    .sgk-pill { padding: 4px 10px; border-radius: 8px; font-size: 11px; font-weight: 800; text-transform: uppercase; }
+    .pill-warm { background: var(--orange-bg); color: var(--orange-600); border: 1px solid var(--orange-bd); }
+    .pill-sec { background: var(--kn-blue-bg); color: var(--sky-300); border: 1px solid var(--kn-blue-bd); }
+    .pill-trap { background: var(--rose-bg); color: var(--rose-300); border: 1px solid var(--rose-bd); }
+
+    .sgk-box { border-radius: 12px; padding: 14px 16px; font-size: 14px; line-height: 1.68; background: var(--surface-inset); border: 1px solid var(--border-soft); }
+    .sgk-box.warm-box { background: var(--orange-bg); border: 1px solid var(--orange-bd); border-left: 5px solid var(--orange-600); }
+    .sgk-box.key-rule { background: var(--kn-blue-bg); border: 1.5px solid var(--kn-blue-bd); border-left: 5px solid var(--sky-600); }
+    .sgk-box.note-box { background: var(--violet-bg); border: 1px solid var(--violet-bd); border-left: 5px solid var(--violet-600); }
+    .sgk-box.prac-box { background: var(--emerald-bg); border: 1px solid var(--emerald-bd); border-left: 5px solid var(--emerald-400); }
+    .sgk-box.trap-box { background: var(--rose-bg); border: 1px solid var(--rose-bd); border-left: 5px solid var(--rose-400); }
+    .sgk-box-title { font-size: 12px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; margin-bottom: 6px; }
+    .sgk-box.warm-box .sgk-box-title { color: var(--orange-600); }
+    .sgk-box.key-rule .sgk-box-title { color: var(--sky-300); }
+    .sgk-box.note-box .sgk-box-title { color: var(--violet-600); }
+    .sgk-box.prac-box .sgk-box-title { color: var(--emerald-300); }
+    .sgk-box.trap-box .sgk-box-title { color: var(--rose-300); }
+    .sgk-reveal { margin-top: 10px; padding: 11px 13px; border-radius: 10px; background: var(--card-bg); border: 1px dashed var(--sky-400); font-size: 13.5px; color: var(--text-main); }
+
+    .theory-card { padding: 18px 20px; border-left: 5px solid var(--sky-600); }
+    .theory-card h3 { font-size: 16px; font-weight: 800; color: var(--sky-300); margin-bottom: 8px; }
+    .formula-table { width: 100%; border-collapse: collapse; margin-top: 10px; font-size: 13.5px; }
+    .formula-table th, .formula-table td { border: 1px solid var(--border-sky); padding: 9px 11px; text-align: left; }
+    .formula-table th { background: var(--kn-blue-bg); color: var(--sky-300); font-weight: 800; }
+
+    /* Spot the error challenge */
+    .bug-step-btn {
+      width: 100%; text-align: left; padding: 10px 13px; border-radius: 10px;
+      border: 1.5px solid var(--border-soft); background: var(--card-bg);
+      color: var(--text-main); font: inherit; font-size: 13.5px; cursor: pointer;
+      margin-top: 7px; transition: all 0.15s ease;
+    }
+    .bug-step-btn:hover { border-color: var(--sky-400); background: var(--kn-blue-bg); }
+    .bug-step-btn.ok { border-color: var(--emerald-400); background: var(--emerald-bg); color: var(--emerald-300); font-weight: 700; }
+    .bug-step-btn.bad { border-color: var(--rose-400); background: var(--rose-bg); color: var(--rose-300); }
+
+    /* =====================================================================
+       MÔ PHỎNG + GUIDED MISSIONS
+       ===================================================================== */
+    .sim-card { padding: 18px 20px; }
+    .sim-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 14px; }
+    .sim-grid { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(295px, 1fr); gap: 16px; align-items: start; }
+    .stage-wrap { position: relative; height: 470px; width: 100%; background: var(--surface-inset); border: 1.5px solid var(--border-sky); border-radius: 14px; overflow: hidden; }
+    .stage-wrap canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+    .sim-panel { display: flex; flex-direction: column; gap: 10px; }
+    .ctrl-box { background: var(--surface-inset); border: 1px solid var(--border-sky); border-radius: 12px; padding: 10px 12px; }
+    .ctrl-label { display: flex; justify-content: space-between; font-size: 12.5px; color: var(--text-sub); margin-bottom: 4px; }
+    .ctrl-label b { color: var(--sky-300); font-variant-numeric: tabular-nums; }
+    .ctrl-box input[type="range"] { width: 100%; accent-color: var(--sky-600); cursor: pointer; }
+    .preset-row { display: flex; flex-wrap: wrap; gap: 6px; }
+    .readout-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+    .readout-item { background: var(--kn-blue-bg); border: 1px solid var(--kn-blue-bd); border-radius: 10px; padding: 8px 10px; }
+    .readout-item small { display: block; font-size: 11px; color: var(--text-muted); margin-bottom: 2px; }
+    .readout-item b { font-size: 13px; color: var(--heading-ink); font-variant-numeric: tabular-nums; }
+    .sim-note { background: var(--emerald-bg); border: 1px solid var(--emerald-bd); border-radius: 10px; padding: 9px 11px; font-size: 12.5px; color: var(--emerald-300); }
+
+    .missions-box {
+      margin-top: 14px; padding: 14px 16px; border-radius: 14px;
+      background: var(--gold-bg); border: 1px solid var(--gold-bd);
+    }
+    .mission-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-top: 10px; }
+    .mission-item {
+      padding: 11px 12px; border-radius: 11px; background: var(--card-bg);
+      border: 1.5px solid var(--border-soft); font-size: 12.5px; line-height: 1.5;
+      transition: all 0.2s ease;
+    }
+    .mission-item.done {
+      border-color: var(--emerald-400); background: var(--emerald-bg);
+    }
+    .mission-status {
+      font-size: 11px; font-weight: 800; text-transform: uppercase;
+      color: var(--gold-600); margin-bottom: 4px;
+    }
+    .mission-item.done .mission-status { color: var(--emerald-300); }
+
+    /* =====================================================================
+       EXAMPLES (LAYERED HINTS) & INFINITE DRILL & PRACTICE & VOCAB
+       ===================================================================== */
+    .ex-card { padding: 18px 20px; }
+    .ex-title { font-size: 15px; font-weight: 800; color: var(--emerald-300); margin-bottom: 6px; }
+    .ex-prob { font-size: 14.5px; color: var(--heading-ink); margin-bottom: 10px; }
+    .hint-bar { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 6px; }
+    .hint-box {
+      margin-top: 9px; padding: 10px 13px; border-radius: 10px;
+      background: var(--gold-bg); border: 1px solid var(--gold-bd);
+      font-size: 13.5px; color: var(--text-main);
+    }
+    .ex-sol {
+      margin-top: 9px; background: var(--surface-inset); border-left: 4px solid var(--emerald-400);
+      border-radius: 10px; padding: 12px 14px; font-size: 14px; color: var(--text-main); line-height: 1.7;
+    }
+
+    .drill-card { padding: 20px 22px; display: flex; flex-direction: column; gap: 14px; }
+    .drill-top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; }
+    .drill-stats { display: flex; gap: 8px; flex-wrap: wrap; }
+    .drill-stat {
+      padding: 5px 11px; border-radius: 999px; font-size: 12.5px; font-weight: 700;
+      background: var(--kn-blue-bg); color: var(--sky-300); border: 1px solid var(--kn-blue-bd);
+    }
+
+    .q-card { padding: 18px 20px; }
+    .q-prompt { font-size: 15px; color: var(--heading-ink); font-weight: 600; margin-bottom: 12px; }
+    .opt-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .opt-btn {
+      text-align: left; padding: 11px 13px; border-radius: 11px;
+      background: var(--surface-inset); border: 1.5px solid var(--border-sky);
+      color: var(--text-main); font: inherit; font-size: 14px; cursor: pointer;
+    }
+    .opt-btn:hover { border-color: var(--sky-400); background: var(--kn-blue-bg); }
+    .opt-btn.selected { border-color: var(--sky-600); background: var(--kn-blue-bg); color: var(--sky-300); font-weight: 700; }
+    .opt-btn.correct { border-color: var(--emerald-400); background: var(--emerald-bg); color: var(--emerald-300); font-weight: 700; }
+    .opt-btn.wrong { border-color: var(--rose-400); background: var(--rose-bg); color: var(--rose-300); }
+
+    .vocab-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(275px, 1fr)); gap: 12px; }
+    .vocab-card { padding: 14px 16px; display: flex; flex-direction: column; gap: 7px; }
+    .vocab-term { font-size: 15px; font-weight: 800; color: var(--heading-ink); }
+    .vocab-en { font-size: 13px; font-weight: 700; color: var(--sky-400); }
+    .vocab-ipa { font-size: 12px; color: var(--text-muted); font-family: ui-monospace, monospace; }
+    .vocab-def { font-size: 13.5px; color: var(--text-sub); line-height: 1.55; }
+    .tts-btns { display: flex; gap: 6px; margin-top: 4px; }
+
+    /* EXAM */
+    .timer-display { font-size: 18px; font-weight: 800; font-variant-numeric: tabular-nums; color: var(--sky-300); background: var(--kn-blue-bg); border: 1.5px solid var(--kn-blue-bd); padding: 6px 14px; border-radius: 10px; }
+    .score-banner { padding: 16px 20px; background: var(--emerald-bg); border: 1.5px solid var(--emerald-bd); border-radius: 14px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; }
+    .tf-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 9px 12px; border-radius: 10px; background: var(--surface-inset); border: 1px solid var(--border-sky); margin-top: 8px; }
+    .tf-row.ok { border-color: var(--emerald-400); background: var(--emerald-bg); }
+    .tf-row.bad { border-color: var(--rose-400); background: var(--rose-bg); }
+    .tf-btn { padding: 5px 11px; border-radius: 8px; border: 1.5px solid var(--border-sky); background: var(--card-bg); color: var(--text-sub); font: inherit; font-size: 12.5px; font-weight: 700; cursor: pointer; }
+    .tf-btn.sel { background: var(--sky-600); color: #fff; border-color: var(--sky-600); }
+    .sa-input { width: 180px; padding: 8px 12px; border-radius: 10px; border: 1.5px solid var(--border-sky); background: var(--surface-inset); color: var(--heading-ink); font: inherit; font-size: 15px; font-weight: 700; }
+
+    /* =====================================================================
+       MODALS (PDF A4 PREVIEW & RESET CONFIRM)
+       ===================================================================== */
+    .modal-overlay {
+      position: fixed; inset: 0; z-index: 100;
+      background: rgba(15, 23, 42, 0.72); backdrop-filter: blur(4px);
+      display: flex; flex-direction: column; align-items: center;
+      padding: 18px; overflow-y: auto;
+    }
+    .pdf-modal-bar {
+      width: 100%; max-width: 820px; background: #0f172a; color: #f8fafc;
+      padding: 12px 16px; border-radius: 14px 14px 0 0;
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px;
+    }
+    .pdf-tip {
+      width: 100%; max-width: 820px; background: #fefce8; color: #854d0e;
+      border-left: 4px solid #eab308; padding: 8px 14px; font-size: 12.5px;
+    }
+    #printSheet {
+      width: 100%; max-width: 820px; background: #ffffff; color: #0f172a;
+      padding: 26px 32px; border-radius: 0 0 14px 14px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+      font-size: 13.5px; line-height: 1.6;
+    }
+    #printSheet h1 { font-size: 18px; color: #0369a1; border-bottom: 2px solid #0284c7; padding-bottom: 6px; margin-bottom: 12px; }
+    #printSheet h2 { font-size: 14.5px; color: #0f766e; margin: 14px 0 6px; }
+    #printSheet table { width: 100%; border-collapse: collapse; margin: 8px 0; font-size: 13px; }
+    #printSheet th, #printSheet td { border: 1px solid #cbd5e1; padding: 7px 9px; text-align: left; }
+    #printSheet th { background: #f0f9ff; color: #0369a1; }
+
+    .confirm-box {
+      margin: auto; width: 100%; max-width: 400px;
+      background: var(--card-bg); color: var(--text-main);
+      border: 1px solid var(--border-sky); border-radius: 16px;
+      padding: 20px; box-shadow: 0 20px 50px rgba(0,0,0,0.35);
+    }
+
+    @media print {
+      body { background: #ffffff !important; color: #0f172a !important; }
+      .app-shell, .pdf-modal-bar, .pdf-tip, #resetModal { display: none !important; }
+      .modal-overlay { position: static !important; background: #fff !important; padding: 0 !important; display: block !important; overflow: visible !important; }
+      #printSheet { max-width: 100% !important; box-shadow: none !important; border-radius: 0 !important; padding: 10px 14px !important; }
+    }
+
+    @media (max-width: 980px) {
+      .lms-sidebar {
+        position: fixed; left: 0; top: 0; bottom: 0;
+        transform: translateX(-100%);
+        width: 284px !important;
+      }
+      body.mobile-nav-open .lms-sidebar { transform: translateX(0); }
+      .mobile-menu-btn { display: flex; }
+      .sb-collapse-btn { display: none; }
+      .video-grid, .sim-grid, .opt-grid, .mission-grid { grid-template-columns: 1fr; }
+      .main-content { padding: 16px 14px 36px; }
+    }
+  
+    /* Pro LMS v2.1: Topbar VI/EN & Multi-Video Manager */
+    .topbar-lang { display:inline-flex; align-items:center; gap:2px; background:var(--surface-inset, rgba(148,163,184,0.14)); border:1px solid var(--border-sky, rgba(14,165,233,0.35)); border-radius:10px; padding:3px; flex-shrink:0; }
+    .topbar-lang button { border:0; background:transparent; color:var(--text-muted, #64748b); font:inherit; font-size:12px; font-weight:800; padding:4px 9px; border-radius:7px; cursor:pointer; transition:all 0.15s; white-space:nowrap; }
+    .topbar-lang button.active { background:var(--sky-600, #0284c7); color:#fff; }
+    .v21-video-grid { display:grid; grid-template-columns:minmax(0, 1.65fr) minmax(260px, 1fr); gap:14px; align-items:start; margin-top:12px; }
+    @media (max-width: 860px) { .v21-video-grid { grid-template-columns:1fr; } }
+    .v21-video-stage { position:relative; width:100%; aspect-ratio:16/9; border-radius:14px; overflow:hidden; background:linear-gradient(135deg, #0f172a, #1e293b); border:1px solid var(--border-sky, rgba(14,165,233,0.3)); display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; padding:18px; color:#f8fafc; }
+    .v21-video-stage iframe { position:absolute; inset:0; width:100%; height:100%; border:0; }
+    .v21-placeholder-ico { width:56px; height:40px; border-radius:12px; background:#ef4444; color:#fff; display:flex; align-items:center; justify-content:center; font-size:20px; margin-bottom:10px; box-shadow:0 8px 20px rgba(239,68,68,0.35); }
+    .v21-chapter-panel { background:var(--surface-inset, rgba(148,163,184,0.08)); border:1px solid var(--border-soft, rgba(148,163,184,0.25)); border-radius:14px; padding:12px; }
+    .vid-add-form { display:flex; flex-direction:column; gap:7px; margin-bottom:10px; padding-bottom:10px; border-bottom:1px solid var(--border-soft, rgba(148,163,184,0.25)); }
+    .vid-inp { width:100%; padding:8px 10px; border-radius:8px; border:1px solid var(--border-sky, rgba(14,165,233,0.35)); background:var(--bg-850, rgba(255,255,255,0.9)); color:var(--heading-ink, #0f172a); font:inherit; font-size:12.5px; box-sizing:border-box; }
+    [data-theme="dark"] .vid-inp { background:rgba(15,23,42,0.75); color:#f8fafc; }
+    .vid-add-btn { width:100%; padding:8px 12px; border:0; border-radius:9px; background:linear-gradient(135deg, #0284c7, #0d9488); color:#fff; font:inherit; font-size:12.5px; font-weight:800; cursor:pointer; transition:opacity 0.15s; }
+    .vid-add-btn:hover { opacity:0.92; }
+    .vid-export-btn { padding:6px 12px; border:0; border-radius:9px; background:#059669; color:#fff; font:inherit; font-size:12px; font-weight:700; cursor:pointer; }
+    .vid-export-btn:hover { opacity:0.92; }
+    .vid-item { display:flex; align-items:center; justify-content:space-between; gap:6px; padding:8px 10px; border-radius:9px; border:1px solid var(--border-soft, rgba(148,163,184,0.25)); background:var(--surface-inset, rgba(148,163,184,0.08)); cursor:pointer; transition:all 0.15s; font-size:12.5px; color:var(--text-main, inherit); }
+    .vid-item:hover { border-color:var(--sky-400, #38bdf8); }
+    .vid-item.active { background:var(--kn-blue-bg, rgba(2,132,199,0.14)); border-color:var(--sky-600, #0284c7); color:var(--sky-600, #0284c7); font-weight:700; }
+    [data-theme="dark"] .vid-item.active { color:#7dd3fc; }
+    .vid-del { border:0; background:transparent; color:#e11d48; cursor:pointer; font-weight:800; padding:2px 6px; border-radius:6px; flex-shrink:0; }
+    .vid-del:hover { background:rgba(225,29,72,0.12); }
+    .v21-hidden { display:none !important; }
+
+  
+/* TOAN12_INTER_UI_FIX */
+button, input, select, textarea {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+
+/* === BÀI TẬP CUỐI CHƯƠNG II: 3D OXYZ CANVAS & EN-ONLY VOCAB === */
+.sim-canvas-wrap {
+  position: relative;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid var(--border-soft);
+  background: radial-gradient(circle at 28% 18%, rgba(56,189,248,0.09), rgba(15,23,42,0.03) 65%);
+}
+body.dark .sim-canvas-wrap {
+  background: radial-gradient(circle at 28% 18%, rgba(56,189,248,0.14), rgba(2,6,23,0.78) 70%);
+}
+#oxyzCanvas {
+  width: 100%;
+  height: 410px;
+  display: block;
+  cursor: grab;
+  touch-action: none;
+}
+#oxyzCanvas:active { cursor: grabbing; }
+.canvas-hud {
+  position: absolute;
+  top: 10px;
+  left: 12px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  pointer-events: none;
+}
+.hud-pill {
+  font-size: 11.5px;
+  font-weight: 700;
+  padding: 4px 9px;
+  border-radius: 999px;
+  background: rgba(15, 23, 42, 0.75);
+  color: #f8fafc;
+  backdrop-filter: blur(6px);
+}
+.sim-drag-tip {
+  position: absolute;
+  bottom: 10px;
+  right: 12px;
+  font-size: 11px;
+  font-weight: 600;
+  padding: 4px 9px;
+  border-radius: 999px;
+  background: rgba(15, 23, 42, 0.68);
+  color: #e2e8f0;
+  pointer-events: none;
+}
+.vec-metric-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(155px, 1fr));
+  gap: 8px;
+  margin-top: 10px;
+}
+.vec-metric-box {
+  padding: 10px 12px;
+  border-radius: 12px;
+  border: 1px solid var(--border-soft);
+  background: var(--bg-850);
+}
+.vec-metric-lbl {
+  font-size: 11.5px;
+  color: var(--text-sub);
+  font-weight: 600;
+  margin-bottom: 3px;
+}
+.vec-metric-val {
+  font-size: 15px;
+  font-weight: 800;
+  color: var(--heading-ink);
+}
+.vocab-def {
+  font-size: 13px;
+  line-height: 1.55;
+  color: var(--text-sub);
+  margin-top: 6px;
+}
+.vocab-vi-title {
+  font-size: 14px;
+  font-weight: 800;
+  color: var(--heading-ink);
+  margin-top: 6px;
+}
+.vocab-en-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+.pair-btn-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 6px;
+  margin-top: 8px;
+}
+.pair-btn {
+  padding: 7px 10px;
+  border-radius: 10px;
+  border: 1px solid var(--border-soft);
+  background: var(--bg-850);
+  color: var(--text-main);
+  font-family: 'Inter', system-ui, sans-serif;
+  font-size: 12.5px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all .15s ease;
+}
+.pair-btn.active {
+  background: var(--sky-500, #0ea5e9);
+  color: #fff;
+  border-color: var(--sky-500, #0ea5e9);
+}
+.sgk-ans-toggle {
+  margin-top: 6px;
+  font-size: 12.5px;
+  padding: 4px 9px;
+}
+button, input, select {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+@media (max-width: 640px) {
+  #oxyzCanvas { height: 320px; }
+}
+</style>
+</head>
+<body>
+  <div id="sidebarBackdrop" class="sidebar-backdrop hidden"></div>
+
+  <div class="app-shell">
+    <!-- ===================================================================
+         PRO LMS v2.1 LEFT SIDEBAR (9 MỤC CHUẨN)
+         =================================================================== -->
+    <aside class="lms-sidebar" aria-label="Menu điều hướng bài học">
+      <div class="sb-top">
+        <div class="sb-brand">
+          <div class="brand-badge">Ô2</div>
+          <div class="sb-brand-txt">
+            <div class="sb-brand-title" id="sbBrandTitle">Toán 12 · KNTT</div>
+            <div class="sb-brand-sub" id="sbBrandSub">Bài tập cuối chương II (Tr. 73–74)</div>
+          </div>
+        </div>
+        <button id="btnCollapseSidebar" class="sb-collapse-btn" type="button" title="Thu gọn / Mở rộng menu">«</button>
+      </div>
+
+      <div class="sb-progress-card">
+        <div class="sb-prog-head">
+          <span id="lblProgress">Tiến độ tự học</span>
+          <span id="progPercent">6%</span>
+        </div>
+        <div class="sb-prog-track"><div id="progFill" class="sb-prog-fill" style="width: 6%;"></div></div>
+        <div class="sb-stats-row">
+          <div class="sb-stat-pill" title="Chuỗi trả lời đúng liên tiếp">🔥 <span id="statStreak">0</span></div>
+          <div class="sb-stat-pill" title="Điểm Đề ôn tập cao nhất">🏆 <span id="statBest">—/10</span></div>
+        </div>
+      </div>
+
+      <nav class="sb-scroll">
+        <div class="sb-group-title" id="grpLearn">HỌC &amp; KHÁM PHÁ</div>
+        <button class="sb-nav-btn active" data-view="video" type="button">
+          <span class="sb-nav-ico">🎬</span>
+          <span class="sb-nav-label" data-i18n="nav_video">Video bài giảng</span>
+          <span class="sb-nav-meta" id="meta-video"></span>
+        </button>
+        <button class="sb-nav-btn" data-view="sgk" type="button">
+          <span class="sb-nav-ico">📘</span>
+          <span class="sb-nav-label" data-i18n="nav_sgk">Nội dung SGK</span>
+          <span class="sb-nav-meta" id="meta-sgk"></span>
+        </button>
+        <button class="sb-nav-btn" data-view="theory" type="button">
+          <span class="sb-nav-ico">📖</span>
+          <span class="sb-nav-label" data-i18n="nav_theory">Tóm tắt &amp; Bẫy thi</span>
+          <span class="sb-nav-meta" id="meta-theory"></span>
+        </button>
+        <button class="sb-nav-btn" data-view="sim" type="button">
+          <span class="sb-nav-ico">🎛️</span>
+          <span class="sb-nav-label" data-i18n="nav_sim">Mô phỏng &amp; Nhiệm vụ</span>
+          <span class="sb-nav-meta" id="meta-sim"><span class="sb-chip">0/3</span></span>
+        </button>
+
+        <div class="sb-group-title" id="grpSkill">RÈN KĨ NĂNG</div>
+        <button class="sb-nav-btn" data-view="examples" type="button">
+          <span class="sb-nav-ico">💡</span>
+          <span class="sb-nav-label" data-i18n="nav_examples">Ví dụ (Gợi ý từng bước)</span>
+          <span class="sb-nav-meta" id="meta-examples"></span>
+        </button>
+        <button class="sb-nav-btn" data-view="drill" type="button">
+          <span class="sb-nav-ico">⚡</span>
+          <span class="sb-nav-label" data-i18n="nav_drill">Luyện phản xạ nhanh</span>
+          <span class="sb-nav-meta" id="meta-drill"><span class="sb-chip">0/3</span></span>
+        </button>
+        <button class="sb-nav-btn" data-view="practice" type="button">
+          <span class="sb-nav-ico">✍️</span>
+          <span class="sb-nav-label" data-i18n="nav_practice">Bài tập rèn luyện</span>
+          <span class="sb-nav-meta" id="meta-practice"><span class="sb-chip">0/6</span></span>
+        </button>
+        <button class="sb-nav-btn" data-view="vocab" type="button">
+          <span class="sb-nav-ico">🔊</span>
+          <span class="sb-nav-label" data-i18n="nav_vocab">Từ vựng VI–EN</span>
+          <span class="sb-nav-meta" id="meta-vocab"></span>
+        </button>
+
+        <div class="sb-group-title" id="grpEval">ĐÁNH GIÁ</div>
+        <button class="sb-nav-btn" data-view="exam" type="button">
+          <span class="sb-nav-ico">📝</span>
+          <span class="sb-nav-label" data-i18n="nav_exam">Đề ôn tập 25 phút</span>
+          <span class="sb-nav-meta" id="meta-exam"></span>
+        </button>
+      </nav>
+
+      <div class="sb-footer">
+        <div class="sb-foot-full" style="display:flex; flex-direction:column; gap:7px;">
+          <div class="sb-util-row">
+            <div class="pill-group" role="group" aria-label="Giao diện sáng tối">
+              <button id="btnLight" class="active" type="button">☀️ Sáng</button>
+              <button id="btnDark" type="button">🌙 Tối</button>
+            </div>
+          </div>
+          <button id="btnExportPdf" class="btn btn-pdf btn-sm" style="width:100%;" type="button">📄 Xuất phiếu PDF (A4)</button>
+          <button id="btnAskResetProg" class="btn btn-dark btn-sm" style="width:100%;" type="button">↺ Đặt lại tiến độ học</button>
+        </div>
+        <div class="sb-foot-mini">
+          <button id="btnMiniTheme" class="sb-mini-btn" type="button" title="Đổi Sáng / Tối">🌓</button>
+          <button id="btnMiniPdf" class="sb-mini-btn" type="button" title="Xuất phiếu PDF A4">📄</button>
+        </div>
+      </div>
+    </aside>
+
+    <!-- ===================================================================
+         MAIN WORKSPACE
+         =================================================================== -->
+    <div class="workspace">
+      <header class="main-topbar">
+        <div class="topbar-left">
+          <button id="btnMobileMenu" class="mobile-menu-btn" type="button" aria-label="Mở menu bài học">☰</button>
+          <div class="breadcrumb">
+            <span id="bcPrefix">Toán 12 · Chương II · Ôn tập</span>
+            <span>/</span>
+            <b id="bcCurrent">Video bài giảng</b>
+          </div>
+        </div>
+        <div class="topbar-right" style="display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
+          <div class="topbar-lang" role="group" aria-label="Chuyển ngôn ngữ Việt - Anh">
+            <button id="btnVI" class="active" type="button">🇻🇳 VI</button>
+            <button id="btnEN" type="button">🇬🇧 EN</button>
+          </div>
+          <button id="btnPrevSection" class="btn btn-dark btn-sm" type="button" disabled="">← Trước</button>
+          <button id="btnNextSection" class="btn btn-primary btn-sm" type="button">Tiếp theo →</button>
+        </div>
+      </header>
+
+      <main class="main-content">
+        <div id="mjNotice">⚠️ MathJax chưa tải được (cần kết nối Internet để hiển thị đẹp công thức LaTeX).</div>
+        <div id="ttsNotice">⚠️ Trình duyệt hiện không hỗ trợ đọc giọng nói (Web Speech API).</div>
+
+        <section class="glass-card lesson-hero">
+          <div>
+            <div class="badges">
+              <span class="badge">TOÁN 12 TẬP 1 · KNTT</span>
+              <span class="badge badge-alt">BÀI TẬP CUỐI CHƯƠNG II · SGK TRANG 73–74</span>
+            </div>
+            <h1 class="lesson-h1" id="h1TitleEl">Bài tập cuối chương II: Vectơ và hệ trục toạ độ trong không gian</h1>
+            <p class="lesson-goal" id="heroGoalEl">Tổng ôn toàn diện 18 bài tập SGK (Bài 2.25 – 2.42): phép toán vectơ không gian, quy tắc hình hộp, tọa độ điểm &amp; vectơ trong $Oxyz$, tích vô hướng, góc và bài toán thực tiễn chiếc đèn treo trần nhà.</p>
+          </div>
+        </section>
+
+        <!-- ===============================================================
+             VIEW 1: VIDEO BÀI GIẢNG
+             =============================================================== -->
+        <section id="view-video" class="view-stack">
+          <article class="glass-card video-card">
+            <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:10px;">
+              <div>
+                <h2 style="font-size:17px; font-weight:800; margin:0 0 4px;" id="videoTitleEl">🎬 Video chữa Bài tập cuối chương II (Bài 2.25 – 2.42)</h2>
+                <p style="font-size:13px; opacity:0.82; margin:0;" id="videoSubEl">Hỗ trợ nhúng 1 hoặc nhiều video YouTube, Shorts, Live, Google Drive, MP4 (kèm Referrer-Policy chống Lỗi 153) — giáo viên dán link rồi xuất file index.html gắn cứng.</p>
+              </div>
+              <div id="videoTeacherBar" style="display:flex; flex-wrap:wrap; gap:6px; align-items:center;">
+                <button id="btnExportHtmlWithVideo" class="vid-export-btn" type="button">💾 Tải file index.html (Gắn cứng Video &amp; Script)</button>
+              </div>
+            </div>
+
+            <div class="v21-video-grid">
+              <div id="videoStage" class="v21-video-stage"></div>
+
+              <div class="v21-chapter-panel">
+                <div style="font-size:12px; font-weight:800; text-transform:uppercase; color:var(--sky-600, #0284c7); margin-bottom:8px;" id="vidPanelHead">📺 Danh sách Video bài giảng (0)</div>
+                <div class="vid-add-form">
+                  <input id="inpVidTitle" class="vid-inp" type="text" placeholder="Tên video (vd: Phần 1 – Chữa Trắc nghiệm 2.25–2.34)">
+                  <input id="inpVidUrl" class="vid-inp" type="text" placeholder="Dán link YouTube, Shorts, Live, Google Drive hoặc MP4...">
+                  <button id="btnAddVideo" class="vid-add-btn" type="button">➕ Thêm video</button>
+                  <div id="videoErrMsg" style="font-size:11.5px; color:#e11d48; min-height:14px;"></div>
+                </div>
+                <div id="videoPlaylist" style="display:flex; flex-direction:column; gap:6px; max-height:240px; overflow-y:auto;"></div>
+              </div>
+            </div>
+          </article>
+        </section>
+
+        <!-- ===============================================================
+             VIEW 2: NỘI DUNG SGK TRANG 73–74 (ĐẦY ĐỦ 2.25 – 2.42)
+             =============================================================== -->
+        <section id="view-sgk" class="view-stack hidden">
+          <!-- Phần A: Trắc nghiệm 2.25 - 2.34 -->
+          <article class="glass-card sgk-card">
+            <div class="sgk-step-head">
+              <span class="sgk-pill pill-warm">PHẦN A – TRẮC NGHIỆM · TRANG 73–74</span>
+              <h3 style="font-size:16px; color:var(--heading-ink);">Hệ thống 10 câu Trắc nghiệm cuối chương II (Bài 2.25 – 2.34)</h3>
+            </div>
+            <div class="sgk-box">
+              <p><b>Bài 2.25:</b> Tứ diện $ABCD$, $G$ là trọng tâm $\triangle BCD$. Khẳng định <b>sai</b> là: <b>D.</b> $\overrightarrow{GA}+\overrightarrow{GB}+\overrightarrow{GC}+\overrightarrow{GD}=\vec{0}$ (vì $\overrightarrow{GB}+\overrightarrow{GC}+\overrightarrow{GD}=\vec{0}$ nên vế trái bằng $\overrightarrow{GA}\ne\vec{0}$).</p>
+              <p><b>Bài 2.26:</b> Hình hộp $ABCD.A'B'C'D'$, $M$ trung điểm $CC' \Rightarrow \overrightarrow{AM} = \overrightarrow{AB}+\overrightarrow{AD}+\dfrac{1}{2}\overrightarrow{AA'}$ (<b>Đáp án B</b>).</p>
+              <p><b>Bài 2.27:</b> Hình hộp $ABCD.A'B'C'D'$. Khẳng định <b>sai</b> là: <b>D.</b> $\overrightarrow{AB}+\overrightarrow{CC'}=\overrightarrow{AC'}$ (đúng phải là $\overrightarrow{AB'}$).</p>
+              <p><b>Bài 2.28:</b> Tứ diện đều $ABCD$ cạnh $a$, $M$ trung điểm $CD \Rightarrow \overrightarrow{AB}\cdot\overrightarrow{AM} = \dfrac{1}{2}(\overrightarrow{AB}\cdot\overrightarrow{AC}+\overrightarrow{AB}\cdot\overrightarrow{AD}) = \dfrac{a^2}{2}$ (<b>Đáp án B</b>).</p>
+              <p><b>Bài 2.29:</b> $\vec{a}=(1;-2;2), \vec{b}=(-2;0;3)$. Khẳng định <b>sai</b> là: <b>C.</b> $3\vec{a}=(3;-2;2)$ (đúng là $(3;-6;6)$).</p>
+              <p><b>Bài 2.30:</b> Hình bình hành $ABCD$ có $A(-1;0;3), B(2;1;-1), C(3;2;2) \Rightarrow D = A + \overrightarrow{BC} = (0;1;6)$ (<b>Đáp án C</b>).</p>
+              <p><b>Bài 2.31:</b> $\triangle ABC$ có $A(1;0;-1), B(0;-1;2)$ và trọng tâm $G(2;1;0) \Rightarrow C = 3G - A - B = (5;4;-1)$ (<b>Đáp án A</b>).</p>
+              <p><b>Bài 2.32:</b> $\vec{a}=(2;1;-3), \vec{b}=(-2;-1;2) \Rightarrow \vec{a}\cdot\vec{b} = -4 - 1 - 6 = -11$ (<b>Đáp án B</b>).</p>
+              <p><b>Bài 2.33:</b> $\vec{a}=(2;1;-2), \vec{b}=(0;-1;1) \Rightarrow \cos(\vec{a},\vec{b}) = \dfrac{-3}{3\sqrt{2}} = -\dfrac{\sqrt{2}}{2} \Rightarrow 135^\circ$ (<b>Đáp án B</b>).</p>
+              <p><b>Bài 2.34:</b> $\vec{a}=(-2;2;2), \vec{b}=(1;-1;-2) \Rightarrow \cos(\vec{a},\vec{b}) = \dfrac{-8}{2\sqrt{3}\cdot\sqrt{6}} = \dfrac{-2\sqrt{2}}{3}$ (<b>Đáp án A</b>).</p>
+            </div>
+          </article>
+
+          <!-- Phần B: Tự luận 2.35 - 2.42 -->
+          <article class="glass-card sgk-card">
+            <div class="sgk-step-head">
+              <span class="sgk-pill">PHẦN B – TỰ LUẬN · TRANG 74</span>
+              <h3 style="font-size:16px; color:var(--heading-ink);">Hệ thống 8 bài Tự luận trọng tâm (Bài 2.35 – 2.42)</h3>
+            </div>
+            <div class="sgk-box">
+              <p><b>Bài 2.35:</b> Hình chóp $S.ABCD$ đáy hình chữ nhật $\Rightarrow \overrightarrow{SA}+\overrightarrow{SC} = 2\overrightarrow{SO} = \overrightarrow{SB}+\overrightarrow{SD}$ ($O = AC \cap BD$).</p>
+              <p><b>Bài 2.36:</b> Tứ diện $ABCD$, $\overrightarrow{MB}+2\overrightarrow{MA}=\vec{0}$ và $\overrightarrow{NC}=2\overrightarrow{DN}$. Tách $2\overrightarrow{MN}+\overrightarrow{MN}$ suy ra $\overrightarrow{MN} = \dfrac{2}{3}\overrightarrow{AD} + \dfrac{1}{3}\overrightarrow{BC}$.</p>
+              <p><b>Bài 2.37:</b> Hình hộp $ABCD.A'B'C'D'$, $G$ trọng tâm $\triangle BDA'$: a) $\overrightarrow{AG} = \dfrac{1}{3}(\overrightarrow{AB}+\overrightarrow{AD}+\overrightarrow{AA'})$; b) $\overrightarrow{AG} = \dfrac{1}{3}\overrightarrow{AC'} \Rightarrow A, G, C'$ thẳng hàng.</p>
+              <p><b>Bài 2.38:</b> $A(2;-1;3), B(1;1;-1), C(-1;0;2)$: a) Trọng tâm $G\left(\dfrac{2}{3}; 0; \dfrac{4}{3}\right)$; b) $M(0;0;z)\in Oz$ thỏa $BM\perp AC \iff \overrightarrow{BM}\cdot\overrightarrow{AC}=0 \iff z=1 \Rightarrow M(0;0;1)$.</p>
+              <p><b>Bài 2.39:</b> Hình hộp $OABC.O'A'B'C'$ có $A(2;3;1), C(-1;2;3), O'(1;-2;2) \Rightarrow B(1;5;4),\; A'(3;1;3),\; C'(0;0;5),\; B'(2;3;6)$.</p>
+              <p><b>Bài 2.40:</b> $\vec{a}=(-2;1;2), \vec{b}=(1;1;-1)$: a) $\vec{u}=\vec{a}-2\vec{b}=(-4;-1;4)$; b) $|\vec{u}|=\sqrt{33}$; c) $\cos(\vec{a},\vec{b}) = -\dfrac{\sqrt{3}}{3}$.</p>
+              <p><b>Bài 2.41:</b> $A(4;2;-1), B(1;-1;2), C(0;-2;3)$: a) $\overrightarrow{AB}=(-3;-3;3), AB=3\sqrt{3}$; b) $\overrightarrow{AB}+\overrightarrow{CM}=\vec{0}\Rightarrow M(3;1;0)$; c) $N\in(Oxy)$ thẳng hàng $A,B \Rightarrow N(3;1;0)$.</p>
+              <p><b>Bài 2.42 (Hình 2.53 – Đèn treo trần nhà):</b> Chọn $O$ tại góc giao 2 tường và trần nhà ($Oz$ hướng xuống): vị trí đầu $A(1{,}2;\, 1{,}6;\, 0{,}5)$, vị trí mới $B(1{,}5;\, 1{,}5;\, 0{,}4) \Rightarrow AB = \sqrt{0{,}3^2 + (-0{,}1)^2 + (-0{,}1)^2} = \sqrt{0{,}11} \approx 0{,}3\text{ m}$.</p>
+            </div>
+          </article>
+        </section>
+
+        <!-- ===============================================================
+             VIEW 3: TÓM TẮT TOÀN CHƯƠNG II & 4 BẪY THI
+             =============================================================== -->
+        <section id="view-theory" class="view-stack hidden">
+          <article class="glass-card card">
+            <h2 style="font-size:17px; font-weight:800; margin-bottom:10px;">📌 Sơ đồ Công thức Tổng kết Chương II ($Oxyz$)</h2>
+            <div style="overflow-x:auto;">
+              <table style="width:100%; border-collapse:collapse; font-size:13.5px;">
+                <thead>
+                  <tr style="border-bottom:2px solid var(--border-soft); text-align:left;">
+                    <th style="padding:8px;">Mảng kiến thức</th>
+                    <th style="padding:8px;">Công thức chuẩn</th>
+                    <th style="padding:8px;">Bài SGK tương ứng</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr style="border-bottom:1px solid var(--border-soft);">
+                    <td style="padding:8px; font-weight:700;">Vectơ hình học không gian</td>
+                    <td style="padding:8px;">$\overrightarrow{AB}+\overrightarrow{AD}+\overrightarrow{AA'}=\overrightarrow{AC'}$ ; $\overrightarrow{AB}+\overrightarrow{AC}+\overrightarrow{AD}=3\overrightarrow{AG}$</td>
+                    <td style="padding:8px;">Bài 2.25 – 2.28, 2.35 – 2.37</td>
+                  </tr>
+                  <tr style="border-bottom:1px solid var(--border-soft);">
+                    <td style="padding:8px; font-weight:700;">Tọa độ điểm &amp; Hình bình hành</td>
+                    <td style="padding:8px;">$\overrightarrow{AB}=(x_B-x_A; y_B-y_A; z_B-z_A)$ ; $D = A + C - B$</td>
+                    <td style="padding:8px;">Bài 2.30, 2.39, 2.41</td>
+                  </tr>
+                  <tr style="border-bottom:1px solid var(--border-soft);">
+                    <td style="padding:8px; font-weight:700;">Trung điểm &amp; Trọng tâm</td>
+                    <td style="padding:8px;">$M=\dfrac{A+B}{2}$ ; $G=\dfrac{A+B+C}{3}$ ; $C = 3G - A - B$</td>
+                    <td style="padding:8px;">Bài 2.31, 2.38a</td>
+                  </tr>
+                  <tr style="border-bottom:1px solid var(--border-soft);">
+                    <td style="padding:8px; font-weight:700;">Tích vô hướng, Độ dài &amp; Góc</td>
+                    <td style="padding:8px;">$\vec{a}\cdot\vec{b}=a_1b_1+a_2b_2+a_3b_3$ ; $\cos(\vec{a},\vec{b})=\dfrac{\vec{a}\cdot\vec{b}}{|\vec{a}||\vec{b}|}$</td>
+                    <td style="padding:8px;">Bài 2.32 – 2.34, 2.38b, 2.40, 2.42</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </article>
+
+          <article class="glass-card card">
+            <h2 style="font-size:17px; font-weight:800; color:#e11d48; margin-bottom:12px;">⚠️ 4 Bẫy thi kinh điển cuối Chương II</h2>
+            <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(240px, 1fr)); gap:10px;">
+              <div style="padding:12px 14px; border-radius:12px; border:1px solid rgba(225,29,72,0.28); background:rgba(225,29,72,0.06);">
+                <div style="font-weight:800; color:#e11d48; margin-bottom:4px;">1. Nhầm trọng tâm tam giác đáy với trọng tâm tứ diện (Bài 2.25)</div>
+                <div style="font-size:13.5px; line-height:1.55;">$G$ là trọng tâm $\triangle BCD$ chỉ có $\overrightarrow{GB}+\overrightarrow{GC}+\overrightarrow{GD}=\vec{0}$, KHÔNG có $\overrightarrow{GA}+\overrightarrow{GB}+\overrightarrow{GC}+\overrightarrow{GD}=\vec{0}$!</div>
+              </div>
+              <div style="padding:12px 14px; border-radius:12px; border:1px solid rgba(225,29,72,0.28); background:rgba(225,29,72,0.06);">
+                <div style="font-weight:800; color:#e11d48; margin-bottom:4px;">2. Nhân số với vectơ quên nhân tung/cao độ (Bài 2.29)</div>
+                <div style="font-size:13.5px; line-height:1.55;">Với $\vec{a}=(1;-2;2)$, $3\vec{a}=(3;-6;6)$ — rất nhiều học sinh nhầm chỉ nhân hoành độ thành $(3;-2;2)$!</div>
+              </div>
+              <div style="padding:12px 14px; border-radius:12px; border:1px solid rgba(225,29,72,0.28); background:rgba(225,29,72,0.06);">
+                <div style="font-weight:800; color:#e11d48; margin-bottom:4px;">3. Sai thứ tự đỉnh khi tìm đỉnh $D$ hình bình hành (Bài 2.30)</div>
+                <div style="font-size:13.5px; line-height:1.55;">Hình bình hành $ABCD$ phải dùng $\overrightarrow{AD}=\overrightarrow{BC} \Rightarrow D=A+C-B$ (nhầm sang $A+B-C$ là sai ngay!).</div>
+              </div>
+              <div style="padding:12px 14px; border-radius:12px; border:1px solid rgba(225,29,72,0.28); background:rgba(225,29,72,0.06);">
+                <div style="font-weight:800; color:#e11d48; margin-bottom:4px;">4. Điểm thuộc trục $Oz$ / mặt $(Oxy)$ (Bài 2.38b &amp; 2.41c)</div>
+                <div style="font-size:13.5px; line-height:1.55;">$M \in Oz \Rightarrow M(0;0;z)$ (khuyết $x,y$); $N \in (Oxy) \Rightarrow N(x;y;0)$ (khuyết $z$). Nhớ đọc đúng điều kiện tọa độ bằng $0$!</div>
+              </div>
+            </div>
+          </article>
+        </section>
+
+        <!-- ===============================================================
+             VIEW 4: MÔ PHỎNG 3D OXYZ & 3 NHIỆM VỤ TỰ CHẤM
+             =============================================================== -->
+        <section id="view-sim" class="view-stack hidden">
+          <article class="glass-card card">
+            <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:10px; margin-bottom:10px;">
+              <div>
+                <h2 style="font-size:17px; font-weight:800; margin:0 0 3px;">🎛️ Phòng thí nghiệm 3D $Oxyz$: Ôn tập Chương II</h2>
+                <p style="font-size:13px; color:var(--text-sub); margin:0;">Kéo chuột / chạm để xoay hệ trục $Oxyz$ 3D, tương tác trực tiếp với Bài 2.42 (Đèn trần), Bài 2.33–2.34 (Góc 2 vectơ), Bài 2.37–2.39 (Hình hộp) và Bài 2.38 (Vuông góc trục $Oz$).</p>
+              </div>
+              <div style="display:flex; flex-wrap:wrap; gap:6px;" id="simModeBtns">
+                <button class="btn btn-primary btn-sm" data-sim-mode="lamp" type="button">💡 Đèn treo trần (2.42)</button>
+                <button class="btn btn-soft btn-sm" data-sim-mode="angle" type="button">📐 Góc Oxyz (2.33–2.34)</button>
+                <button class="btn btn-soft btn-sm" data-sim-mode="box" type="button">📦 Hình hộp (2.37 &amp; 2.39)</button>
+                <button class="btn btn-soft btn-sm" data-sim-mode="perp" type="button">🎯 Vuông góc Oz (2.38)</button>
+              </div>
+            </div>
+
+            <div class="sim-canvas-wrap">
+              <canvas id="oxyzCanvas"></canvas>
+              <div class="canvas-hud" id="canvasHud"></div>
+              <div class="sim-drag-tip">🖱️ Kéo để xoay 3D · <span id="resetCamLink" style="text-decoration:underline; cursor:pointer; pointer-events:auto;">Đặt lại góc nhìn</span></div>
+            </div>
+
+            <div id="simControlsBox" style="margin-top:12px; padding:12px 14px; border-radius:12px; border:1px solid var(--border-soft); background:var(--bg-850);">
+              <!-- Mode 1: Lamp 2.42 -->
+              <div id="ctrl-lamp">
+                <div style="font-size:12.5px; color:var(--text-sub); margin-bottom:6px;">Vị trí đèn ban đầu $A(1{,}2;\, 1{,}6;\, 0{,}5)$. Kéo thanh trượt di chuyển đèn đến vị trí mới $B(x_B; y_B; z_B)$:</div>
+                <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(170px, 1fr)); gap:10px;">
+                  <label style="font-size:13px; font-weight:700;">Cách tường 1 ($x_B$): <span id="valBx">1.5</span> m
+                    <input id="slBx" type="range" min="0.5" max="2.5" step="0.1" value="1.5" style="width:100%;">
+                  </label>
+                  <label style="font-size:13px; font-weight:700;">Cách tường 2 ($y_B$): <span id="valBy">1.5</span> m
+                    <input id="slBy" type="range" min="0.5" max="2.5" step="0.1" value="1.5" style="width:100%;">
+                  </label>
+                  <label style="font-size:13px; font-weight:700;">Cách trần ($z_B$): <span id="valBz">0.4</span> m
+                    <input id="slBz" type="range" min="0.2" max="1.5" step="0.1" value="0.4" style="width:100%;">
+                  </label>
+                </div>
+              </div>
+
+              <!-- Mode 2: Angle Oxyz -->
+              <div id="ctrl-angle" class="hidden">
+                <div style="font-size:13px; font-weight:700; margin-bottom:6px;">Chọn nhanh các bộ vectơ SGK Trang 73–74:</div>
+                <div class="pair-btn-grid">
+                  <button class="pair-btn active" data-ap="0" type="button">Bài 2.32: (2;1;-3) &amp; (-2;-1;2)</button>
+                  <button class="pair-btn" data-ap="1" type="button">Bài 2.33: (2;1;-2) &amp; (0;-1;1)</button>
+                  <button class="pair-btn" data-ap="2" type="button">Bài 2.34: (-2;2;2) &amp; (1;-1;-2)</button>
+                  <button class="pair-btn" data-ap="3" type="button">Bài 2.40: (-2;1;2) &amp; (1;1;-1)</button>
+                </div>
+              </div>
+
+              <!-- Mode 3: Box 2.37 & 2.39 -->
+              <div id="ctrl-box" class="hidden">
+                <div style="font-size:13px; color:var(--text-main);">Hiển thị hình hộp $OABC.O'A'B'C'$ (Bài 2.39) với $O(0;0;0), A(2;3;1), C(-1;2;3), O'(1;-2;2)$ và kiểm chứng tính thẳng hàng $O, G, B'$ ($\overrightarrow{OG} = \dfrac{1}{3}\overrightarrow{OB'}$, tương tự Bài 2.37).</div>
+              </div>
+
+              <!-- Mode 4: Perp on Oz (Bài 2.38) -->
+              <div id="ctrl-perp" class="hidden">
+                <label style="font-size:13px; font-weight:700; display:block;">Bài 2.38b: Kéo điểm $M(0; 0; z)$ trên trục $Oz$ để $BM \perp AC$ ($\overrightarrow{BM}\cdot\overrightarrow{AC} = 0$) — Cao độ $z = $ <span id="valMz">3</span>
+                  <input id="slMz" type="range" min="-3" max="5" step="0.5" value="3" style="width:100%; max-width:400px; display:block; margin-top:4px;">
+                </label>
+              </div>
+            </div>
+
+            <div class="vec-metric-grid" id="simMetrics"></div>
+          </article>
+
+          <article class="glass-card card">
+            <h3 style="font-size:15.5px; font-weight:800; margin-bottom:10px;">🎯 3 Nhiệm vụ khám phá trực quan (Tự động chấm)</h3>
+            <div style="display:flex; flex-direction:column; gap:8px;">
+              <div style="display:flex; align-items:center; justify-content:space-between; gap:10px; padding:10px 12px; border-radius:10px; border:1px solid var(--border-soft);">
+                <span><b>Nhiệm vụ 1 (Bài 2.42):</b> Ở chế độ <i>Đèn treo trần</i>, kiểm tra khoảng cách khi đèn ở $B(1{,}5;\, 1{,}5;\, 0{,}4)$ rồi thử di chuyển đèn xa trần $z_B = 1{,}0\text{ m}$.</span>
+                <span class="sb-chip" id="mis-badge-0">Chưa xong</span>
+              </div>
+              <div style="display:flex; align-items:center; justify-content:space-between; gap:10px; padding:10px 12px; border-radius:10px; border:1px solid var(--border-soft);">
+                <span><b>Nhiệm vụ 2 (Bài 2.33):</b> Chuyển sang <i>Góc Oxyz</i> và chọn bộ vectơ <b>Bài 2.33</b> để quan sát góc tù $135^\circ$.</span>
+                <span class="sb-chip" id="mis-badge-1">Chưa xong</span>
+              </div>
+              <div style="display:flex; align-items:center; justify-content:space-between; gap:10px; padding:10px 12px; border-radius:10px; border:1px solid var(--border-soft);">
+                <span><b>Nhiệm vụ 3 (Bài 2.38b):</b> Chuyển sang <i>Vuông góc Oz</i> và kéo $z$ về đúng vị trí làm $\overrightarrow{BM}\cdot\overrightarrow{AC} = 0$ ($z = 1$).</span>
+                <span class="sb-chip" id="mis-badge-2">Chưa xong</span>
+              </div>
+            </div>
+          </article>
+        </section>
+
+        <!-- ===============================================================
+             VIEW 5: VÍ DỤ GỢI MỞ TỪNG BƯỚC (4 BÀI TỰ LUẬN SGK)
+             =============================================================== -->
+        <section id="view-examples" class="view-stack hidden">
+          <article class="glass-card card">
+            <h2 style="font-size:17px; font-weight:800; margin-bottom:4px;">💡 Ví dụ có gợi ý từng bước (Giải chi tiết Tự luận SGK Trang 74)</h2>
+            <p style="font-size:13px; color:var(--text-sub); margin-bottom:12px;">Bấm <b>Gợi ý bước tiếp</b> để tự giải trước khi mở toàn bộ lời giải.</p>
+            <div id="examplesContainer" class="view-stack">
+        <article class="sgk-box" style="margin-bottom:4px;">
+          <div class="sgk-box-title">Ví dụ 1 (SGK Bài 2.36 · Trang 74): Biểu diễn vectơ trong tứ diện</div>
+          <p style="margin-bottom:10px;">Cho tứ diện $ABCD$, lấy hai điểm $M, N$ thỏa mãn $\overrightarrow{MB} + 2\overrightarrow{MA} = \vec{0}$ và $\overrightarrow{NC} = 2\overrightarrow{DN}$. Hãy biểu diễn $\overrightarrow{MN}$ theo $\overrightarrow{AD}$ và $\overrightarrow{BC}$.</p>
+          <div id="ex-steps-0" style="display:flex; flex-direction:column; gap:6px; margin-bottom:10px;"></div>
+          <div style="display:flex; gap:8px; flex-wrap:wrap;">
+            <button class="btn btn-primary btn-sm" data-ex-next="0" type="button">💡 Gợi ý bước tiếp</button>
+            <button class="btn btn-soft btn-sm" data-ex-all="0" type="button">👁️ Hiện lời giải chi tiết</button>
+          </div>
+        </article>
+      
+        <article class="sgk-box" style="margin-bottom:4px;">
+          <div class="sgk-box-title">Ví dụ 2 (SGK Bài 2.37 · Trang 74): Chứng minh 3 điểm thẳng hàng trong hình hộp</div>
+          <p style="margin-bottom:10px;">Cho hình hộp $ABCD.A'B'C'D'$. Gọi $G$ là trọng tâm tam giác $BDA'$. a) Biểu diễn $\overrightarrow{AG}$ theo $\overrightarrow{AB}, \overrightarrow{AD}, \overrightarrow{AA'}$. b) Chứng tỏ $A, G, C'$ thẳng hàng.</p>
+          <div id="ex-steps-1" style="display:flex; flex-direction:column; gap:6px; margin-bottom:10px;"></div>
+          <div style="display:flex; gap:8px; flex-wrap:wrap;">
+            <button class="btn btn-primary btn-sm" data-ex-next="1" type="button">💡 Gợi ý bước tiếp</button>
+            <button class="btn btn-soft btn-sm" data-ex-all="1" type="button">👁️ Hiện lời giải chi tiết</button>
+          </div>
+        </article>
+      
+        <article class="sgk-box" style="margin-bottom:4px;">
+          <div class="sgk-box-title">Ví dụ 3 (SGK Bài 2.38 &amp; 2.41 · Trang 74): Vuông góc trên trục $Oz$ và thẳng hàng trên $(Oxy)$</div>
+          <p style="margin-bottom:10px;">Cho $A(2;-1;3), B(1;1;-1), C(-1;0;2)$. Tìm tọa độ trọng tâm $G$ của $\triangle ABC$ và tìm $M \in Oz$ sao cho $BM \perp AC$.</p>
+          <div id="ex-steps-2" style="display:flex; flex-direction:column; gap:6px; margin-bottom:10px;"></div>
+          <div style="display:flex; gap:8px; flex-wrap:wrap;">
+            <button class="btn btn-primary btn-sm" data-ex-next="2" type="button">💡 Gợi ý bước tiếp</button>
+            <button class="btn btn-soft btn-sm" data-ex-all="2" type="button">👁️ Hiện lời giải chi tiết</button>
+          </div>
+        </article>
+      
+        <article class="sgk-box" style="margin-bottom:4px;">
+          <div class="sgk-box-title">Ví dụ 4 (SGK Bài 2.42 · Trang 74): Bài toán thực tiễn chiếc đèn treo trần nhà</div>
+          <p style="margin-bottom:10px;">Chiếc đèn ban đầu cách trần $0{,}5\text{ m}$, cách hai tường vuông góc lần lượt $1{,}2\text{ m}$ và $1{,}6\text{ m}$. Di chuyển đến vị trí mới cách trần $0{,}4\text{ m}$, cách hai tường đều $1{,}5\text{ m}$. Tính khoảng cách giữa hai vị trí (làm tròn đến hàng phần mười).</p>
+          <div id="ex-steps-3" style="display:flex; flex-direction:column; gap:6px; margin-bottom:10px;"></div>
+          <div style="display:flex; gap:8px; flex-wrap:wrap;">
+            <button class="btn btn-primary btn-sm" data-ex-next="3" type="button">💡 Gợi ý bước tiếp</button>
+            <button class="btn btn-soft btn-sm" data-ex-all="3" type="button">👁️ Hiện lời giải chi tiết</button>
+          </div>
+        </article>
+      </div>
+          </article>
+        </section>
+
+        <!-- ===============================================================
+             VIEW 6: LUYỆN PHẢN XẠ NHANH
+             =============================================================== -->
+        <section id="view-drill" class="view-stack hidden">
+          <article class="glass-card card">
+            <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:10px; margin-bottom:10px;">
+              <div>
+                <h2 style="font-size:17px; font-weight:800; margin:0 0 3px;">⚡ Luyện phản xạ nhanh (Sinh đề tự động không giới hạn)</h2>
+                <p style="font-size:13px; color:var(--text-sub); margin:0;">Rèn tốc độ tính tọa độ tổ hợp vectơ, tích vô hướng, đỉnh thứ 4 hình bình hành và trọng tâm tam giác trong $Oxyz$.</p>
+              </div>
+              <select id="drillTopicSel" style="padding:7px 10px; border-radius:10px; border:1px solid var(--border-soft); background:var(--bg-850); color:var(--text-main); font-size:13px; font-weight:600;">
+                <option value="all">Tất cả dạng</option>
+                <option value="combo">Tổ hợp vectơ (Bài 2.29)</option>
+                <option value="dot">Tích vô hướng Oxyz (Bài 2.32)</option>
+                <option value="para">Đỉnh hình bình hành (Bài 2.30)</option>
+                <option value="cent">Trọng tâm tam giác (Bài 2.31)</option>
+              </select>
+            </div>
+            <div id="drillCard" class="sgk-box" style="margin-top:8px;">
+        <div class="q-prompt" style="margin-bottom:10px;">Trong $Oxyz$, cho $\vec{a} = $(-2;\, 0;\, 0)$$ và $\vec{b} = $(-1;\, 1;\, -1)$$. Tọa độ vectơ $3\vec{a} + \vec{b}$ là:</div>
+        <div class="opt-grid">
+          <button class="opt-btn" data-dopt="0" type="button"><b>A.</b> $(-6;\, 1;\, -2)$</button><button class="opt-btn" data-dopt="1" type="button"><b>B.</b> $(-5;\, -1;\, 1)$</button><button class="opt-btn" data-dopt="2" type="button"><b>C.</b> $(-7;\, 1;\, -1)$</button>
+        </div>
+        <div id="drillFeedback" class="ex-sol hidden" style="margin-top:10px;"></div>
+      </div>
+            <div style="display:flex; gap:8px; margin-top:10px; flex-wrap:wrap;">
+              <button id="btnNewDrill" class="btn btn-primary btn-sm" type="button">🔄 Sinh câu mới</button>
+              <span id="drillCounter" style="font-size:13px; font-weight:700; align-self:center; color:var(--text-sub);">Đã đúng: 0 câu</span>
+            </div>
+          </article>
+        </section>
+
+        <!-- ===============================================================
+             VIEW 7: BÀI TẬP RÈN LUYỆN (6 CÂU SGK TRANG 73)
+             =============================================================== -->
+        <section id="view-practice" class="view-stack hidden">
+          <article class="glass-card card">
+            <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:8px; margin-bottom:10px;">
+              <div>
+                <h2 style="font-size:17px; font-weight:800; margin:0 0 3px;">✍️ Bài tập rèn luyện (6 câu trích trực tiếp SGK Trang 73)</h2>
+                <p style="font-size:13px; color:var(--text-sub); margin:0;">Chọn đáp án để nhận chấm điểm tức thì và xem lời giải chi tiết.</p>
+              </div>
+              <span id="practiceScoreChip" class="sb-chip">0/6</span>
+            </div>
+            <div id="practiceContainer" class="view-stack"><article class="glass-card q-card">
+          <div class="q-prompt">Câu 1 (SGK Bài 2.25 · Tr. 73). Cho tứ diện $ABCD$. Gọi $G$ là trọng tâm của tam giác $BCD$. Khẳng định nào sau đây là <b>sai</b>?</div>
+          <div class="opt-grid">
+            <button class="opt-btn" data-pq="0" data-po="0" type="button"><b>A.</b> $\overrightarrow{BG} + \overrightarrow{CG} + \overrightarrow{DG} = \vec{0}$</button><button class="opt-btn" data-pq="0" data-po="1" type="button"><b>B.</b> $\overrightarrow{AB} + \overrightarrow{AC} + \overrightarrow{AD} = 3\overrightarrow{AG}$</button><button class="opt-btn" data-pq="0" data-po="2" type="button"><b>C.</b> $\overrightarrow{BC} + \overrightarrow{BD} = 3\overrightarrow{BG}$</button><button class="opt-btn" data-pq="0" data-po="3" type="button"><b>D.</b> $\overrightarrow{GA} + \overrightarrow{GB} + \overrightarrow{GC} + \overrightarrow{GD} = \vec{0}$</button>
+          </div>
+          <div class="ex-sol hidden"><b>Giải thích:</b> Vì $G$ là trọng tâm $\triangle BCD$ nên $\overrightarrow{GB}+\overrightarrow{GC}+\overrightarrow{GD}=\vec{0}$, suy ra $\overrightarrow{GA}+\overrightarrow{GB}+\overrightarrow{GC}+\overrightarrow{GD}=\overrightarrow{GA}\ne\vec{0}$.</div>
+        </article><article class="glass-card q-card">
+          <div class="q-prompt">Câu 2 (SGK Bài 2.26 · Tr. 73). Cho hình hộp $ABCD.A'B'C'D'$. Gọi $M$ là trung điểm của đoạn thẳng $CC'$. Vectơ $\overrightarrow{AM}$ bằng:</div>
+          <div class="opt-grid">
+            <button class="opt-btn" data-pq="1" data-po="0" type="button"><b>A.</b> $\overrightarrow{AB} + \overrightarrow{AD} + \overrightarrow{AA'}$</button><button class="opt-btn" data-pq="1" data-po="1" type="button"><b>B.</b> $\overrightarrow{AB} + \overrightarrow{AD} + \dfrac{1}{2}\overrightarrow{AA'}$</button><button class="opt-btn" data-pq="1" data-po="2" type="button"><b>C.</b> $\overrightarrow{AB} + \dfrac{1}{2}\overrightarrow{AD} + \dfrac{1}{2}\overrightarrow{AA'}$</button><button class="opt-btn" data-pq="1" data-po="3" type="button"><b>D.</b> $\dfrac{1}{2}\overrightarrow{AB} + \overrightarrow{AD} + \overrightarrow{AA'}$</button>
+          </div>
+          <div class="ex-sol hidden"><b>Giải thích:</b> $\overrightarrow{AM} = \overrightarrow{AC} + \overrightarrow{CM} = \overrightarrow{AB} + \overrightarrow{AD} + \dfrac{1}{2}\overrightarrow{AA'}$.</div>
+        </article><article class="glass-card q-card">
+          <div class="q-prompt">Câu 3 (SGK Bài 2.28 · Tr. 73). Cho tứ diện đều $ABCD$ có độ dài cạnh bằng $a$. Gọi $M$ là trung điểm của đoạn thẳng $CD$. Tích vô hướng $\overrightarrow{AB}\cdot\overrightarrow{AM}$ bằng:</div>
+          <div class="opt-grid">
+            <button class="opt-btn" data-pq="2" data-po="0" type="button"><b>A.</b> $\dfrac{a^2}{4}$</button><button class="opt-btn" data-pq="2" data-po="1" type="button"><b>B.</b> $\dfrac{a^2}{2}$</button><button class="opt-btn" data-pq="2" data-po="2" type="button"><b>C.</b> $\dfrac{a^2}{3}$</button><button class="opt-btn" data-pq="2" data-po="3" type="button"><b>D.</b> $a^2$</button>
+          </div>
+          <div class="ex-sol hidden"><b>Giải thích:</b> $\overrightarrow{AB}\cdot\overrightarrow{AM} = \dfrac{1}{2}(\overrightarrow{AB}\cdot\overrightarrow{AC} + \overrightarrow{AB}\cdot\overrightarrow{AD}) = \dfrac{1}{2}\left(\dfrac{a^2}{2}+\dfrac{a^2}{2}\right) = \dfrac{a^2}{2}$.</div>
+        </article><article class="glass-card q-card">
+          <div class="q-prompt">Câu 4 (SGK Bài 2.29 · Tr. 73). Trong $Oxyz$, cho $\vec{a}=(1;-2;2), \vec{b}=(-2;0;3)$. Khẳng định nào dưới đây là <b>sai</b>?</div>
+          <div class="opt-grid">
+            <button class="opt-btn" data-pq="3" data-po="0" type="button"><b>A.</b> $\vec{a}+\vec{b}=(-1;-2;5)$</button><button class="opt-btn" data-pq="3" data-po="1" type="button"><b>B.</b> $\vec{a}-\vec{b}=(3;-2;-1)$</button><button class="opt-btn" data-pq="3" data-po="2" type="button"><b>C.</b> $3\vec{a}=(3;-2;2)$</button><button class="opt-btn" data-pq="3" data-po="3" type="button"><b>D.</b> $2\vec{a}+\vec{b}=(0;-4;7)$</button>
+          </div>
+          <div class="ex-sol hidden"><b>Giải thích:</b> $3\vec{a} = (3\cdot 1;\, 3(-2);\, 3\cdot 2) = (3; -6; 6) \ne (3; -2; 2)$.</div>
+        </article><article class="glass-card q-card">
+          <div class="q-prompt">Câu 5 (SGK Bài 2.30 · Tr. 73). Trong $Oxyz$, cho hình bình hành $ABCD$ có $A(-1;0;3), B(2;1;-1), C(3;2;2)$. Tọa độ của điểm $D$ là:</div>
+          <div class="opt-grid">
+            <button class="opt-btn" data-pq="4" data-po="0" type="button"><b>A.</b> $(2;-1;0)$</button><button class="opt-btn" data-pq="4" data-po="1" type="button"><b>B.</b> $(0;-1;-6)$</button><button class="opt-btn" data-pq="4" data-po="2" type="button"><b>C.</b> $(0;1;6)$</button><button class="opt-btn" data-pq="4" data-po="3" type="button"><b>D.</b> $(-2;1;0)$</button>
+          </div>
+          <div class="ex-sol hidden"><b>Giải thích:</b> $\overrightarrow{AD} = \overrightarrow{BC} = (1;1;3) \Rightarrow D = A + (1;1;3) = (0; 1; 6)$.</div>
+        </article><article class="glass-card q-card">
+          <div class="q-prompt">Câu 6 (SGK Bài 2.34 · Tr. 74). Trong $Oxyz$, cho $\vec{a}=(-2;2;2), \vec{b}=(1;-1;-2)$. Côsin của góc giữa hai vectơ $\vec{a}, \vec{b}$ bằng:</div>
+          <div class="opt-grid">
+            <button class="opt-btn" data-pq="5" data-po="0" type="button"><b>A.</b> $\dfrac{-2\sqrt{2}}{3}$</button><button class="opt-btn" data-pq="5" data-po="1" type="button"><b>B.</b> $\dfrac{2\sqrt{2}}{3}$</button><button class="opt-btn" data-pq="5" data-po="2" type="button"><b>C.</b> $\dfrac{\sqrt{2}}{3}$</button><button class="opt-btn" data-pq="5" data-po="3" type="button"><b>D.</b> $\dfrac{-\sqrt{2}}{3}$</button>
+          </div>
+          <div class="ex-sol hidden"><b>Giải thích:</b> $\cos(\vec{a},\vec{b}) = \dfrac{-2-2-4}{\sqrt{12}\cdot\sqrt{6}} = \dfrac{-8}{6\sqrt{2}} = \dfrac{-2\sqrt{2}}{3}$.</div>
+        </article></div>
+          </article>
+        </section>
+
+        <!-- ===============================================================
+             VIEW 8: TỪ VỰNG CHUYÊN NGÀNH (CHỈ PHÁT ÂM TIẾNG ANH 🔊 EN)
+             =============================================================== -->
+        <section id="view-vocab" class="view-stack hidden">
+          <article class="glass-card card">
+            <h2 style="font-size:17px; font-weight:800; margin-bottom:4px;">🔊 Từ vựng chuyên ngành Chương II (Tiếng Anh + IPA + Phát âm EN)</h2>
+            <p style="font-size:13px; color:var(--text-sub); margin-bottom:12px;">Bấm nút <b>🔊 EN</b> để nghe phát âm tiếng Anh chuẩn, kèm thuật ngữ và khái niệm ngắn gọn bằng tiếng Việt.</p>
+            <div id="vocabGrid" class="vocab-grid">
+        <article class="glass-card vocab-card">
+          <div class="vocab-en-row">
+            <div>
+              <div class="vocab-en" style="font-size:15px; font-weight:800; color:var(--sky-600, #0284c7);">Cartesian coordinate system</div>
+              <div class="vocab-ipa" style="font-size:12.5px; color:var(--text-sub); font-family:monospace;">/kɑːrˈtiːʒən koʊˈɔːrdɪnət ˈsɪstəm/</div>
+            </div>
+            <button class="btn btn-soft btn-sm" data-tts-en="0" type="button" title="Nghe phát âm tiếng Anh">🔊 EN</button>
+          </div>
+          <div class="vocab-vi vocab-vi-title">Hệ trục tọa độ Đề-các Oxyz</div>
+          <div class="vocab-def">Hệ gồm ba trục Ox, Oy, Oz đôi một vuông góc tại gốc tọa độ O.</div>
+        </article>
+      
+        <article class="glass-card vocab-card">
+          <div class="vocab-en-row">
+            <div>
+              <div class="vocab-en" style="font-size:15px; font-weight:800; color:var(--sky-600, #0284c7);">Coordinates of a point</div>
+              <div class="vocab-ipa" style="font-size:12.5px; color:var(--text-sub); font-family:monospace;">/koʊˈɔːrdɪnəts əv ə pɔɪnt/</div>
+            </div>
+            <button class="btn btn-soft btn-sm" data-tts-en="1" type="button" title="Nghe phát âm tiếng Anh">🔊 EN</button>
+          </div>
+          <div class="vocab-vi vocab-vi-title">Tọa độ của một điểm</div>
+          <div class="vocab-def">Bộ ba số $(x; y; z)$ sao cho $\overrightarrow{OM} = x\vec{i} + y\vec{j} + z\vec{k}$.</div>
+        </article>
+      
+        <article class="glass-card vocab-card">
+          <div class="vocab-en-row">
+            <div>
+              <div class="vocab-en" style="font-size:15px; font-weight:800; color:var(--sky-600, #0284c7);">Unit vector</div>
+              <div class="vocab-ipa" style="font-size:12.5px; color:var(--text-sub); font-family:monospace;">/ˈjuːnɪt ˈvektər/</div>
+            </div>
+            <button class="btn btn-soft btn-sm" data-tts-en="2" type="button" title="Nghe phát âm tiếng Anh">🔊 EN</button>
+          </div>
+          <div class="vocab-vi vocab-vi-title">Vectơ đơn vị</div>
+          <div class="vocab-def">Vectơ có độ dài bằng $1$; trên ba trục tọa độ là $\vec{i}, \vec{j}, \vec{k}$.</div>
+        </article>
+      
+        <article class="glass-card vocab-card">
+          <div class="vocab-en-row">
+            <div>
+              <div class="vocab-en" style="font-size:15px; font-weight:800; color:var(--sky-600, #0284c7);">Parallelepiped rule</div>
+              <div class="vocab-ipa" style="font-size:12.5px; color:var(--text-sub); font-family:monospace;">/ˌpærəlelɪˈpaɪped ruːl/</div>
+            </div>
+            <button class="btn btn-soft btn-sm" data-tts-en="3" type="button" title="Nghe phát âm tiếng Anh">🔊 EN</button>
+          </div>
+          <div class="vocab-vi vocab-vi-title">Quy tắc hình hộp</div>
+          <div class="vocab-def">Trong hình hộp $ABCD.A'B'C'D'$, ta có $\overrightarrow{AB}+\overrightarrow{AD}+\overrightarrow{AA'}=\overrightarrow{AC'}$.</div>
+        </article>
+      
+        <article class="glass-card vocab-card">
+          <div class="vocab-en-row">
+            <div>
+              <div class="vocab-en" style="font-size:15px; font-weight:800; color:var(--sky-600, #0284c7);">Centroid of a triangle</div>
+              <div class="vocab-ipa" style="font-size:12.5px; color:var(--text-sub); font-family:monospace;">/ˈsentrɔɪd əv ə ˈtraɪæŋɡəl/</div>
+            </div>
+            <button class="btn btn-soft btn-sm" data-tts-en="4" type="button" title="Nghe phát âm tiếng Anh">🔊 EN</button>
+          </div>
+          <div class="vocab-vi vocab-vi-title">Trọng tâm tam giác</div>
+          <div class="vocab-def">Điểm $G = \left(\dfrac{x_A+x_B+x_C}{3};\, \dfrac{y_A+y_B+y_C}{3};\, \dfrac{z_A+z_B+z_C}{3}\right)$.</div>
+        </article>
+      
+        <article class="glass-card vocab-card">
+          <div class="vocab-en-row">
+            <div>
+              <div class="vocab-en" style="font-size:15px; font-weight:800; color:var(--sky-600, #0284c7);">Midpoint formula</div>
+              <div class="vocab-ipa" style="font-size:12.5px; color:var(--text-sub); font-family:monospace;">/ˈmɪdpɔɪnt ˈfɔːrmjələ/</div>
+            </div>
+            <button class="btn btn-soft btn-sm" data-tts-en="5" type="button" title="Nghe phát âm tiếng Anh">🔊 EN</button>
+          </div>
+          <div class="vocab-vi vocab-vi-title">Công thức trung điểm</div>
+          <div class="vocab-def">Trung điểm $M$ của $AB$ có tọa độ $M = \dfrac{A + B}{2}$.</div>
+        </article>
+      
+        <article class="glass-card vocab-card">
+          <div class="vocab-en-row">
+            <div>
+              <div class="vocab-en" style="font-size:15px; font-weight:800; color:var(--sky-600, #0284c7);">Collinear points</div>
+              <div class="vocab-ipa" style="font-size:12.5px; color:var(--text-sub); font-family:monospace;">/kəˈlɪniər pɔɪnts/</div>
+            </div>
+            <button class="btn btn-soft btn-sm" data-tts-en="6" type="button" title="Nghe phát âm tiếng Anh">🔊 EN</button>
+          </div>
+          <div class="vocab-vi vocab-vi-title">Các điểm thẳng hàng</div>
+          <div class="vocab-def">Ba điểm $A, B, C$ thẳng hàng khi và chỉ khi $\overrightarrow{AB} = k\overrightarrow{AC}$ ($k\in\mathbb{R}$).</div>
+        </article>
+      
+        <article class="glass-card vocab-card">
+          <div class="vocab-en-row">
+            <div>
+              <div class="vocab-en" style="font-size:15px; font-weight:800; color:var(--sky-600, #0284c7);">Dot product</div>
+              <div class="vocab-ipa" style="font-size:12.5px; color:var(--text-sub); font-family:monospace;">/dɒt ˈprɒdʌkt/</div>
+            </div>
+            <button class="btn btn-soft btn-sm" data-tts-en="7" type="button" title="Nghe phát âm tiếng Anh">🔊 EN</button>
+          </div>
+          <div class="vocab-vi vocab-vi-title">Tích vô hướng</div>
+          <div class="vocab-def">Biểu thức tọa độ $\vec{a}\cdot\vec{b} = a_1b_1 + a_2b_2 + a_3b_3$.</div>
+        </article>
+      
+        <article class="glass-card vocab-card">
+          <div class="vocab-en-row">
+            <div>
+              <div class="vocab-en" style="font-size:15px; font-weight:800; color:var(--sky-600, #0284c7);">Orthogonal vectors</div>
+              <div class="vocab-ipa" style="font-size:12.5px; color:var(--text-sub); font-family:monospace;">/ɔːrˈθɒɡənəl ˈvektərz/</div>
+            </div>
+            <button class="btn btn-soft btn-sm" data-tts-en="8" type="button" title="Nghe phát âm tiếng Anh">🔊 EN</button>
+          </div>
+          <div class="vocab-vi vocab-vi-title">Hai vectơ vuông góc</div>
+          <div class="vocab-def">Hai vectơ $\vec{a} \perp \vec{b} \iff \vec{a}\cdot\vec{b} = 0$.</div>
+        </article>
+      
+        <article class="glass-card vocab-card">
+          <div class="vocab-en-row">
+            <div>
+              <div class="vocab-en" style="font-size:15px; font-weight:800; color:var(--sky-600, #0284c7);">Euclidean distance</div>
+              <div class="vocab-ipa" style="font-size:12.5px; color:var(--text-sub); font-family:monospace;">/juːˈklɪdiən ˈdɪstəns/</div>
+            </div>
+            <button class="btn btn-soft btn-sm" data-tts-en="9" type="button" title="Nghe phát âm tiếng Anh">🔊 EN</button>
+          </div>
+          <div class="vocab-vi vocab-vi-title">Khoảng cách giữa hai điểm</div>
+          <div class="vocab-def">$AB = \sqrt{(x_B-x_A)^2 + (y_B-y_A)^2 + (z_B-z_A)^2}$.</div>
+        </article>
+      
+        <article class="glass-card vocab-card">
+          <div class="vocab-en-row">
+            <div>
+              <div class="vocab-en" style="font-size:15px; font-weight:800; color:var(--sky-600, #0284c7);">Regular tetrahedron</div>
+              <div class="vocab-ipa" style="font-size:12.5px; color:var(--text-sub); font-family:monospace;">/ˈreɡjələr ˌtetrəˈhiːdrən/</div>
+            </div>
+            <button class="btn btn-soft btn-sm" data-tts-en="10" type="button" title="Nghe phát âm tiếng Anh">🔊 EN</button>
+          </div>
+          <div class="vocab-vi vocab-vi-title">Tứ diện đều</div>
+          <div class="vocab-def">Hình chóp tam giác có tất cả 6 cạnh bằng nhau và 4 mặt là tam giác đều.</div>
+        </article>
+      
+        <article class="glass-card vocab-card">
+          <div class="vocab-en-row">
+            <div>
+              <div class="vocab-en" style="font-size:15px; font-weight:800; color:var(--sky-600, #0284c7);">Coordinate plane</div>
+              <div class="vocab-ipa" style="font-size:12.5px; color:var(--text-sub); font-family:monospace;">/koʊˈɔːrdɪnət pleɪn/</div>
+            </div>
+            <button class="btn btn-soft btn-sm" data-tts-en="11" type="button" title="Nghe phát âm tiếng Anh">🔊 EN</button>
+          </div>
+          <div class="vocab-vi vocab-vi-title">Mặt phẳng tọa độ</div>
+          <div class="vocab-def">Ba mặt phẳng $(Oxy): z=0$, $(Oyz): x=0$ và $(Ozx): y=0$.</div>
+        </article>
+      </div>
+          </article>
+        </section>
+
+        <!-- ===============================================================
+             VIEW 9: ĐỀ ÔN TẬP 25 PHÚT (6 TN + 2 ĐÚNG/SAI + 4 TRẢ LỜI NGẮN = 10Đ)
+             =============================================================== -->
+        <section id="view-exam" class="view-stack hidden">
+          <article class="glass-card card">
+            <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:10px;">
+              <div>
+                <h2 style="font-size:17px; font-weight:800; margin:0 0 3px;">📝 Đề Ôn Tập Cuối Chương II (3 phần GDPT 2018 · 25 phút · 10 điểm)</h2>
+                <p style="font-size:13px; color:var(--text-sub); margin:0;">Phần I: 6 câu TN (3,0đ) · Phần II: 2 câu Đúng/Sai (4,0đ) · Phần III: 4 câu Trả lời ngắn (3,0đ).</p>
+              </div>
+              <div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
+                <span id="examTimer" style="font-size:15px; font-weight:800; padding:6px 12px; border-radius:10px; background:var(--bg-850); border:1px solid var(--border-soft);">⏱️ 25:00</span>
+                <button id="btnToggleTimer" class="btn btn-soft btn-sm" type="button">Bắt đầu</button>
+                <button id="btnSubmitExam" class="btn btn-primary btn-sm" type="button">✅ Nộp bài &amp; Chấm điểm</button>
+                <button id="btnRetakeExam" class="btn btn-dark btn-sm" type="button">↺ Làm lại đề</button>
+              </div>
+            </div>
+
+            <!-- TOAN12_SHEETS_UI_V1_START -->
+            <div style="margin-top:12px; padding:12px 14px; border-radius:12px; border:1px solid var(--border-soft); background:var(--bg-850); display:flex; flex-wrap:wrap; gap:10px; align-items:center; justify-content:space-between;">
+              <div style="display:flex; flex-wrap:wrap; gap:8px; align-items:center; flex:1 1 320px;">
+                <span style="font-size:12.5px; font-weight:700;">Thông tin nộp bài:</span>
+                <input id="stuNameInput" type="text" placeholder="Họ và tên học sinh..." style="flex:1 1 160px; padding:7px 10px; border-radius:8px; border:1px solid var(--border-soft); background:var(--bg-900, #fff); color:var(--text-main); font-size:13px;">
+                <input id="stuClassInput" type="text" placeholder="Lớp (VD: 12A1)" style="width:115px; padding:7px 10px; border-radius:8px; border:1px solid var(--border-soft); background:var(--bg-900, #fff); color:var(--text-main); font-size:13px;">
+              </div>
+              <div style="display:flex; align-items:center; gap:8px;">
+                <span id="webhookBadge" style="font-size:11.5px; font-weight:700; padding:4px 9px; border-radius:999px; background:var(--orange-bg); color:var(--orange-600); border:1px solid var(--orange-bd);">Chưa gắn link Sheets</span>
+                <button id="btnToggleWebhookCfg" type="button" class="btn btn-soft btn-sm" style="font-size:12px; padding:5px 10px;">⚙️ Link Sheets (GV)</button>
+              </div>
+              <div id="webhookCfgPanel" class="hidden" style="width:100%; margin-top:4px; padding-top:10px; border-top:1px dashed var(--border-soft); display:flex; flex-wrap:wrap; gap:8px; align-items:center;">
+                <input id="webhookUrlInput" type="url" placeholder="Dán link Google Apps Script Web App (https://script.google.com/macros/s/.../exec)" style="flex:1 1 280px; padding:7px 10px; border-radius:8px; border:1px solid var(--border-soft); background:var(--bg-900, #fff); color:var(--text-main); font-size:12.5px;">
+                <button id="btnSaveWebhookUrl" type="button" class="btn btn-primary btn-sm">💾 Lưu link</button>
+                <button id="btnTestWebhook" type="button" class="btn btn-soft btn-sm">🧪 Gửi thử 1 dòng</button>
+              </div>
+            </div>
+            <div id="webhookStatusMsg" class="hidden" style="margin-top:8px; padding:9px 12px; border-radius:10px; font-size:12.5px; font-weight:600;"></div>
+            <!-- TOAN12_SHEETS_UI_V1_END -->
+          </article>
+
+          <div id="scoreBanner" class="score-banner hidden"></div>
+          <div id="examContainer" class="view-stack"><h3 style="font-size:15px; font-weight:800; color:var(--sky-300);">PHẦN I. Trắc nghiệm nhiều lựa chọn (6 câu · 3,0 điểm)</h3><article class="glass-card q-card"><div class="q-prompt">Câu 1 (SGK Bài 2.27 · Tr. 73). Cho hình hộp $ABCD.A'B'C'D'$. Khẳng định nào dưới đây là <b>sai</b>?</div><div class="opt-grid">
+          <button class="opt-btn" data-emc="0" data-eo="0" type="button"><b>A.</b> $\overrightarrow{AB}+\overrightarrow{CC'}=\overrightarrow{AB'}$</button><button class="opt-btn" data-emc="0" data-eo="1" type="button"><b>B.</b> $\overrightarrow{AB}+\overrightarrow{AD}+\overrightarrow{AA'}=\overrightarrow{AC'}$</button><button class="opt-btn" data-emc="0" data-eo="2" type="button"><b>C.</b> $\overrightarrow{AD}+\overrightarrow{BB'}=\overrightarrow{AD'}$</button><button class="opt-btn" data-emc="0" data-eo="3" type="button"><b>D.</b> $\overrightarrow{AB}+\overrightarrow{CC'}=\overrightarrow{AC'}$</button>
+        </div><div class="ex-sol hidden"><b>Giải thích:</b> $\overrightarrow{AB}+\overrightarrow{CC'}=\overrightarrow{AB}+\overrightarrow{BB'}=\overrightarrow{AB'}\ne\overrightarrow{AC'}$.</div></article><article class="glass-card q-card"><div class="q-prompt">Câu 2 (SGK Bài 2.31 · Tr. 73). Trong $Oxyz$, cho $A(1;0;-1), B(0;-1;2)$ và trọng tâm $G(2;1;0)$ của $\triangle ABC$. Tọa độ của điểm $C$ là:</div><div class="opt-grid">
+          <button class="opt-btn" data-emc="1" data-eo="0" type="button"><b>A.</b> $(5;4;-1)$</button><button class="opt-btn" data-emc="1" data-eo="1" type="button"><b>B.</b> $(-5;-4;1)$</button><button class="opt-btn" data-emc="1" data-eo="2" type="button"><b>C.</b> $(1;2;-1)$</button><button class="opt-btn" data-emc="1" data-eo="3" type="button"><b>D.</b> $(-1;-2;1)$</button>
+        </div><div class="ex-sol hidden"><b>Giải thích:</b> $C = 3G - A - B = (6-1-0;\, 3-0+1;\, 0+1-2) = (5; 4; -1)$.</div></article><article class="glass-card q-card"><div class="q-prompt">Câu 3 (SGK Bài 2.32 · Tr. 73). Trong $Oxyz$, cho $\vec{a}=(2;1;-3), \vec{b}=(-2;-1;2)$. Tích vô hướng $\vec{a}\cdot\vec{b}$ bằng:</div><div class="opt-grid">
+          <button class="opt-btn" data-emc="2" data-eo="0" type="button"><b>A.</b> $-2$</button><button class="opt-btn" data-emc="2" data-eo="1" type="button"><b>B.</b> $-11$</button><button class="opt-btn" data-emc="2" data-eo="2" type="button"><b>C.</b> $11$</button><button class="opt-btn" data-emc="2" data-eo="3" type="button"><b>D.</b> $2$</button>
+        </div><div class="ex-sol hidden"><b>Giải thích:</b> $\vec{a}\cdot\vec{b} = 2(-2) + 1(-1) + (-3)(2) = -11$.</div></article><article class="glass-card q-card"><div class="q-prompt">Câu 4 (SGK Bài 2.33 · Tr. 73). Trong $Oxyz$, cho $\vec{a}=(2;1;-2), \vec{b}=(0;-1;1)$. Góc giữa hai vectơ $\vec{a}, \vec{b}$ bằng:</div><div class="opt-grid">
+          <button class="opt-btn" data-emc="3" data-eo="0" type="button"><b>A.</b> $60^\circ$</button><button class="opt-btn" data-emc="3" data-eo="1" type="button"><b>B.</b> $135^\circ$</button><button class="opt-btn" data-emc="3" data-eo="2" type="button"><b>C.</b> $120^\circ$</button><button class="opt-btn" data-emc="3" data-eo="3" type="button"><b>D.</b> $45^\circ$</button>
+        </div><div class="ex-sol hidden"><b>Giải thích:</b> $\cos(\vec{a},\vec{b}) = \dfrac{-3}{3\sqrt{2}} = -\dfrac{\sqrt{2}}{2} \Rightarrow 135^\circ$.</div></article><article class="glass-card q-card"><div class="q-prompt">Câu 5 (SGK Bài 2.40c · Tr. 74). Trong $Oxyz$, cho $\vec{a}=(-2;1;2), \vec{b}=(1;1;-1)$. Giá trị của $\cos(\vec{a},\vec{b})$ bằng:</div><div class="opt-grid">
+          <button class="opt-btn" data-emc="4" data-eo="0" type="button"><b>A.</b> $\dfrac{\sqrt{3}}{3}$</button><button class="opt-btn" data-emc="4" data-eo="1" type="button"><b>B.</b> $-\dfrac{\sqrt{3}}{3}$</button><button class="opt-btn" data-emc="4" data-eo="2" type="button"><b>C.</b> $-\dfrac{1}{3}$</button><button class="opt-btn" data-emc="4" data-eo="3" type="button"><b>D.</b> $\dfrac{1}{3}$</button>
+        </div><div class="ex-sol hidden"><b>Giải thích:</b> $\vec{a}\cdot\vec{b}=-3,\; |\vec{a}|=3,\; |\vec{b}|=\sqrt{3} \Rightarrow \cos(\vec{a},\vec{b})=-\dfrac{\sqrt{3}}{3}$.</div></article><article class="glass-card q-card"><div class="q-prompt">Câu 6 (SGK Bài 2.41a · Tr. 74). Trong $Oxyz$, cho $A(4;2;-1), B(1;-1;2)$. Độ dài đoạn thẳng $AB$ bằng:</div><div class="opt-grid">
+          <button class="opt-btn" data-emc="5" data-eo="0" type="button"><b>A.</b> $3$</button><button class="opt-btn" data-emc="5" data-eo="1" type="button"><b>B.</b> $3\sqrt{2}$</button><button class="opt-btn" data-emc="5" data-eo="2" type="button"><b>C.</b> $3\sqrt{3}$</button><button class="opt-btn" data-emc="5" data-eo="3" type="button"><b>D.</b> $9$</button>
+        </div><div class="ex-sol hidden"><b>Giải thích:</b> $\overrightarrow{AB}=(-3;-3;3) \Rightarrow AB = \sqrt{9+9+9} = 3\sqrt{3}$.</div></article><h3 style="font-size:15px; font-weight:800; color:var(--sky-300); margin-top:8px;">PHẦN II. Trắc nghiệm Đúng / Sai (2 câu · 4,0 điểm)</h3><article class="glass-card q-card"><div class="q-prompt">Câu 7 (SGK Bài 2.38 &amp; 2.41 · Trang 74). Trong $Oxyz$, cho $A(2;-1;3), B(1;1;-1), C(-1;0;2)$. Xét tính Đúng/Sai:</div><div class="tf-row"><div style="flex:1; font-size:14px;">a) Tọa độ trọng tâm $G$ của $\triangle ABC$ là $G\left(\dfrac{2}{3};\, 0;\, \dfrac{4}{3}\right)$.</div><div style="display:flex; gap:6px; flex-shrink:0;"><button class="tf-btn" data-etf="0_0" data-val="1" type="button">Đúng</button><button class="tf-btn" data-etf="0_0" data-val="0" type="button">Sai</button></div></div><div class="tf-row"><div style="flex:1; font-size:14px;">b) $\overrightarrow{AC} = (-3; 1; -1)$.</div><div style="display:flex; gap:6px; flex-shrink:0;"><button class="tf-btn" data-etf="0_1" data-val="1" type="button">Đúng</button><button class="tf-btn" data-etf="0_1" data-val="0" type="button">Sai</button></div></div><div class="tf-row"><div style="flex:1; font-size:14px;">c) Điểm $M(0; 0; 1) \in Oz$ thỏa mãn $BM \perp AC$.</div><div style="display:flex; gap:6px; flex-shrink:0;"><button class="tf-btn" data-etf="0_2" data-val="1" type="button">Đúng</button><button class="tf-btn" data-etf="0_2" data-val="0" type="button">Sai</button></div></div><div class="tf-row"><div style="flex:1; font-size:14px;">d) Độ dài đoạn thẳng $AC$ bằng $11$.</div><div style="display:flex; gap:6px; flex-shrink:0;"><button class="tf-btn" data-etf="0_3" data-val="1" type="button">Đúng</button><button class="tf-btn" data-etf="0_3" data-val="0" type="button">Sai</button></div></div><div class="ex-sol hidden"><b>Giải thích:</b> a, b, c đều đúng (theo Bài 2.38). Câu d sai vì $AC = \sqrt{(-3)^2 + 1^2 + (-1)^2} = \sqrt{11}$ (không phải $11$).</div></article><article class="glass-card q-card"><div class="q-prompt">Câu 8 (SGK Bài 2.39 &amp; 2.42 · Trang 74). Cho hình hộp $OABC.O'A'B'C'$ có $O(0;0;0), A(2;3;1), C(-1;2;3), O'(1;-2;2)$. Xét các mệnh đề:</div><div class="tf-row"><div style="flex:1; font-size:14px;">a) Tọa độ đỉnh $B$ là $(1; 5; 4)$.</div><div style="display:flex; gap:6px; flex-shrink:0;"><button class="tf-btn" data-etf="1_0" data-val="1" type="button">Đúng</button><button class="tf-btn" data-etf="1_0" data-val="0" type="button">Sai</button></div></div><div class="tf-row"><div style="flex:1; font-size:14px;">b) Tọa độ đỉnh $A'$ là $(3; 1; 3)$.</div><div style="display:flex; gap:6px; flex-shrink:0;"><button class="tf-btn" data-etf="1_1" data-val="1" type="button">Đúng</button><button class="tf-btn" data-etf="1_1" data-val="0" type="button">Sai</button></div></div><div class="tf-row"><div style="flex:1; font-size:14px;">c) Tọa độ đỉnh $C'$ là $(0; 0; 5)$.</div><div style="display:flex; gap:6px; flex-shrink:0;"><button class="tf-btn" data-etf="1_2" data-val="1" type="button">Đúng</button><button class="tf-btn" data-etf="1_2" data-val="0" type="button">Sai</button></div></div><div class="tf-row"><div style="flex:1; font-size:14px;">d) Tọa độ đỉnh $B'$ là $(2; 5; 6)$.</div><div style="display:flex; gap:6px; flex-shrink:0;"><button class="tf-btn" data-etf="1_3" data-val="1" type="button">Đúng</button><button class="tf-btn" data-etf="1_3" data-val="0" type="button">Sai</button></div></div><div class="ex-sol hidden"><b>Giải thích:</b> a, b, c đúng. Câu d sai vì $B' = B + O' = (1+1;\, 5-2;\, 4+2) = (2; 3; 6)$.</div></article><h3 style="font-size:15px; font-weight:800; color:var(--sky-300); margin-top:8px;">PHẦN III. Trả lời ngắn (4 câu · 3,0 điểm)</h3><article class="glass-card q-card"><div class="q-prompt">Câu 9 (SGK Bài 2.38b · Tr. 74). Cho $A(2;-1;3), B(1;1;-1), C(-1;0;2)$. Điểm $M(0;0;z) \in Oz$ thỏa mãn $BM \perp AC$. Tìm $z$.</div><div style="display:flex; align-items:center; gap:10px; flex-wrap:wrap;">
+          <input class="sa-input" data-esa="0" type="text" value="" placeholder="Nhập số...">
+          
+        </div><div class="ex-sol hidden"><b>Lời giải:</b> $\overrightarrow{BM}\cdot\overrightarrow{AC} = 3 - 1 - (z+1) = 0 \iff z = 1$.</div></article><article class="glass-card q-card"><div class="q-prompt">Câu 10 (SGK Bài 2.40b · Tr. 74). Cho $\vec{a}=(-2;1;2), \vec{b}=(1;1;-1)$ và $\vec{u}=\vec{a}-2\vec{b}$. Tính bình phương độ dài $|\vec{u}|^2$.</div><div style="display:flex; align-items:center; gap:10px; flex-wrap:wrap;">
+          <input class="sa-input" data-esa="1" type="text" value="" placeholder="Nhập số...">
+          
+        </div><div class="ex-sol hidden"><b>Lời giải:</b> $\vec{u}=(-4;-1;4) \Rightarrow |\vec{u}|^2 = (-4)^2 + (-1)^2 + 4^2 = 33$.</div></article><article class="glass-card q-card"><div class="q-prompt">Câu 11 (SGK Bài 2.41c · Tr. 74). Cho $A(4;2;-1), B(1;-1;2)$. Điểm $N(x; y; 0) \in (Oxy)$ thẳng hàng với $A, B$. Tính tổng $x + y$.</div><div style="display:flex; align-items:center; gap:10px; flex-wrap:wrap;">
+          <input class="sa-input" data-esa="2" type="text" value="" placeholder="Nhập số...">
+          
+        </div><div class="ex-sol hidden"><b>Lời giải:</b> $N(3; 1; 0) \Rightarrow x + y = 3 + 1 = 4$.</div></article><article class="glass-card q-card"><div class="q-prompt">Câu 12 (SGK Bài 2.42b · Tr. 74). Chiếc đèn treo trần di chuyển từ $A(1{,}2; 1{,}6; 0{,}5)$ đến $B(1{,}5; 1{,}5; 0{,}4)$ (đơn vị mét). Khoảng cách giữa hai vị trí (làm tròn đến chữ số thập phân thứ nhất) là bao nhiêu mét?</div><div style="display:flex; align-items:center; gap:10px; flex-wrap:wrap;">
+          <input class="sa-input" data-esa="3" type="text" value="" placeholder="Nhập số...">
+          
+        </div><div class="ex-sol hidden"><b>Lời giải:</b> $AB = \sqrt{0{,}3^2 + (-0{,}1)^2 + (-0{,}1)^2} = \sqrt{0{,}11} \approx 0{,}33 \approx 0{,}3\text{ m}$.</div></article></div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <!-- MODAL XEM TRƯỚC PHIẾU IN PDF A4 -->
+  <div id="pdfModal" class="modal-overlay hidden" role="dialog" aria-modal="true" aria-label="Xem trước phiếu tóm tắt PDF">
+    <div class="pdf-modal-bar">
+      <b style="font-size:14px;">📄 Phiếu Tổng Ôn Kiến Thức A4 · Chương II</b>
+      <div style="display:flex; gap:8px; flex-wrap:wrap;">
+        <button id="btnDoPrint" class="btn btn-pdf btn-sm" type="button">🖨️ In / Lưu PDF</button>
+        <button id="btnDownloadPrintHtml" class="btn btn-soft btn-sm" type="button">⬇️ Tải phiếu in (.html)</button>
+        <button id="btnClosePdf" class="btn btn-dark btn-sm" type="button">✕ Đóng</button>
+      </div>
+    </div>
+    <div class="pdf-tip">
+      💡 <b>Mẹo in PDF:</b> Bấm <b>In / Lưu PDF</b> (chọn <i>Save as PDF</i>). Nếu trình duyệt chặn hộp thoại in trong khung xem trước, hãy bấm <b>Tải phiếu in (.html)</b> rồi mở tệp vừa tải bằng Chrome/Edge để in PDF A4 chuẩn nét!
+    </div>
+    <section id="printSheet"></section>
+  </div>
+
+  <!-- MODAL XÁC NHẬN ĐẶT LẠI TIẾN ĐỘ -->
+  <div id="resetModal" class="modal-overlay hidden" role="dialog" aria-modal="true" aria-label="Xác nhận đặt lại tiến độ">
+    <div class="confirm-box">
+      <h3 style="font-size:16px; font-weight:800; color:var(--heading-ink); margin-bottom:8px;">↺ Đặt lại tiến độ tự học?</h3>
+      <p style="font-size:13.5px; color:var(--text-sub); margin-bottom:16px;">Toàn bộ dấu tích hoàn thành, chuỗi streak, nhiệm vụ mô phỏng và điểm bài tập cuối chương II sẽ được đưa về ban đầu.</p>
+      <div style="display:flex; justify-content:flex-end; gap:8px;">
+        <button id="btnCancelReset" class="btn btn-dark btn-sm" type="button">Huỷ</button>
+        <button id="btnConfirmReset" class="btn btn-danger-soft btn-sm" type="button">Đặt lại ngay</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+  (() => {
+    "use strict";
+
+    // =========================================================================
+    // 1. STATE & UNIQUE LOCALSTORAGE KEY CHO BÀI TẬP CUỐI CHƯƠNG II
+    // =========================================================================
+    const STORAGE_KEY = 'toan12_c2_otc2_lms_v21';
+    const VIEWS = ['video', 'sgk', 'theory', 'sim', 'examples', 'drill', 'practice', 'vocab', 'exam'];
+    const VIEW_TITLES = {
+      video: 'Video bài giảng',
+      sgk: 'Nội dung SGK',
+      theory: 'Tóm tắt & Bẫy thi',
+      sim: 'Mô phỏng & Nhiệm vụ',
+      examples: 'Ví dụ (Gợi ý từng bước)',
+      drill: 'Luyện phản xạ nhanh',
+      practice: 'Bài tập rèn luyện',
+      vocab: 'Từ vựng VI–EN',
+      exam: 'Đề ôn tập 25 phút'
+    };
+
+    function defaultState() {
+      return {
+        theme: 'light',
+        view: 'video',
+        visited: { video: true },
+        missions: [false, false, false],
+        drillRight: 0,
+        streak: 0,
+        practiceAns: {},
+        bestExam: null
+      };
+    }
+
+    let state = defaultState();
+    try {
+      const raw = window.localStorage.getItem(STORAGE_KEY);
+      if (raw) {
+        const parsed = JSON.parse(raw);
+        state = Object.assign(defaultState(), parsed);
+        if (!Array.isArray(state.missions) || state.missions.length !== 3) state.missions = [false, false, false];
+        if (!state.visited || typeof state.visited !== 'object') state.visited = { video: true };
+        if (!state.practiceAns || typeof state.practiceAns !== 'object') state.practiceAns = {};
+      }
+    } catch (e) {}
+
+    function saveState() {
+      try { window.localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch (e) {}
+    }
+
+    const $ = (id) => document.getElementById(id);
+    function typeset(el) {
+      try {
+        if (window.MathJax && typeof window.MathJax.typesetPromise === 'function') {
+          window.MathJax.typesetPromise(el ? [el] : undefined).catch(() => {});
+        }
+      } catch (e) {}
+    }
+
+    // =========================================================================
+    // 2. THEME & NAVIGATION
+    // =========================================================================
+    function applyTheme(t) {
+      state.theme = t === 'dark' ? 'dark' : 'light';
+      document.body.classList.toggle('dark', state.theme === 'dark');
+      if ($('btnLight')) $('btnLight').classList.toggle('active', state.theme === 'light');
+      if ($('btnDark')) $('btnDark').classList.toggle('active', state.theme === 'dark');
+      saveState();
+      drawSim();
+    }
+    if ($('btnLight')) $('btnLight').addEventListener('click', () => applyTheme('light'));
+    if ($('btnDark')) $('btnDark').addEventListener('click', () => applyTheme('dark'));
+    if ($('btnMiniTheme')) $('btnMiniTheme').addEventListener('click', () => applyTheme(state.theme === 'dark' ? 'light' : 'dark'));
+
+    const shell = document.querySelector('.app-shell');
+    const sidebar = document.querySelector('.lms-sidebar');
+    const backdrop = $('sidebarBackdrop');
+    if ($('btnCollapseSidebar')) $('btnCollapseSidebar').addEventListener('click', () => {
+      shell.classList.toggle('collapsed');
+      setTimeout(() => { resizeCanvas(); drawSim(); }, 220);
+    });
+    function closeMobileSidebar() {
+      if (sidebar) sidebar.classList.remove('open');
+      if (backdrop) backdrop.classList.add('hidden');
+    }
+    if ($('btnMobileMenu')) $('btnMobileMenu').addEventListener('click', () => {
+      if (sidebar) sidebar.classList.toggle('open');
+      if (backdrop) backdrop.classList.toggle('hidden');
+    });
+    if (backdrop) backdrop.addEventListener('click', closeMobileSidebar);
+
+    function switchView(v) {
+      if (!VIEWS.includes(v)) v = 'video';
+      state.view = v;
+      state.visited[v] = true;
+      VIEWS.forEach(k => {
+        const el = $('view-' + k);
+        if (el) el.classList.toggle('hidden', k !== v);
+      });
+      document.querySelectorAll('.sb-nav-btn[data-view]').forEach(btn => {
+        btn.classList.toggle('active', btn.dataset.view === v);
+      });
+      if ($('bcCurrent')) $('bcCurrent').textContent = VIEW_TITLES[v];
+      const idx = VIEWS.indexOf(v);
+      if ($('btnPrevSection')) $('btnPrevSection').disabled = (idx <= 0);
+      if ($('btnNextSection')) $('btnNextSection').disabled = (idx >= VIEWS.length - 1);
+      closeMobileSidebar();
+      updateProgressUI();
+      saveState();
+      if (v === 'sim') setTimeout(() => { resizeCanvas(); drawSim(); }, 40);
+      typeset($('view-' + v));
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    document.querySelectorAll('.sb-nav-btn[data-view]').forEach(btn => btn.addEventListener('click', () => switchView(btn.dataset.view)));
+    if ($('btnPrevSection')) $('btnPrevSection').addEventListener('click', () => { const i = VIEWS.indexOf(state.view); if (i > 0) switchView(VIEWS[i - 1]); });
+    if ($('btnNextSection')) $('btnNextSection').addEventListener('click', () => { const i = VIEWS.indexOf(state.view); if (i < VIEWS.length - 1) switchView(VIEWS[i + 1]); });
+
+    function updateProgressUI() {
+      const misDone = state.missions.filter(Boolean).length;
+      const drillCap = Math.min(3, state.drillRight);
+      const pracDone = Object.keys(state.practiceAns).filter(k => state.practiceAns[k] === PRACTICE[Number(k)].ans).length;
+      const visitedCount = ['video', 'sgk', 'theory', 'examples', 'vocab'].filter(k => state.visited[k]).length;
+      const examDone = state.bestExam !== null ? 1 : 0;
+      const pct = Math.round(((visitedCount + misDone + drillCap + pracDone + examDone) / 18) * 100);
+
+      if ($('progPercent')) $('progPercent').textContent = pct + '%';
+      if ($('progFill')) $('progFill').style.width = pct + '%';
+      if ($('statStreak')) $('statStreak').textContent = String(state.streak);
+      if ($('statBest')) $('statBest').textContent = state.bestExam !== null ? state.bestExam.toFixed(2) + '/10' : '—/10';
+      if ($('meta-sim')) $('meta-sim').innerHTML = `<span class="sb-chip">${misDone}/3</span>`;
+      if ($('meta-drill')) $('meta-drill').innerHTML = `<span class="sb-chip">${drillCap}/3</span>`;
+      if ($('meta-practice')) $('meta-practice').innerHTML = `<span class="sb-chip">${pracDone}/6</span>`;
+      if ($('practiceScoreChip')) $('practiceScoreChip').textContent = `${pracDone}/6`;
+
+      for (let i = 0; i < 3; i++) {
+        const b = $('mis-badge-' + i);
+        if (b) {
+          b.textContent = state.missions[i] ? '✅ Hoàn thành' : 'Chưa xong';
+          b.style.background = state.missions[i] ? 'var(--emerald-bg)' : '';
+          b.style.color = state.missions[i] ? 'var(--emerald-300)' : '';
+        }
+      }
+    }
+
+    // =========================================================================
+    // 3. INTERACTIVE 3D OXYZ CANVAS LAB (4 MODES + 3 MISSIONS)
+    // =========================================================================
+    const canvas = $('oxyzCanvas');
+    const ctx = canvas ? canvas.getContext('2d') : null;
+    let simMode = 'lamp';
+    let yaw = -0.68, pitch = 0.42;
+    let isDragging = false, lastX = 0, lastY = 0;
+    let lampBx = 1.5, lampBy = 1.5, lampBz = 0.4;
+    let anglePreset = 0;
+    let mzVal = 3;
+
+    const ANGLE_PRESETS = [
+      { label: 'Bài 2.32', a: [2, 1, -3], b: [-2, -1, 2], note: 'a·b = -4 - 1 - 6 = -11 (tích vô hướng âm ⇒ góc tù)' },
+      { label: 'Bài 2.33', a: [2, 1, -2], b: [0, -1, 1], note: 'cos(a,b) = -3 / (3√2) = -√2/2 ⇒ góc đúng 135°' },
+      { label: 'Bài 2.34', a: [-2, 2, 2], b: [1, -1, -2], note: 'cos(a,b) = -8 / (2√3·√6) = -2√2/3 ≈ -0.943' },
+      { label: 'Bài 2.40', a: [-2, 1, 2], b: [1, 1, -1], note: 'cos(a,b) = -3 / (3√3) = -√3/3 ≈ -0.577' }
+    ];
+
+    function resizeCanvas() {
+      if (!canvas) return;
+      const dpr = Math.min(window.devicePixelRatio || 1, 2);
+      const rect = canvas.getBoundingClientRect();
+      if (rect.width < 10) return;
+      canvas.width = Math.round(rect.width * dpr);
+      canvas.height = Math.round(rect.height * dpr);
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    }
+    window.addEventListener('resize', () => { resizeCanvas(); drawSim(); });
+
+    function proj3D(x, y, z, cx, cy, scale) {
+      const cyw = Math.cos(yaw), syw = Math.sin(yaw);
+      const cp = Math.cos(pitch), sp = Math.sin(pitch);
+      const x1 = x * cyw - y * syw;
+      const y1 = x * syw + y * cyw;
+      const y2 = y1 * cp - z * sp;
+      const z2 = y1 * sp + z * cp;
+      const depth = 16 / (16 + y2 * 0.4);
+      return { x: cx + x1 * scale * depth, y: cy - z2 * scale * depth };
+    }
+
+    function drawSeg(p1, p2, col, w, dash) {
+      ctx.save();
+      ctx.strokeStyle = col;
+      ctx.lineWidth = w || 1.6;
+      if (dash) ctx.setLineDash(dash);
+      ctx.beginPath(); ctx.moveTo(p1.x, p1.y); ctx.lineTo(p2.x, p2.y); ctx.stroke();
+      ctx.restore();
+    }
+
+    function drawArrow(p1, p2, col, w, label) {
+      const dx = p2.x - p1.x, dy = p2.y - p1.y;
+      const len = Math.hypot(dx, dy);
+      if (len < 2) return;
+      const ang = Math.atan2(dy, dx);
+      const head = Math.min(12, len * 0.28);
+      ctx.save();
+      ctx.strokeStyle = col; ctx.fillStyle = col;
+      ctx.lineWidth = w || 3; ctx.lineCap = 'round';
+      ctx.beginPath();
+      ctx.moveTo(p1.x, p1.y);
+      ctx.lineTo(p2.x - Math.cos(ang) * head * 0.5, p2.y - Math.sin(ang) * head * 0.5);
+      ctx.stroke();
+      ctx.beginPath();
+      ctx.moveTo(p2.x, p2.y);
+      ctx.lineTo(p2.x - head * Math.cos(ang - 0.42), p2.y - head * Math.sin(ang - 0.42));
+      ctx.lineTo(p2.x - head * Math.cos(ang + 0.42), p2.y - head * Math.sin(ang + 0.42));
+      ctx.closePath(); ctx.fill();
+      if (label) {
+        ctx.font = '700 12.5px Inter, sans-serif';
+        ctx.fillText(label, (p1.x + p2.x) * 0.5 + 7, (p1.y + p2.y) * 0.5 - 6);
+      }
+      ctx.restore();
+    }
+
+    function drawPt(p, label, col) {
+      ctx.save();
+      ctx.fillStyle = col || '#0284c7';
+      ctx.beginPath(); ctx.arc(p.x, p.y, 4.5, 0, Math.PI * 2); ctx.fill();
+      if (label) {
+        ctx.font = '700 12px Inter, sans-serif';
+        ctx.fillStyle = state.theme === 'dark' ? '#f8fafc' : '#0f172a';
+        ctx.fillText(label, p.x + 6, p.y - 5);
+      }
+      ctx.restore();
+    }
+
+    function drawAxes(P, L, zDown) {
+      const O = P(0,0,0);
+      drawArrow(O, P(L,0,0), '#ef4444', 1.8, 'x');
+      drawArrow(O, P(0,L,0), '#10b981', 1.8, 'y');
+      drawArrow(O, P(0,0, zDown ? -L : L), '#3b82f6', 1.8, 'z');
+      drawPt(O, 'O', '#64748b');
+    }
+
+    function checkMissions() {
+      let changed = false;
+      if (simMode === 'lamp' && Math.abs(lampBz - 1.0) < 0.05 && !state.missions[0]) {
+        state.missions[0] = true; changed = true;
+      }
+      if (simMode === 'angle' && anglePreset === 1 && !state.missions[1]) {
+        state.missions[1] = true; changed = true;
+      }
+      if (simMode === 'perp' && Math.abs(mzVal - 1.0) < 0.05 && !state.missions[2]) {
+        state.missions[2] = true; changed = true;
+      }
+      if (changed) { saveState(); updateProgressUI(); }
+    }
+
+    function drawSim() {
+      if (!canvas || !ctx) return;
+      const W = canvas.getBoundingClientRect().width;
+      const H = canvas.getBoundingClientRect().height;
+      if (W < 10) return;
+      ctx.clearRect(0, 0, W, H);
+      const isDark = state.theme === 'dark';
+      const edgeCol = isDark ? 'rgba(148,163,184,0.38)' : 'rgba(51,65,85,0.32)';
+      const cx = W * 0.5, cy = H * 0.52;
+      const hud = $('canvasHud'), metrics = $('simMetrics');
+
+      if (simMode === 'lamp') {
+        const scale = Math.min(W, H) * 0.25;
+        // Origin O at top corner of ceiling, z pointing downward (-z in visual space)
+        const P = (x, y, z) => proj3D(x - 1.1, y - 1.1, -(z - 0.7), cx, cy, scale);
+        drawAxes(P, 2.5, true);
+
+        // Draw ceiling plane & 2 walls lightly
+        const C0 = P(0,0,0), Cx = P(2.4,0,0), Cy = P(0,2.4,0), Cxy = P(2.4,2.4,0);
+        ctx.save();
+        ctx.fillStyle = isDark ? 'rgba(14,165,233,0.08)' : 'rgba(14,165,233,0.06)';
+        ctx.beginPath(); ctx.moveTo(C0.x,C0.y); ctx.lineTo(Cx.x,Cx.y); ctx.lineTo(Cxy.x,Cxy.y); ctx.lineTo(Cy.x,Cy.y); ctx.closePath(); ctx.fill();
+        ctx.restore();
+        [[C0,Cx],[Cx,Cxy],[Cxy,Cy],[Cy,C0]].forEach(e => drawSeg(e[0], e[1], edgeCol, 1.3));
+
+        // Lamp A(1.2, 1.6, 0.5) & Lamp B(lampBx, lampBy, lampBz)
+        const Atop = P(1.2, 1.6, 0), A = P(1.2, 1.6, 0.5);
+        const Btop = P(lampBx, lampBy, 0), B = P(lampBx, lampBy, lampBz);
+        drawSeg(Atop, A, '#94a3b8', 2.2);
+        drawSeg(Btop, B, '#f59e0b', 2.2);
+        drawArrow(A, B, '#e11d48', 3.4, 'AB');
+        drawPt(A, 'A(1,2; 1,6; 0,5)', '#0284c7');
+        drawPt(B, `B(${lampBx.toFixed(1)}; ${lampBy.toFixed(1)}; ${lampBz.toFixed(1)})`, '#f59e0b');
+
+        const dx = lampBx - 1.2, dy = lampBy - 1.6, dz = lampBz - 0.5;
+        const dist = Math.hypot(dx, dy, dz);
+        if (hud) hud.innerHTML = `<span class="hud-pill">Bài 2.42 · Đèn treo trần nhà</span><span class="hud-pill">AB ≈ ${dist.toFixed(2)} m</span>`;
+        if (metrics) metrics.innerHTML = `
+          <div class="vec-metric-box"><div class="vec-metric-lbl">Vị trí ban đầu A</div><div class="vec-metric-val">(1,2 ; 1,6 ; 0,5)</div></div>
+          <div class="vec-metric-box"><div class="vec-metric-lbl">Vị trí mới B</div><div class="vec-metric-val">(${lampBx.toFixed(1)} ; ${lampBy.toFixed(1)} ; ${lampBz.toFixed(1)})</div></div>
+          <div class="vec-metric-box"><div class="vec-metric-lbl">Khoảng cách AB</div><div class="vec-metric-val" style="color:#e11d48;">${dist.toFixed(3)} m (≈ ${dist.toFixed(1)} m)</div></div>
+        `;
+      } else if (simMode === 'angle') {
+        const scale = Math.min(W, H) * 0.12;
+        const P = (x, y, z) => proj3D(x, y, z, cx, cy, scale);
+        drawAxes(P, 3.2, false);
+        const pr = ANGLE_PRESETS[anglePreset];
+        const O = P(0,0,0), pA = P(...pr.a), pB = P(...pr.b);
+        drawArrow(O, pA, '#0ea5e9', 3.6, `a(${pr.a.join(';')})`);
+        drawArrow(O, pB, '#e11d48', 3.6, `b(${pr.b.join(';')})`);
+
+        const dot = pr.a[0]*pr.b[0] + pr.a[1]*pr.b[1] + pr.a[2]*pr.b[2];
+        const na = Math.hypot(...pr.a), nb = Math.hypot(...pr.b);
+        const cs = dot / (na * nb);
+        const deg = Math.acos(Math.max(-1, Math.min(1, cs))) * 180 / Math.PI;
+
+        if (hud) hud.innerHTML = `<span class="hud-pill">${pr.label}</span><span class="hud-pill">a·b = ${dot}</span><span class="hud-pill">Góc ≈ ${deg.toFixed(1)}°</span>`;
+        if (metrics) metrics.innerHTML = `
+          <div class="vec-metric-box"><div class="vec-metric-lbl">Tích vô hướng a · b</div><div class="vec-metric-val" style="color:${dot < 0 ? '#e11d48' : '#10b981'};">${dot}</div></div>
+          <div class="vec-metric-box"><div class="vec-metric-lbl">cos(a, b) &amp; Góc</div><div class="vec-metric-val">${cs.toFixed(3)} (${deg.toFixed(1)}°)</div></div>
+          <div class="vec-metric-box"><div class="vec-metric-lbl">Nhận xét SGK</div><div class="vec-metric-val" style="font-size:12.5px; font-weight:600;">${pr.note}</div></div>
+        `;
+      } else if (simMode === 'box') {
+        const scale = Math.min(W, H) * 0.08;
+        const P = (x, y, z) => proj3D(x - 1, y - 1.5, z - 2.5, cx, cy, scale);
+        drawAxes(P, 4.5, false);
+        const O = P(0,0,0), A = P(2,3,1), C = P(-1,2,3), B = P(1,5,4);
+        const Op = P(1,-2,2), Ap = P(3,1,3), Cp = P(0,0,5), Bp = P(2,3,6);
+        const G = P(2/3, 1, 2); // Centroid of A, C, O' => (2-1+1)/3=2/3, (3+2-2)/3=1, (1+3+2)/3=2
+
+        [[O,A],[A,B],[B,C],[C,O],[Op,Ap],[Ap,Bp],[Bp,Cp],[Cp,Op],[O,Op],[A,Ap],[B,Bp],[C,Cp]].forEach(e => drawSeg(e[0], e[1], edgeCol, 1.5));
+        drawArrow(O, A, '#0ea5e9', 2.8, 'OA');
+        drawArrow(O, C, '#10b981', 2.8, 'OC');
+        drawArrow(O, Op, '#f59e0b', 2.8, "OO'");
+        drawArrow(O, Bp, '#e11d48', 3.4, "OB'");
+        drawPt(B, 'B(1;5;4)', '#64748b');
+        drawPt(Ap, "A'(3;1;3)", '#64748b');
+        drawPt(Cp, "C'(0;0;5)", '#64748b');
+        drawPt(Bp, "B'(2;3;6)", '#e11d48');
+        drawPt(G, 'G = (1/3)OB\'', '#8b5cf6');
+
+        if (hud) hud.innerHTML = `<span class="hud-pill">Bài 2.39 &amp; 2.37</span><span class="hud-pill">O, G, B' thẳng hàng (OG = 1/3 OB')</span>`;
+        if (metrics) metrics.innerHTML = `
+          <div class="vec-metric-box"><div class="vec-metric-lbl">Đỉnh B = A + C</div><div class="vec-metric-val">(1 ; 5 ; 4)</div></div>
+          <div class="vec-metric-box"><div class="vec-metric-lbl">A' và C'</div><div class="vec-metric-val">A'(3;1;3) · C'(0;0;5)</div></div>
+          <div class="vec-metric-box"><div class="vec-metric-lbl">Đỉnh đối diện B'</div><div class="vec-metric-val" style="color:#e11d48;">B'(2 ; 3 ; 6)</div></div>
+        `;
+      } else if (simMode === 'perp') {
+        const scale = Math.min(W, H) * 0.11;
+        const P = (x, y, z) => proj3D(x, y, z - 1.2, cx, cy, scale);
+        drawAxes(P, 4.2, false);
+        const A = P(2,-1,3), B = P(1,1,-1), C = P(-1,0,2);
+        const G = P(2/3, 0, 4/3);
+        const M = P(0, 0, mzVal);
+
+        drawSeg(A, B, edgeCol, 1.5); drawSeg(B, C, edgeCol, 1.5); drawSeg(C, A, '#0ea5e9', 2.6);
+        drawArrow(A, C, '#0ea5e9', 3.0, 'AC');
+        drawArrow(B, M, '#e11d48', 3.2, 'BM');
+        drawPt(A, 'A(2;-1;3)', '#0284c7');
+        drawPt(B, 'B(1;1;-1)', '#0284c7');
+        drawPt(C, 'C(-1;0;2)', '#0284c7');
+        drawPt(G, 'G(2/3;0;4/3)', '#10b981');
+        drawPt(M, `M(0;0;${mzVal})`, '#e11d48');
+
+        // BM = (-1, -1, z+1), AC = (-3, 1, -1) => dot = 3 - 1 - (z+1) = 1 - z
+        const dot = 1 - mzVal;
+        const isPerp = Math.abs(dot) < 1e-6;
+        if (hud) hud.innerHTML = `<span class="hud-pill">Bài 2.38b · M(0; 0; ${mzVal})</span><span class="hud-pill">BM · AC = ${dot.toFixed(1)}${isPerp ? ' ✅ VUÔNG GÓC!' : ''}</span>`;
+        if (metrics) metrics.innerHTML = `
+          <div class="vec-metric-box"><div class="vec-metric-lbl">Trọng tâm G của △ABC</div><div class="vec-metric-val">(2/3 ; 0 ; 4/3)</div></div>
+          <div class="vec-metric-box"><div class="vec-metric-lbl">Tích vô hướng BM · AC</div><div class="vec-metric-val" style="color:${isPerp ? '#10b981' : '#e11d48'};">${dot.toFixed(1)}</div></div>
+          <div class="vec-metric-box"><div class="vec-metric-lbl">Trạng thái BM ⊥ AC</div><div class="vec-metric-val">${isPerp ? '✅ Đạt vuông góc tại M(0;0;1)' : 'Chưa vuông góc (cần z = 1)'}</div></div>
+        `;
+      }
+      checkMissions();
+    }
+
+    if (canvas) {
+      const startDrag = (x, y) => { isDragging = true; lastX = x; lastY = y; };
+      const moveDrag = (x, y) => {
+        if (!isDragging) return;
+        yaw += (x - lastX) * 0.012;
+        pitch = Math.max(-1.2, Math.min(1.2, pitch + (y - lastY) * 0.012));
+        lastX = x; lastY = y; drawSim();
+      };
+      const endDrag = () => { isDragging = false; };
+      canvas.addEventListener('mousedown', e => startDrag(e.clientX, e.clientY));
+      window.addEventListener('mousemove', e => moveDrag(e.clientX, e.clientY));
+      window.addEventListener('mouseup', endDrag);
+      canvas.addEventListener('touchstart', e => { if (e.touches[0]) startDrag(e.touches[0].clientX, e.touches[0].clientY); }, { passive: true });
+      canvas.addEventListener('touchmove', e => { if (e.touches[0]) moveDrag(e.touches[0].clientX, e.touches[0].clientY); }, { passive: true });
+      canvas.addEventListener('touchend', endDrag);
+    }
+    if ($('resetCamLink')) $('resetCamLink').addEventListener('click', () => { yaw = -0.68; pitch = 0.42; drawSim(); });
+
+    document.querySelectorAll('[data-sim-mode]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        simMode = btn.dataset.simMode;
+        document.querySelectorAll('[data-sim-mode]').forEach(b => b.className = b === btn ? 'btn btn-primary btn-sm' : 'btn btn-soft btn-sm');
+        ['lamp', 'angle', 'box', 'perp'].forEach(m => { const el = $('ctrl-' + m); if (el) el.classList.toggle('hidden', m !== simMode); });
+        drawSim();
+      });
+    });
+
+    if ($('slBx')) $('slBx').addEventListener('input', e => { lampBx = Number(e.target.value); $('valBx').textContent = lampBx.toFixed(1); drawSim(); });
+    if ($('slBy')) $('slBy').addEventListener('input', e => { lampBy = Number(e.target.value); $('valBy').textContent = lampBy.toFixed(1); drawSim(); });
+    if ($('slBz')) $('slBz').addEventListener('input', e => { lampBz = Number(e.target.value); $('valBz').textContent = lampBz.toFixed(1); drawSim(); });
+    if ($('slMz')) $('slMz').addEventListener('input', e => { mzVal = Number(e.target.value); $('valMz').textContent = mzVal; drawSim(); });
+    document.querySelectorAll('[data-ap]').forEach(btn => btn.addEventListener('click', () => {
+      anglePreset = Number(btn.dataset.ap);
+      document.querySelectorAll('[data-ap]').forEach(b => b.classList.toggle('active', b === btn));
+      drawSim();
+    }));
+
+    // =========================================================================
+    // 4. WORKED EXAMPLES (4 BÀI TỰ LUẬN SGK TRANG 74)
+    // =========================================================================
+    const EXAMPLES = [
+      {
+        title: 'Ví dụ 1 (SGK Bài 2.36 · Trang 74): Biểu diễn vectơ trong tứ diện',
+        prompt: 'Cho tứ diện $ABCD$, lấy hai điểm $M, N$ thỏa mãn $\\overrightarrow{MB} + 2\\overrightarrow{MA} = \\vec{0}$ và $\\overrightarrow{NC} = 2\\overrightarrow{DN}$. Hãy biểu diễn $\\overrightarrow{MN}$ theo $\\overrightarrow{AD}$ và $\\overrightarrow{BC}$.',
+        steps: [
+          'Bước 1: Viết $\\overrightarrow{MN}$ theo hai đường đi khác nhau: $\\overrightarrow{MN} = \\overrightarrow{MA} + \\overrightarrow{AD} + \\overrightarrow{DN}$ và $\\overrightarrow{MN} = \\overrightarrow{MB} + \\overrightarrow{BC} + \\overrightarrow{CN}$.',
+          'Bước 2: Nhân đẳng thức thứ nhất với $2$ rồi cộng vế theo vế với đẳng thức thứ hai: $3\\overrightarrow{MN} = (2\\overrightarrow{MA} + \\overrightarrow{MB}) + 2\\overrightarrow{AD} + \\overrightarrow{BC} + (2\\overrightarrow{DN} + \\overrightarrow{CN})$.',
+          'Bước 3: Theo giả thiết, $2\\overrightarrow{MA} + \\overrightarrow{MB} = \\vec{0}$ và $\\overrightarrow{NC} = 2\\overrightarrow{DN} \\iff 2\\overrightarrow{DN} + \\overrightarrow{CN} = \\vec{0}$.',
+          'Bước 4: Suy ra $3\\overrightarrow{MN} = 2\\overrightarrow{AD} + \\overrightarrow{BC} \\Rightarrow \\overrightarrow{MN} = \\dfrac{2}{3}\\overrightarrow{AD} + \\dfrac{1}{3}\\overrightarrow{BC}$.'
+        ]
+      },
+      {
+        title: 'Ví dụ 2 (SGK Bài 2.37 · Trang 74): Chứng minh 3 điểm thẳng hàng trong hình hộp',
+        prompt: 'Cho hình hộp $ABCD.A\'B\'C\'D\'$. Gọi $G$ là trọng tâm tam giác $BDA\'$. a) Biểu diễn $\\overrightarrow{AG}$ theo $\\overrightarrow{AB}, \\overrightarrow{AD}, \\overrightarrow{AA\'}$. b) Chứng tỏ $A, G, C\'$ thẳng hàng.',
+        steps: [
+          'Bước 1: Vì $G$ là trọng tâm $\\triangle BDA\'$ nên $\\overrightarrow{GB} + \\overrightarrow{GD} + \\overrightarrow{GA\'} = \\vec{0}$.',
+          'Bước 2: Chèn điểm $A$: $(\\overrightarrow{AB}-\\overrightarrow{AG}) + (\\overrightarrow{AD}-\\overrightarrow{AG}) + (\\overrightarrow{AA\'}-\\overrightarrow{AG}) = \\vec{0} \\Rightarrow \\overrightarrow{AG} = \\dfrac{1}{3}(\\overrightarrow{AB}+\\overrightarrow{AD}+\\overrightarrow{AA\'})$.',
+          'Bước 3: Theo Quy tắc hình hộp: $\\overrightarrow{AB} + \\overrightarrow{AD} + \\overrightarrow{AA\'} = \\overrightarrow{AC\'}$.',
+          'Bước 4: Suy ra $\\overrightarrow{AG} = \\dfrac{1}{3}\\overrightarrow{AC\'}$, chứng tỏ ba điểm $A, G, C\'$ thẳng hàng.'
+        ]
+      },
+      {
+        title: 'Ví dụ 3 (SGK Bài 2.38 & 2.41 · Trang 74): Vuông góc trên trục $Oz$ và thẳng hàng trên $(Oxy)$',
+        prompt: 'Cho $A(2;-1;3), B(1;1;-1), C(-1;0;2)$. Tìm tọa độ trọng tâm $G$ của $\\triangle ABC$ và tìm $M \\in Oz$ sao cho $BM \\perp AC$.',
+        steps: [
+          'Bước 1: Trọng tâm $G = \\left(\\dfrac{2+1-1}{3};\\, \\dfrac{-1+1+0}{3};\\, \\dfrac{3-1+2}{3}\\right) = \\left(\\dfrac{2}{3};\\, 0;\\, \\dfrac{4}{3}\\right)$.',
+          'Bước 2: Vì $M \\in Oz$ nên $M(0; 0; z)$. Ta tính $\\overrightarrow{BM} = (-1; -1; z+1)$ và $\\overrightarrow{AC} = (-3; 1; -1)$.',
+          'Bước 3: Điều kiện $BM \\perp AC \\iff \\overrightarrow{BM}\\cdot\\overrightarrow{AC} = 0 \\iff (-1)(-3) + (-1)(1) + (z+1)(-1) = 0$.',
+          'Bước 4: Giải phương trình: $3 - 1 - z - 1 = 0 \\iff z = 1 \\Rightarrow M(0; 0; 1)$.'
+        ]
+      },
+      {
+        title: 'Ví dụ 4 (SGK Bài 2.42 · Trang 74): Bài toán thực tiễn chiếc đèn treo trần nhà',
+        prompt: 'Chiếc đèn ban đầu cách trần $0{,}5\\text{ m}$, cách hai tường vuông góc lần lượt $1{,}2\\text{ m}$ và $1{,}6\\text{ m}$. Di chuyển đến vị trí mới cách trần $0{,}4\\text{ m}$, cách hai tường đều $1{,}5\\text{ m}$. Tính khoảng cách giữa hai vị trí (làm tròn đến hàng phần mười).',
+        steps: [
+          'Bước 1: Chọn hệ trục $Oxyz$ có gốc $O$ là giao điểm 2 tường và trần nhà; trục $Ox, Oy$ dọc 2 giao tuyến tường–trần, trục $Oz$ hướng thẳng đứng xuống dưới.',
+          'Bước 2: Tọa độ đèn lúc đầu là $A(1{,}2;\\, 1{,}6;\\, 0{,}5)$ và lúc sau là $B(1{,}5;\\, 1{,}5;\\, 0{,}4)$.',
+          'Bước 3: Ta có $\\overrightarrow{AB} = (0{,}3;\\, -0{,}1;\\, -0{,}1) \\Rightarrow AB = \\sqrt{0{,}3^2 + (-0{,}1)^2 + (-0{,}1)^2} = \\sqrt{0{,}11}$.',
+          'Bước 4: Tính gần đúng $AB \\approx 0{,}3317\\text{ m} \\approx 0{,}3\\text{ m}$.'
+        ]
+      }
+    ];
+
+    function renderExamples() {
+      const box = $('examplesContainer'); if (!box) return;
+      box.innerHTML = EXAMPLES.map((ex, idx) => `
+        <article class="sgk-box" style="margin-bottom:4px;">
+          <div class="sgk-box-title">${ex.title}</div>
+          <p style="margin-bottom:10px;">${ex.prompt}</p>
+          <div id="ex-steps-${idx}" style="display:flex; flex-direction:column; gap:6px; margin-bottom:10px;"></div>
+          <div style="display:flex; gap:8px; flex-wrap:wrap;">
+            <button class="btn btn-primary btn-sm" data-ex-next="${idx}" type="button">💡 Gợi ý bước tiếp</button>
+            <button class="btn btn-soft btn-sm" data-ex-all="${idx}" type="button">👁️ Hiện lời giải chi tiết</button>
+          </div>
+        </article>
+      `).join('');
+      const rev = EXAMPLES.map(() => 0);
+      function showSteps(i) {
+        const cont = $('ex-steps-' + i);
+        cont.innerHTML = EXAMPLES[i].steps.slice(0, rev[i]).map(s => `<div style="padding:8px 10px; border-radius:8px; background:var(--bg-850); border-left:3px solid var(--sky-500, #0ea5e9); font-size:13.5px;">${s}</div>`).join('');
+        typeset(cont);
+      }
+      box.querySelectorAll('[data-ex-next]').forEach(b => b.addEventListener('click', () => { const i = Number(b.dataset.exNext); if (rev[i] < EXAMPLES[i].steps.length) rev[i]++; showSteps(i); }));
+      box.querySelectorAll('[data-ex-all]').forEach(b => b.addEventListener('click', () => { const i = Number(b.dataset.exAll); rev[i] = EXAMPLES[i].steps.length; showSteps(i); }));
+    }
+
+    // =========================================================================
+    // 5. RAPID REFLEX DRILL (AUTO-GENERATED OXYZ)
+    // =========================================================================
+    let curDrill = null;
+    function ri(a, b) { return Math.floor(Math.random() * (b - a + 1)) + a; }
+    function genDrill(topic) {
+      const kinds = topic === 'all' ? ['combo', 'dot', 'para', 'cent'] : [topic];
+      const pick = kinds[Math.floor(Math.random() * kinds.length)];
+      if (pick === 'combo') {
+        const a = [ri(-2,3), ri(-2,3), ri(-2,3)], b = [ri(-2,3), ri(-2,3), ri(-2,3)];
+        const k = ri(2, 3);
+        const r = [k*a[0]+b[0], k*a[1]+b[1], k*a[2]+b[2]];
+        const fmtV = v => `$(${v[0]};\\, ${v[1]};\\, ${v[2]})$`;
+        const ansStr = fmtV(r);
+        const pool = Array.from(new Set([ansStr, fmtV([r[0], a[1]+b[1], a[2]+b[2]]), fmtV([r[0]+1, r[1], r[2]-1]), fmtV([k*a[0]-b[0], k*a[1]-b[1], k*a[2]-b[2]])])).slice(0, 4).sort(() => Math.random() - 0.5);
+        if (!pool.includes(ansStr)) pool[0] = ansStr;
+        return {
+          q: `Trong $Oxyz$, cho $\\vec{a} = ${fmtV(a)}$ và $\\vec{b} = ${fmtV(b)}$. Tọa độ vectơ $${k}\\vec{a} + \\vec{b}$ là:`,
+          opts: pool, ans: pool.indexOf(ansStr),
+          exp: `$${k}\\vec{a} + \\vec{b} = (${k}\\cdot(${a[0]})+(${b[0]});\\, ${k}\\cdot(${a[1]})+(${b[1]});\\, ${k}\\cdot(${a[2]})+(${b[2]})) = ${ansStr}$.`
+        };
+      }
+      if (pick === 'dot') {
+        const a = [ri(-3,3), ri(-3,3), ri(-3,3)], b = [ri(-3,3), ri(-3,3), ri(-3,3)];
+        const dot = a[0]*b[0] + a[1]*b[1] + a[2]*b[2];
+        const pool = Array.from(new Set([dot, -dot || dot+3, dot+2, dot-2, dot+4])).slice(0, 4).sort(() => Math.random() - 0.5);
+        if (!pool.includes(dot)) pool[0] = dot;
+        return {
+          q: `Trong $Oxyz$, cho $\\vec{a}=(${a.join(';')})$ và $\\vec{b}=(${b.join(';')})$. Tích vô hướng $\\vec{a}\\cdot\\vec{b}$ bằng:`,
+          opts: pool.map(x => `$${x}$`), ans: pool.indexOf(dot),
+          exp: `$\\vec{a}\\cdot\\vec{b} = (${a[0]})(${b[0]}) + (${a[1]})(${b[1]}) + (${a[2]})(${b[2]}) = ${dot}$.`
+        };
+      }
+      if (pick === 'para') {
+        const A = [ri(-2,2), ri(-2,2), ri(-2,2)], B = [ri(-2,2), ri(-2,2), ri(-2,2)], C = [ri(-2,2), ri(-2,2), ri(-2,2)];
+        const D = [A[0]+C[0]-B[0], A[1]+C[1]-B[1], A[2]+C[2]-B[2]];
+        const fmtV = v => `$(${v[0]};\\, ${v[1]};\\, ${v[2]})$`;
+        const ansStr = fmtV(D);
+        const pool = Array.from(new Set([ansStr, fmtV([A[0]+B[0]-C[0], A[1]+B[1]-C[1], A[2]+B[2]-C[2]]), fmtV([D[0]+1, D[1], D[2]]), fmtV([D[0], D[1]-1, D[2]+1])])).slice(0, 4).sort(() => Math.random() - 0.5);
+        if (!pool.includes(ansStr)) pool[0] = ansStr;
+        return {
+          q: `Hình bình hành $ABCD$ có $A${fmtV(A)}, B${fmtV(B)}, C${fmtV(C)}$. Tọa độ đỉnh $D$ là:`,
+          opts: pool, ans: pool.indexOf(ansStr),
+          exp: `$\\overrightarrow{AD}=\\overrightarrow{BC} \\Rightarrow D = A + C - B = ${ansStr}$.`
+        };
+      }
+      const G = [ri(-1,2), ri(-1,2), ri(-1,2)], A = [ri(-2,2), ri(-2,2), ri(-2,2)], B = [ri(-2,2), ri(-2,2), ri(-2,2)];
+      const C = [3*G[0]-A[0]-B[0], 3*G[1]-A[1]-B[1], 3*G[2]-A[2]-B[2]];
+      const fmtV = v => `$(${v[0]};\\, ${v[1]};\\, ${v[2]})$`;
+      const ansStr = fmtV(C);
+      const pool = Array.from(new Set([ansStr, fmtV([C[0]+1, C[1], C[2]]), fmtV([C[0], C[1]-1, C[2]]), fmtV([-C[0], C[1], C[2]+1])])).slice(0, 4).sort(() => Math.random() - 0.5);
+      if (!pool.includes(ansStr)) pool[0] = ansStr;
+      return {
+        q: `Tam giác $ABC$ có $A${fmtV(A)}, B${fmtV(B)}$ và trọng tâm $G${fmtV(G)}$. Tọa độ điểm $C$ là:`,
+        opts: pool, ans: pool.indexOf(ansStr),
+        exp: `$C = 3G - A - B = ${ansStr}$.`
+      };
+    }
+
+    function renderDrill() {
+      const topic = $('drillTopicSel') ? $('drillTopicSel').value : 'all';
+      curDrill = genDrill(topic);
+      const box = $('drillCard'); if (!box) return;
+      box.innerHTML = `
+        <div class="q-prompt" style="margin-bottom:10px;">${curDrill.q}</div>
+        <div class="opt-grid">
+          ${curDrill.opts.map((o, i) => `<button class="opt-btn" data-dopt="${i}" type="button"><b>${'ABCD'[i]}.</b> ${o}</button>`).join('')}
+        </div>
+        <div id="drillFeedback" class="ex-sol hidden" style="margin-top:10px;"></div>
+      `;
+      let answered = false;
+      box.querySelectorAll('[data-dopt]').forEach(btn => btn.addEventListener('click', () => {
+        if (answered) return;
+        answered = true;
+        const idx = Number(btn.dataset.dopt);
+        const ok = idx === curDrill.ans;
+        btn.classList.add(ok ? 'correct' : 'wrong');
+        if (!ok) box.querySelector(`[data-dopt="${curDrill.ans}"]`).classList.add('correct');
+        if (ok) { state.drillRight++; state.streak++; } else state.streak = 0;
+        saveState(); updateProgressUI();
+        if ($('drillCounter')) $('drillCounter').textContent = `Đã đúng: ${state.drillRight} câu`;
+        const fb = $('drillFeedback');
+        fb.classList.remove('hidden');
+        fb.innerHTML = `<b>${ok ? '✅ Chính xác!' : '❌ Chưa chính xác.'}</b> ${curDrill.exp}`;
+        typeset(fb);
+      }));
+      if ($('drillCounter')) $('drillCounter').textContent = `Đã đúng: ${state.drillRight} câu`;
+      typeset(box);
+    }
+    if ($('btnNewDrill')) $('btnNewDrill').addEventListener('click', renderDrill);
+    if ($('drillTopicSel')) $('drillTopicSel').addEventListener('change', renderDrill);
+
+    // =========================================================================
+    // 6. PRACTICE PROBLEMS (6 CÂU TRÍCH TRỰC TIẾP SGK TRANG 73)
+    // =========================================================================
+    const PRACTICE = [
+      {
+        q: 'Câu 1 (SGK Bài 2.25 · Tr. 73). Cho tứ diện $ABCD$. Gọi $G$ là trọng tâm của tam giác $BCD$. Khẳng định nào sau đây là <b>sai</b>?',
+        opts: [
+          '$\\overrightarrow{BG} + \\overrightarrow{CG} + \\overrightarrow{DG} = \\vec{0}$',
+          '$\\overrightarrow{AB} + \\overrightarrow{AC} + \\overrightarrow{AD} = 3\\overrightarrow{AG}$',
+          '$\\overrightarrow{BC} + \\overrightarrow{BD} = 3\\overrightarrow{BG}$',
+          '$\\overrightarrow{GA} + \\overrightarrow{GB} + \\overrightarrow{GC} + \\overrightarrow{GD} = \\vec{0}$'
+        ],
+        ans: 3,
+        exp: 'Vì $G$ là trọng tâm $\\triangle BCD$ nên $\\overrightarrow{GB}+\\overrightarrow{GC}+\\overrightarrow{GD}=\\vec{0}$, suy ra $\\overrightarrow{GA}+\\overrightarrow{GB}+\\overrightarrow{GC}+\\overrightarrow{GD}=\\overrightarrow{GA}\\ne\\vec{0}$.'
+      },
+      {
+        q: 'Câu 2 (SGK Bài 2.26 · Tr. 73). Cho hình hộp $ABCD.A\'B\'C\'D\'$. Gọi $M$ là trung điểm của đoạn thẳng $CC\'$. Vectơ $\\overrightarrow{AM}$ bằng:',
+        opts: [
+          '$\\overrightarrow{AB} + \\overrightarrow{AD} + \\overrightarrow{AA\'}$',
+          '$\\overrightarrow{AB} + \\overrightarrow{AD} + \\dfrac{1}{2}\\overrightarrow{AA\'}$',
+          '$\\overrightarrow{AB} + \\dfrac{1}{2}\\overrightarrow{AD} + \\dfrac{1}{2}\\overrightarrow{AA\'}$',
+          '$\\dfrac{1}{2}\\overrightarrow{AB} + \\overrightarrow{AD} + \\overrightarrow{AA\'}$'
+        ],
+        ans: 1,
+        exp: '$\\overrightarrow{AM} = \\overrightarrow{AC} + \\overrightarrow{CM} = \\overrightarrow{AB} + \\overrightarrow{AD} + \\dfrac{1}{2}\\overrightarrow{AA\'}$.'
+      },
+      {
+        q: 'Câu 3 (SGK Bài 2.28 · Tr. 73). Cho tứ diện đều $ABCD$ có độ dài cạnh bằng $a$. Gọi $M$ là trung điểm của đoạn thẳng $CD$. Tích vô hướng $\\overrightarrow{AB}\\cdot\\overrightarrow{AM}$ bằng:',
+        opts: ['$\\dfrac{a^2}{4}$', '$\\dfrac{a^2}{2}$', '$\\dfrac{a^2}{3}$', '$a^2$'],
+        ans: 1,
+        exp: '$\\overrightarrow{AB}\\cdot\\overrightarrow{AM} = \\dfrac{1}{2}(\\overrightarrow{AB}\\cdot\\overrightarrow{AC} + \\overrightarrow{AB}\\cdot\\overrightarrow{AD}) = \\dfrac{1}{2}\\left(\\dfrac{a^2}{2}+\\dfrac{a^2}{2}\\right) = \\dfrac{a^2}{2}$.'
+      },
+      {
+        q: 'Câu 4 (SGK Bài 2.29 · Tr. 73). Trong $Oxyz$, cho $\\vec{a}=(1;-2;2), \\vec{b}=(-2;0;3)$. Khẳng định nào dưới đây là <b>sai</b>?',
+        opts: [
+          '$\\vec{a}+\\vec{b}=(-1;-2;5)$',
+          '$\\vec{a}-\\vec{b}=(3;-2;-1)$',
+          '$3\\vec{a}=(3;-2;2)$',
+          '$2\\vec{a}+\\vec{b}=(0;-4;7)$'
+        ],
+        ans: 2,
+        exp: '$3\\vec{a} = (3\\cdot 1;\\, 3(-2);\\, 3\\cdot 2) = (3; -6; 6) \\ne (3; -2; 2)$.'
+      },
+      {
+        q: 'Câu 5 (SGK Bài 2.30 · Tr. 73). Trong $Oxyz$, cho hình bình hành $ABCD$ có $A(-1;0;3), B(2;1;-1), C(3;2;2)$. Tọa độ của điểm $D$ là:',
+        opts: ['$(2;-1;0)$', '$(0;-1;-6)$', '$(0;1;6)$', '$(-2;1;0)$'],
+        ans: 2,
+        exp: '$\\overrightarrow{AD} = \\overrightarrow{BC} = (1;1;3) \\Rightarrow D = A + (1;1;3) = (0; 1; 6)$.'
+      },
+      {
+        q: 'Câu 6 (SGK Bài 2.34 · Tr. 74). Trong $Oxyz$, cho $\\vec{a}=(-2;2;2), \\vec{b}=(1;-1;-2)$. Côsin của góc giữa hai vectơ $\\vec{a}, \\vec{b}$ bằng:',
+        opts: ['$\\dfrac{-2\\sqrt{2}}{3}$', '$\\dfrac{2\\sqrt{2}}{3}$', '$\\dfrac{\\sqrt{2}}{3}$', '$\\dfrac{-\\sqrt{2}}{3}$'],
+        ans: 0,
+        exp: '$\\cos(\\vec{a},\\vec{b}) = \\dfrac{-2-2-4}{\\sqrt{12}\\cdot\\sqrt{6}} = \\dfrac{-8}{6\\sqrt{2}} = \\dfrac{-2\\sqrt{2}}{3}$.'
+      }
+    ];
+
+    function renderPractice() {
+      const box = $('practiceContainer'); if (!box) return;
+      box.innerHTML = PRACTICE.map((p, i) => {
+        const chosen = state.practiceAns[i];
+        return `<article class="glass-card q-card">
+          <div class="q-prompt">${p.q}</div>
+          <div class="opt-grid">
+            ${p.opts.map((o, j) => {
+              let cls = 'opt-btn';
+              if (chosen !== undefined) {
+                if (j === p.ans) cls += ' correct';
+                else if (j === chosen) cls += ' wrong';
+              }
+              return `<button class="${cls}" data-pq="${i}" data-po="${j}" type="button"><b>${'ABCD'[j]}.</b> ${o}</button>`;
+            }).join('')}
+          </div>
+          <div class="ex-sol ${chosen === undefined ? 'hidden' : ''}"><b>Giải thích:</b> ${p.exp}</div>
+        </article>`;
+      }).join('');
+      box.querySelectorAll('[data-pq]').forEach(btn => btn.addEventListener('click', () => {
+        const qi = Number(btn.dataset.pq), oi = Number(btn.dataset.po);
+        const first = state.practiceAns[qi] === undefined;
+        state.practiceAns[qi] = oi;
+        if (first) { if (oi === PRACTICE[qi].ans) state.streak++; else state.streak = 0; }
+        saveState(); renderPractice(); updateProgressUI();
+      }));
+      typeset(box);
+    }
+
+    // =========================================================================
+    // 7. VOCABULARY (ENGLISH AUDIO ONLY — NO VIETNAMESE AUDIO BUTTON)
+    // =========================================================================
+    const VOCAB = [
+      { en: 'Cartesian coordinate system', ipa: '/kɑːrˈtiːʒən koʊˈɔːrdɪnət ˈsɪstəm/', vi: 'Hệ trục tọa độ Đề-các Oxyz', def: 'Hệ gồm ba trục Ox, Oy, Oz đôi một vuông góc tại gốc tọa độ O.' },
+      { en: 'Coordinates of a point', ipa: '/koʊˈɔːrdɪnəts əv ə pɔɪnt/', vi: 'Tọa độ của một điểm', def: 'Bộ ba số $(x; y; z)$ sao cho $\\overrightarrow{OM} = x\\vec{i} + y\\vec{j} + z\\vec{k}$.' },
+      { en: 'Unit vector', ipa: '/ˈjuːnɪt ˈvektər/', vi: 'Vectơ đơn vị', def: 'Vectơ có độ dài bằng $1$; trên ba trục tọa độ là $\\vec{i}, \\vec{j}, \\vec{k}$.' },
+      { en: 'Parallelepiped rule', ipa: '/ˌpærəlelɪˈpaɪped ruːl/', vi: 'Quy tắc hình hộp', def: 'Trong hình hộp $ABCD.A\'B\'C\'D\'$, ta có $\\overrightarrow{AB}+\\overrightarrow{AD}+\\overrightarrow{AA\'}=\\overrightarrow{AC\'}$.' },
+      { en: 'Centroid of a triangle', ipa: '/ˈsentrɔɪd əv ə ˈtraɪæŋɡəl/', vi: 'Trọng tâm tam giác', def: 'Điểm $G = \\left(\\dfrac{x_A+x_B+x_C}{3};\\, \\dfrac{y_A+y_B+y_C}{3};\\, \\dfrac{z_A+z_B+z_C}{3}\\right)$.' },
+      { en: 'Midpoint formula', ipa: '/ˈmɪdpɔɪnt ˈfɔːrmjələ/', vi: 'Công thức trung điểm', def: 'Trung điểm $M$ của $AB$ có tọa độ $M = \\dfrac{A + B}{2}$.' },
+      { en: 'Collinear points', ipa: '/kəˈlɪniər pɔɪnts/', vi: 'Các điểm thẳng hàng', def: 'Ba điểm $A, B, C$ thẳng hàng khi và chỉ khi $\\overrightarrow{AB} = k\\overrightarrow{AC}$ ($k\\in\\mathbb{R}$).' },
+      { en: 'Dot product', ipa: '/dɒt ˈprɒdʌkt/', vi: 'Tích vô hướng', def: 'Biểu thức tọa độ $\\vec{a}\\cdot\\vec{b} = a_1b_1 + a_2b_2 + a_3b_3$.' },
+      { en: 'Orthogonal vectors', ipa: '/ɔːrˈθɒɡənəl ˈvektərz/', vi: 'Hai vectơ vuông góc', def: 'Hai vectơ $\\vec{a} \\perp \\vec{b} \\iff \\vec{a}\\cdot\\vec{b} = 0$.' },
+      { en: 'Euclidean distance', ipa: '/juːˈklɪdiən ˈdɪstəns/', vi: 'Khoảng cách giữa hai điểm', def: '$AB = \\sqrt{(x_B-x_A)^2 + (y_B-y_A)^2 + (z_B-z_A)^2}$.' },
+      { en: 'Regular tetrahedron', ipa: '/ˈreɡjələr ˌtetrəˈhiːdrən/', vi: 'Tứ diện đều', def: 'Hình chóp tam giác có tất cả 6 cạnh bằng nhau và 4 mặt là tam giác đều.' },
+      { en: 'Coordinate plane', ipa: '/koʊˈɔːrdɪnət pleɪn/', vi: 'Mặt phẳng tọa độ', def: 'Ba mặt phẳng $(Oxy): z=0$, $(Oyz): x=0$ và $(Ozx): y=0$.' }
+    ];
+
+    function renderVocab() {
+      const grid = $('vocabGrid'); if (!grid) return;
+      grid.innerHTML = VOCAB.map((v, i) => `
+        <article class="glass-card vocab-card">
+          <div class="vocab-en-row">
+            <div>
+              <div class="vocab-en" style="font-size:15px; font-weight:800; color:var(--sky-600, #0284c7);">${v.en}</div>
+              <div class="vocab-ipa" style="font-size:12.5px; color:var(--text-sub); font-family:monospace;">${v.ipa}</div>
+            </div>
+            <button class="btn btn-soft btn-sm" data-tts-en="${i}" type="button" title="Nghe phát âm tiếng Anh">🔊 EN</button>
+          </div>
+          <div class="vocab-vi vocab-vi-title">${v.vi}</div>
+          <div class="vocab-def">${v.def}</div>
+        </article>
+      `).join('');
+      grid.querySelectorAll('[data-tts-en]').forEach(btn => btn.addEventListener('click', () => {
+        if (typeof window.speakTextPro === 'function') window.speakTextPro(VOCAB[Number(btn.dataset.ttsEn)].en, 'en-US');
+      }));
+      typeset(grid);
+    }
+
+    // =========================================================================
+    // 8. 25-MINUTE CHAPTER II EXAM (6 MC [3.0] + 2 TF [4.0] + 4 SA [3.0] = 10)
+    // =========================================================================
+    const EXAM_MC = [
+      {
+        q: 'Câu 1 (SGK Bài 2.27 · Tr. 73). Cho hình hộp $ABCD.A\'B\'C\'D\'$. Khẳng định nào dưới đây là <b>sai</b>?',
+        opts: ['$\\overrightarrow{AB}+\\overrightarrow{CC\'}=\\overrightarrow{AB\'}$', '$\\overrightarrow{AB}+\\overrightarrow{AD}+\\overrightarrow{AA\'}=\\overrightarrow{AC\'}$', '$\\overrightarrow{AD}+\\overrightarrow{BB\'}=\\overrightarrow{AD\'}$', '$\\overrightarrow{AB}+\\overrightarrow{CC\'}=\\overrightarrow{AC\'}$'],
+        ans: 3, exp: '$\\overrightarrow{AB}+\\overrightarrow{CC\'}=\\overrightarrow{AB}+\\overrightarrow{BB\'}=\\overrightarrow{AB\'}\\ne\\overrightarrow{AC\'}$.'
+      },
+      {
+        q: 'Câu 2 (SGK Bài 2.31 · Tr. 73). Trong $Oxyz$, cho $A(1;0;-1), B(0;-1;2)$ và trọng tâm $G(2;1;0)$ của $\\triangle ABC$. Tọa độ của điểm $C$ là:',
+        opts: ['$(5;4;-1)$', '$(-5;-4;1)$', '$(1;2;-1)$', '$(-1;-2;1)$'],
+        ans: 0, exp: '$C = 3G - A - B = (6-1-0;\\, 3-0+1;\\, 0+1-2) = (5; 4; -1)$.'
+      },
+      {
+        q: 'Câu 3 (SGK Bài 2.32 · Tr. 73). Trong $Oxyz$, cho $\\vec{a}=(2;1;-3), \\vec{b}=(-2;-1;2)$. Tích vô hướng $\\vec{a}\\cdot\\vec{b}$ bằng:',
+        opts: ['$-2$', '$-11$', '$11$', '$2$'],
+        ans: 1, exp: '$\\vec{a}\\cdot\\vec{b} = 2(-2) + 1(-1) + (-3)(2) = -11$.'
+      },
+      {
+        q: 'Câu 4 (SGK Bài 2.33 · Tr. 73). Trong $Oxyz$, cho $\\vec{a}=(2;1;-2), \\vec{b}=(0;-1;1)$. Góc giữa hai vectơ $\\vec{a}, \\vec{b}$ bằng:',
+        opts: ['$60^\\circ$', '$135^\\circ$', '$120^\\circ$', '$45^\\circ$'],
+        ans: 1, exp: '$\\cos(\\vec{a},\\vec{b}) = \\dfrac{-3}{3\\sqrt{2}} = -\\dfrac{\\sqrt{2}}{2} \\Rightarrow 135^\\circ$.'
+      },
+      {
+        q: 'Câu 5 (SGK Bài 2.40c · Tr. 74). Trong $Oxyz$, cho $\\vec{a}=(-2;1;2), \\vec{b}=(1;1;-1)$. Giá trị của $\\cos(\\vec{a},\\vec{b})$ bằng:',
+        opts: ['$\\dfrac{\\sqrt{3}}{3}$', '$-\\dfrac{\\sqrt{3}}{3}$', '$-\\dfrac{1}{3}$', '$\\dfrac{1}{3}$'],
+        ans: 1, exp: '$\\vec{a}\\cdot\\vec{b}=-3,\\; |\\vec{a}|=3,\\; |\\vec{b}|=\\sqrt{3} \\Rightarrow \\cos(\\vec{a},\\vec{b})=-\\dfrac{\\sqrt{3}}{3}$.'
+      },
+      {
+        q: 'Câu 6 (SGK Bài 2.41a · Tr. 74). Trong $Oxyz$, cho $A(4;2;-1), B(1;-1;2)$. Độ dài đoạn thẳng $AB$ bằng:',
+        opts: ['$3$', '$3\\sqrt{2}$', '$3\\sqrt{3}$', '$9$'],
+        ans: 2, exp: '$\\overrightarrow{AB}=(-3;-3;3) \\Rightarrow AB = \\sqrt{9+9+9} = 3\\sqrt{3}$.'
+      }
+    ];
+
+    const EXAM_TF = [
+      {
+        q: 'Câu 7 (SGK Bài 2.38 & 2.41 · Trang 74). Trong $Oxyz$, cho $A(2;-1;3), B(1;1;-1), C(-1;0;2)$. Xét tính Đúng/Sai:',
+        items: [
+          { t: 'a) Tọa độ trọng tâm $G$ của $\\triangle ABC$ là $G\\left(\\dfrac{2}{3};\\, 0;\\, \\dfrac{4}{3}\\right)$.', ans: 1 },
+          { t: 'b) $\\overrightarrow{AC} = (-3; 1; -1)$.', ans: 1 },
+          { t: 'c) Điểm $M(0; 0; 1) \\in Oz$ thỏa mãn $BM \\perp AC$.', ans: 1 },
+          { t: 'd) Độ dài đoạn thẳng $AC$ bằng $11$.', ans: 0 }
+        ],
+        exp: 'a, b, c đều đúng (theo Bài 2.38). Câu d sai vì $AC = \\sqrt{(-3)^2 + 1^2 + (-1)^2} = \\sqrt{11}$ (không phải $11$).'
+      },
+      {
+        q: 'Câu 8 (SGK Bài 2.39 & 2.42 · Trang 74). Cho hình hộp $OABC.O\'A\'B\'C\'$ có $O(0;0;0), A(2;3;1), C(-1;2;3), O\'(1;-2;2)$. Xét các mệnh đề:',
+        items: [
+          { t: 'a) Tọa độ đỉnh $B$ là $(1; 5; 4)$.', ans: 1 },
+          { t: 'b) Tọa độ đỉnh $A\'$ là $(3; 1; 3)$.', ans: 1 },
+          { t: 'c) Tọa độ đỉnh $C\'$ là $(0; 0; 5)$.', ans: 1 },
+          { t: 'd) Tọa độ đỉnh $B\'$ là $(2; 5; 6)$.', ans: 0 }
+        ],
+        exp: 'a, b, c đúng. Câu d sai vì $B\' = B + O\' = (1+1;\\, 5-2;\\, 4+2) = (2; 3; 6)$.'
+      }
+    ];
+
+    const EXAM_SA = [
+      {
+        q: 'Câu 9 (SGK Bài 2.38b · Tr. 74). Cho $A(2;-1;3), B(1;1;-1), C(-1;0;2)$. Điểm $M(0;0;z) \\in Oz$ thỏa mãn $BM \\perp AC$. Tìm $z$.',
+        ans: 1, tol: 0.01,
+        exp: '$\\overrightarrow{BM}\\cdot\\overrightarrow{AC} = 3 - 1 - (z+1) = 0 \\iff z = 1$.'
+      },
+      {
+        q: 'Câu 10 (SGK Bài 2.40b · Tr. 74). Cho $\\vec{a}=(-2;1;2), \\vec{b}=(1;1;-1)$ và $\\vec{u}=\\vec{a}-2\\vec{b}$. Tính bình phương độ dài $|\\vec{u}|^2$.',
+        ans: 33, tol: 0.01,
+        exp: '$\\vec{u}=(-4;-1;4) \\Rightarrow |\\vec{u}|^2 = (-4)^2 + (-1)^2 + 4^2 = 33$.'
+      },
+      {
+        q: 'Câu 11 (SGK Bài 2.41c · Tr. 74). Cho $A(4;2;-1), B(1;-1;2)$. Điểm $N(x; y; 0) \\in (Oxy)$ thẳng hàng với $A, B$. Tính tổng $x + y$.',
+        ans: 4, tol: 0.01,
+        exp: '$N(3; 1; 0) \\Rightarrow x + y = 3 + 1 = 4$.'
+      },
+      {
+        q: 'Câu 12 (SGK Bài 2.42b · Tr. 74). Chiếc đèn treo trần di chuyển từ $A(1{,}2; 1{,}6; 0{,}5)$ đến $B(1{,}5; 1{,}5; 0{,}4)$ (đơn vị mét). Khoảng cách giữa hai vị trí (làm tròn đến chữ số thập phân thứ nhất) là bao nhiêu mét?',
+        ans: 0.3, tol: 0.02,
+        exp: '$AB = \\sqrt{0{,}3^2 + (-0{,}1)^2 + (-0{,}1)^2} = \\sqrt{0{,}11} \\approx 0{,}33 \\approx 0{,}3\\text{ m}$.'
+      }
+    ];
+
+    let examMcAns = {}, examTfAns = {}, examSaAns = {}, examSubmitted = false;
+    let timerSec = 25 * 60, timerId = null;
+    function fmtTime(s) { return `${String(Math.floor(s/60)).padStart(2,'0')}:${String(s%60).padStart(2,'0')}`; }
+
+    function renderExam() {
+      const box = $('examContainer'); if (!box) return;
+      let html = `<h3 style="font-size:15px; font-weight:800; color:var(--sky-300);">PHẦN I. Trắc nghiệm nhiều lựa chọn (6 câu · 3,0 điểm)</h3>`;
+      EXAM_MC.forEach((m, i) => {
+        html += `<article class="glass-card q-card"><div class="q-prompt">${m.q}</div><div class="opt-grid">
+          ${m.opts.map((o, j) => {
+            let cls = 'opt-btn';
+            if (examSubmitted) { if (j === m.ans) cls += ' correct'; else if (examMcAns[i] === j) cls += ' wrong'; }
+            else if (examMcAns[i] === j) cls += ' selected';
+            return `<button class="${cls}" data-emc="${i}" data-eo="${j}" type="button"><b>${'ABCD'[j]}.</b> ${o}</button>`;
+          }).join('')}
+        </div><div class="ex-sol ${examSubmitted ? '' : 'hidden'}"><b>Giải thích:</b> ${m.exp}</div></article>`;
+      });
+
+      html += `<h3 style="font-size:15px; font-weight:800; color:var(--sky-300); margin-top:8px;">PHẦN II. Trắc nghiệm Đúng / Sai (2 câu · 4,0 điểm)</h3>`;
+      EXAM_TF.forEach((tf, i) => {
+        html += `<article class="glass-card q-card"><div class="q-prompt">${tf.q}</div>`;
+        tf.items.forEach((it, j) => {
+          const k = `${i}_${j}`, val = examTfAns[k];
+          const c1 = examSubmitted ? (it.ans===1?'tf-btn correct':(val===1?'tf-btn wrong':'tf-btn')) : (val===1?'tf-btn selected':'tf-btn');
+          const c0 = examSubmitted ? (it.ans===0?'tf-btn correct':(val===0?'tf-btn wrong':'tf-btn')) : (val===0?'tf-btn selected':'tf-btn');
+          html += `<div class="tf-row"><div style="flex:1; font-size:14px;">${it.t}</div><div style="display:flex; gap:6px; flex-shrink:0;"><button class="${c1}" data-etf="${k}" data-val="1" type="button">Đúng</button><button class="${c0}" data-etf="${k}" data-val="0" type="button">Sai</button></div></div>`;
+        });
+        html += `<div class="ex-sol ${examSubmitted ? '' : 'hidden'}"><b>Giải thích:</b> ${tf.exp}</div></article>`;
+      });
+
+      html += `<h3 style="font-size:15px; font-weight:800; color:var(--sky-300); margin-top:8px;">PHẦN III. Trả lời ngắn (4 câu · 3,0 điểm)</h3>`;
+      EXAM_SA.forEach((sa, i) => {
+        const v = examSaAns[i] !== undefined ? examSaAns[i] : '';
+        html += `<article class="glass-card q-card"><div class="q-prompt">${sa.q}</div><div style="display:flex; align-items:center; gap:10px; flex-wrap:wrap;">
+          <input class="sa-input" data-esa="${i}" type="text" value="${String(v).replace(/"/g,'&quot;')}" ${examSubmitted?'disabled':''} placeholder="Nhập số...">
+          ${examSubmitted ? `<span style="font-size:13px; font-weight:700; color:var(--sky-500);">Đáp án đúng: ${sa.ans}</span>` : ''}
+        </div><div class="ex-sol ${examSubmitted ? '' : 'hidden'}"><b>Lời giải:</b> ${sa.exp}</div></article>`;
+      });
+
+      box.innerHTML = html;
+      if (!examSubmitted) {
+        box.querySelectorAll('[data-emc]').forEach(b => b.addEventListener('click', () => { examMcAns[Number(b.dataset.emc)] = Number(b.dataset.eo); renderExam(); }));
+        box.querySelectorAll('[data-etf]').forEach(b => b.addEventListener('click', () => { examTfAns[b.dataset.etf] = Number(b.dataset.val); renderExam(); }));
+        box.querySelectorAll('[data-esa]').forEach(inp => inp.addEventListener('input', () => { examSaAns[Number(inp.dataset.esa)] = inp.value; }));
+      }
+      typeset(box);
+    }
+
+    function gradeExam() {
+      examSubmitted = true;
+      if (timerId) { clearInterval(timerId); timerId = null; }
+      let p1 = 0, p2 = 0, p3 = 0;
+      EXAM_MC.forEach((m, i) => { if (examMcAns[i] === m.ans) p1 += 0.5; });
+      const tfScale = [0, 0.2, 0.5, 1.0, 2.0];
+      EXAM_TF.forEach((tf, i) => {
+        let r = 0; tf.items.forEach((it, j) => { if (examTfAns[`${i}_${j}`] === it.ans) r++; });
+        p2 += tfScale[r];
+      });
+      EXAM_SA.forEach((sa, i) => {
+        const num = parseFloat(String(examSaAns[i] || '').trim().replace(',', '.'));
+        if (!Number.isNaN(num) && Math.abs(num - sa.ans) <= sa.tol) p3 += 0.75;
+      });
+      const total = p1 + p2 + p3;
+      if (state.bestExam === null || total > state.bestExam) state.bestExam = total;
+      saveState(); updateProgressUI();
+      const banner = $('scoreBanner');
+      if (banner) {
+        banner.classList.remove('hidden');
+        banner.innerHTML = `🎯 <b>KẾT QUẢ ĐỀ ÔN TẬP CUỐI CHƯƠNG II: ${total.toFixed(2)} / 10 điểm</b> — Phần I: ${p1.toFixed(2)}/3,0 · Phần II: ${p2.toFixed(2)}/4,0 · Phần III: ${p3.toFixed(2)}/3,0`;
+      }
+      renderExam();
+    }
+
+    if ($('btnSubmitExam')) $('btnSubmitExam').addEventListener('click', gradeExam);
+    if ($('btnRetakeExam')) $('btnRetakeExam').addEventListener('click', () => {
+      examMcAns = {}; examTfAns = {}; examSaAns = {}; examSubmitted = false;
+      if (timerId) { clearInterval(timerId); timerId = null; }
+      timerSec = 25 * 60;
+      if ($('examTimer')) $('examTimer').textContent = '⏱️ ' + fmtTime(timerSec);
+      if ($('btnToggleTimer')) $('btnToggleTimer').textContent = 'Bắt đầu';
+      if ($('scoreBanner')) $('scoreBanner').classList.add('hidden');
+      renderExam();
+    });
+    if ($('btnToggleTimer')) $('btnToggleTimer').addEventListener('click', () => {
+      if (timerId) { clearInterval(timerId); timerId = null; $('btnToggleTimer').textContent = 'Tiếp tục'; }
+      else {
+        $('btnToggleTimer').textContent = 'Tạm dừng';
+        timerId = setInterval(() => {
+          if (timerSec > 0) { timerSec--; $('examTimer').textContent = '⏱️ ' + fmtTime(timerSec); }
+          else { clearInterval(timerId); timerId = null; gradeExam(); }
+        }, 1000);
+      }
+    });
+
+    // =========================================================================
+    // 9. PDF A4 SUMMARY MODAL & RESET MODAL
+    // =========================================================================
+    function buildPrintSheetHtml() {
+      return `
+        <div style="font-family:'Inter',Arial,sans-serif; color:#0f172a; line-height:1.55;">
+          <h2 style="margin:0 0 4px; font-size:18px; color:#0284c7;">TOÁN 12 (KNTT) · BÀI TẬP CUỐI CHƯƠNG II (TRANG 73–74)</h2>
+          <div style="font-size:12px; color:#475569; margin-bottom:12px;">Phiếu tổng ôn công thức &amp; Đáp án nhanh Bài 2.25 – 2.42</div>
+          <h3 style="font-size:14px; margin:10px 0 4px;">1. Công thức cốt lõi Chương II</h3>
+          <p style="margin:0 0 6px; font-size:13px;">• Hình hộp: $\\overrightarrow{AB}+\\overrightarrow{AD}+\\overrightarrow{AA'}=\\overrightarrow{AC'}$. Hình bình hành $ABCD$: $D=A+C-B$.<br>
+          • Trung điểm $M=\\dfrac{A+B}{2}$; Trọng tâm tam giác $G=\\dfrac{A+B+C}{3}$.<br>
+          • Tích vô hướng: $\\vec{a}\\cdot\\vec{b}=a_1b_1+a_2b_2+a_3b_3$; $\\cos(\\vec{a},\\vec{b})=\\dfrac{\\vec{a}\\cdot\\vec{b}}{|\\vec{a}||\\vec{b}|}$; $\\vec{a}\\perp\\vec{b}\\iff\\vec{a}\\cdot\\vec{b}=0$.</p>
+          <h3 style="font-size:14px; margin:10px 0 4px;">2. Đáp án nhanh Trắc nghiệm SGK (2.25 – 2.34)</h3>
+          <p style="margin:0 0 6px; font-size:13px;">2.25: <b>D</b> · 2.26: <b>B</b> · 2.27: <b>D</b> · 2.28: <b>B</b> · 2.29: <b>C</b> · 2.30: <b>C</b> · 2.31: <b>A</b> · 2.32: <b>B</b> · 2.33: <b>B</b> · 2.34: <b>A</b>.</p>
+          <h3 style="font-size:14px; margin:10px 0 4px;">3. Đáp số Tự luận SGK (2.36 – 2.42)</h3>
+          <p style="margin:0 0 6px; font-size:13px;">• 2.36: $\\overrightarrow{MN}=\\dfrac{2}{3}\\overrightarrow{AD}+\\dfrac{1}{3}\\overrightarrow{BC}$. • 2.37: $\\overrightarrow{AG}=\\dfrac{1}{3}\\overrightarrow{AC'}$.<br>
+          • 2.38: $G\\left(\\dfrac{2}{3};0;\\dfrac{4}{3}\\right), M(0;0;1)$. • 2.39: $B(1;5;4), A'(3;1;3), C'(0;0;5), B'(2;3;6)$.<br>
+          • 2.40: $\\vec{u}=(-4;-1;4), |\\vec{u}|=\\sqrt{33}, \\cos=-\\dfrac{\\sqrt{3}}{3}$. • 2.41: $AB=3\\sqrt{3}, M=N=(3;1;0)$. • 2.42: $AB=\\sqrt{0{,}11}\\approx 0{,}3\\text{ m}$.</p>
+        </div>
+      `;
+    }
+    function openPdfModal() {
+      const sheet = $('printSheet'); if (sheet) { sheet.innerHTML = buildPrintSheetHtml(); typeset(sheet); }
+      if ($('pdfModal')) $('pdfModal').classList.remove('hidden');
+    }
+    if ($('btnExportPdf')) $('btnExportPdf').addEventListener('click', openPdfModal);
+    if ($('btnMiniPdf')) $('btnMiniPdf').addEventListener('click', openPdfModal);
+    if ($('btnClosePdf')) $('btnClosePdf').addEventListener('click', () => $('pdfModal').classList.add('hidden'));
+    if ($('btnDoPrint')) $('btnDoPrint').addEventListener('click', () => window.print());
+    if ($('btnDownloadPrintHtml')) $('btnDownloadPrintHtml').addEventListener('click', () => {
+      const doc = `<!DOCTYPE html><html lang="vi"><head><meta charset="UTF-8"><title>Phiếu A4 - Bài tập cuối chương II</title><script>window.MathJax={tex:{inlineMath:[['$','$']]}};<\/script><script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"><\/script><style>body{max-width:800px;margin:24px auto;padding:0 18px;font-family:Inter,Arial,sans-serif;}</style></head><body>${buildPrintSheetHtml()}</body></html>`;
+      const blob = new Blob([doc], { type: 'text/html;charset=utf-8' });
+      const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'phieu-tong-on-chuong-2-toan-12.html';
+      document.body.appendChild(a); a.click(); a.remove();
+      setTimeout(() => URL.revokeObjectURL(a.href), 1200);
+    });
+    if ($('btnAskResetProg')) $('btnAskResetProg').addEventListener('click', () => $('resetModal').classList.remove('hidden'));
+    if ($('btnCancelReset')) $('btnCancelReset').addEventListener('click', () => $('resetModal').classList.add('hidden'));
+    if ($('btnConfirmReset')) $('btnConfirmReset').addEventListener('click', () => {
+      state = defaultState(); saveState(); $('resetModal').classList.add('hidden');
+      renderPractice(); renderDrill(); updateProgressUI(); switchView('video');
+    });
+
+    // INIT
+    applyTheme(state.theme);
+    renderExamples();
+    renderDrill();
+    renderPractice();
+    renderVocab();
+    renderExam();
+    resizeCanvas();
+    drawSim();
+    switchView(state.view || 'video');
+  })();
+  </script>
+
+  <script data-v21="1">
+  (function() {
+    // =========================================================================
+    // PRO LMS v2.1 ENGINE — BÀI TẬP CUỐI CHƯƠNG II
+    // =========================================================================
+    const LESSON_CODE = "Ôn tập C2";
+    const LESSON_TITLE = "Bài tập cuối chương II";
+    const DEFAULT_WEBHOOK_URL = "https://script.google.com/macros/s/AKfycbxHKrWBBTdDg7uj7tNDDTEWYQjMMsKSMvZd-sUUdC5Vez2ib8lNpxpHIdjaqDpDGEcPCA/exec";
+
+    const LESSON_VIDEOS = [{"title":"Trắc nghiệm véc tơ trong không gian","url":"https://drive.google.com/file/d/1flsjseEsC3W2Um7PPiKhpfXkahtvH5QE/view"},{"title":"Trắc nghiệm 2.29-2.34","url":"https://drive.google.com/file/d/1v61W4kHVnEmGl4qeQz26y3WZyfL8BMJS/view"},{"title":"Bài tập tự luận 2.35-2.37","url":"https://drive.google.com/file/d/1BxLHBP6PyMCKBlfH1wShyHTQikMIu9GF/view"},{"title":"Bài tập tự luận 2.38-2.39","url":"https://drive.google.com/file/d/14S2mUr70IE44DyPtiIqMBHs7_EASOes8/view"},{"title":"Bài tập tự luận 2.40-2.41","url":"https://drive.google.com/file/d/1R3S3lA-0DNN-NkTt31djz1r9RkvM53Jr/view"},{"title":"Bài tập tự luận 2.44","url":"https://drive.google.com/file/d/1QfnjRDsnwxVJ1BbuLgROc2_KtccE6-h7/view"}];
+
+    const V21_META = {
+      sgk_id: "view-sgk",
+      theory_id: "view-theory",
+      keep_video_card: false,
+      vi_vid_title: "🎬 Video chữa Bài tập cuối chương II (Bài 2.25 – 2.42)",
+      en_vid_title: "🎬 Chapter II Review Videos (Problems 2.25 – 2.42)",
+      en_h1: "Chapter II Review: Vectors & 3D Coordinate System Oxyz",
+      en_goal: "Comprehensive review of all 18 textbook problems (2.25–2.42): 3D vector algebra, parallelepiped rule, Oxyz coordinates, dot product, angles, and the hanging ceiling lamp problem.",
+      en_sgk: `<div class="glass-card card" style="padding:18px; margin-bottom:14px; border-radius:16px;"><h3 style="margin:0 0 10px; font-size:16px; font-weight:800;">PART A – MULTIPLE CHOICE (PP. 73–74 · 2.25–2.34)</h3><div style="font-size:14px; line-height:1.65;"><p>• <b>2.25 (D):</b> $G$ is centroid of $\\triangle BCD \\Rightarrow \\overrightarrow{GB}+\\overrightarrow{GC}+\\overrightarrow{GD}=\\vec{0}$, so $\\overrightarrow{GA}+\\overrightarrow{GB}+\\overrightarrow{GC}+\\overrightarrow{GD}=\\overrightarrow{GA}\\ne\\vec{0}$.</p><p>• <b>2.26 (B):</b> $\\overrightarrow{AM} = \\overrightarrow{AB}+\\overrightarrow{AD}+\\frac{1}{2}\\overrightarrow{AA'}$. <b>2.27 (D):</b> $\\overrightarrow{AB}+\\overrightarrow{CC'}=\\overrightarrow{AB'}\\ne\\overrightarrow{AC'}$. <b>2.28 (B):</b> $\\overrightarrow{AB}\\cdot\\overrightarrow{AM}=\\frac{a^2}{2}$.</p><p>• <b>2.29 (C):</b> $3\\vec{a}=(3;-6;6)$. <b>2.30 (C):</b> $D=A+C-B=(0;1;6)$. <b>2.31 (A):</b> $C=3G-A-B=(5;4;-1)$.</p><p>• <b>2.32 (B):</b> $\\vec{a}\\cdot\\vec{b}=-11$. <b>2.33 (B):</b> $135^\\circ$. <b>2.34 (A):</b> $\\cos(\\vec{a},\\vec{b})=\\frac{-2\\sqrt{2}}{3}$.</p></div></div><div class="glass-card card" style="padding:18px; margin-bottom:14px; border-radius:16px;"><h3 style="margin:0 0 10px; font-size:16px; font-weight:800;">PART B – STRUCTURED PROBLEMS (P. 74 · 2.35–2.42)</h3><div style="font-size:14px; line-height:1.65;"><p>• <b>2.35:</b> $\\overrightarrow{SA}+\\overrightarrow{SC}=2\\overrightarrow{SO}=\\overrightarrow{SB}+\\overrightarrow{SD}$. <b>2.36:</b> $\\overrightarrow{MN}=\\frac{2}{3}\\overrightarrow{AD}+\\frac{1}{3}\\overrightarrow{BC}$.</p><p>• <b>2.37:</b> $\\overrightarrow{AG}=\\frac{1}{3}\\overrightarrow{AC'} \\Rightarrow A,G,C'$ are collinear. <b>2.38:</b> $G(\\frac{2}{3};0;\\frac{4}{3})$, $M(0;0;1)$.</p><p>• <b>2.39:</b> $B(1;5;4), A'(3;1;3), C'(0;0;5), B'(2;3;6)$. <b>2.40:</b> $\\vec{u}=(-4;-1;4), |\\vec{u}|=\\sqrt{33}, \\cos=-\\frac{\\sqrt{3}}{3}$.</p><p>• <b>2.41:</b> $AB=3\\sqrt{3}, M=N=(3;1;0)$. <b>2.42 (Ceiling Lamp):</b> $A(1.2;1.6;0.5), B(1.5;1.5;0.4) \\Rightarrow AB=\\sqrt{0.11}\\approx 0.3\\text{ m}$.</p></div></div>`,
+      en_theory: `<div class="glass-card card" style="padding:18px; margin-bottom:14px; border-radius:16px;"><h3 style="margin:0 0 10px; font-size:16px; font-weight:800;">📌 Chapter II Formula Summary</h3><p style="font-size:14px; line-height:1.65;">• <b>Parallelogram vertex:</b> $D = A + C - B$. <b>Triangle centroid:</b> $G = \\frac{A+B+C}{3}$.<br>• <b>Dot product &amp; angle:</b> $\\vec{a}\\cdot\\vec{b}=a_1b_1+a_2b_2+a_3b_3$, $\\cos(\\vec{a},\\vec{b})=\\frac{\\vec{a}\\cdot\\vec{b}}{|\\vec{a}||\\vec{b}|}$, $\\vec{a}\\perp\\vec{b}\\iff \\vec{a}\\cdot\\vec{b}=0$.</p></div><div class="glass-card card" style="padding:18px; margin-bottom:14px; border-radius:16px;"><h3 style="margin:0 0 12px; font-size:16px; font-weight:800; color:#e11d48;">⚠️ 4 Classic Chapter II Exam Traps</h3><div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(240px, 1fr)); gap:10px;"><div style="padding:12px 14px; border-radius:12px; border:1px solid rgba(225,29,72,0.28); background:rgba(225,29,72,0.06);"><b>1. Face centroid vs. Tetrahedron centroid</b><div style="font-size:13px; margin-top:4px;">Centroid $G$ of $\\triangle BCD$ does not satisfy $\\overrightarrow{GA}+\\overrightarrow{GB}+\\overrightarrow{GC}+\\overrightarrow{GD}=\\vec{0}$.</div></div><div style="padding:12px 14px; border-radius:12px; border:1px solid rgba(225,29,72,0.28); background:rgba(225,29,72,0.06);"><b>2. Incomplete scalar multiplication</b><div style="font-size:13px; margin-top:4px;">Always multiply all three components $(x; y; z)$ by $k$.</div></div><div style="padding:12px 14px; border-radius:12px; border:1px solid rgba(225,29,72,0.28); background:rgba(225,29,72,0.06);"><b>3. Wrong vertex order for parallelogram</b><div style="font-size:13px; margin-top:4px;">For $ABCD$, use $\\overrightarrow{AD}=\\overrightarrow{BC}\\Rightarrow D=A+C-B$.</div></div><div style="padding:12px 14px; border-radius:12px; border:1px solid rgba(225,29,72,0.28); background:rgba(225,29,72,0.06);"><b>4. Zero coordinates on axes/planes</b><div style="font-size:13px; margin-top:4px;">$M\\in Oz\\Rightarrow (0;0;z)$ and $N\\in(Oxy)\\Rightarrow (x;y;0)$.</div></div></div></div>`
+    };
+
+    const V21_PHRASES = [
+      ["Phòng thí nghiệm 3D $Oxyz$: Ôn tập Chương II", "3D Oxyz Lab: Chapter II Review"],
+      ["3 Nhiệm vụ khám phá trực quan (Tự động chấm)", "3 Interactive Exploration Missions (Auto-Graded)"],
+      ["Luyện phản xạ nhanh (Sinh đề tự động không giới hạn)", "Rapid Reflex Drill (Unlimited Auto-Generated)"],
+      ["Đề Ôn Tập Cuối Chương II (3 phần GDPT 2018 · 25 phút · 10 điểm)", "Chapter II Review Exam (3 Parts · 25 min · 10 Points)"],
+      ["Từ vựng chuyên ngành Chương II (Tiếng Anh + IPA + Phát âm EN)", "Chapter II Math Vocabulary (English + IPA + EN Audio)"],
+      ["Bài tập rèn luyện (6 câu trích trực tiếp SGK Trang 73)", "Practice Problems (6 Textbook Questions · p. 73)"],
+      ["Ví dụ có gợi ý từng bước (Giải chi tiết Tự luận SGK Trang 74)", "Step-by-Step Worked Examples (Textbook p. 74)"],
+      ["TOÁN 12 TẬP 1 · KNTT", "GRADE 12 MATH VOL. 1 · KNTT"],
+      ["Toán 12 · Chương II · Ôn tập", "Grade 12 · Chapter II · Review"],
+      ["HỌC & KHÁM PHÁ", "LEARN & EXPLORE"],
+      ["RÈN KĨ NĂNG", "SKILL BUILDER"],
+      ["ĐÁNH GIÁ", "ASSESSMENT"],
+      ["Video bài giảng", "Lecture Video"],
+      ["Nội dung SGK", "Textbook Content"],
+      ["Tóm tắt & Bẫy thi", "Summary & Exam Traps"],
+      ["Mô phỏng & Nhiệm vụ", "Interactive 3D Lab"],
+      ["Ví dụ (Gợi ý từng bước)", "Worked Examples"],
+      ["Luyện phản xạ nhanh", "Rapid Reflex Drill"],
+      ["Bài tập rèn luyện", "Practice Problems"],
+      ["Từ vựng VI–EN", "Vocabulary VI–EN"],
+      ["Đề ôn tập 25 phút", "25-Minute Exam"],
+      ["Tiến độ tự học", "Learning Progress"],
+      ["Xuất phiếu PDF (A4)", "Export A4 PDF"],
+      ["Đặt lại tiến độ học", "Reset Progress"],
+      ["← Trước", "← Prev"],
+      ["Tiếp theo →", "Next →"],
+      ["☀️ Sáng", "☀️ Light"],
+      ["🌙 Tối", "🌙 Dark"],
+      ["Nộp bài & Chấm điểm", "Submit & Grade"],
+      ["Làm lại đề", "Retake Exam"],
+      ["Thông tin nộp bài:", "Student Info:"],
+      ["Link Sheets (GV)", "Sheets Link (Teacher)"],
+      ["Lưu link", "Save Link"],
+      ["Gửi thử 1 dòng", "Send Test Row"],
+      ["Gợi ý bước tiếp", "Next Hint"],
+      ["Hiện lời giải chi tiết", "Show Full Solution"],
+      ["Sinh câu mới", "New Question"],
+      ["Đúng", "True"],
+      ["Sai", "False"]
+    ];
+
+    const V21_DOWNLOAD_NAME = "index.html";
+
+    let v21Lang = 'vi';
+    let v21Videos = LESSON_VIDEOS.slice();
+    let v21ActiveIdx = v21Videos.length > 0 ? 0 : -1;
+    const V21_ORIG_HEAD = document.head.innerHTML;
+    const V21_ORIG_BODY = document.body.innerHTML;
+    function g(id) { return document.getElementById(id); }
+    function v21Typeset(el) {
+      try { if (window.MathJax && typeof window.MathJax.typesetPromise === 'function') window.MathJax.typesetPromise(el ? [el] : undefined).catch(() => {}); } catch (e) {}
+    }
+
+    // 1. UPGRADED ENGLISH TTS ONLY
+    let cachedVoices = [];
+    function loadBestVoices() {
+      if (!('speechSynthesis' in window)) return [];
+      cachedVoices = window.speechSynthesis.getVoices() || [];
+      return cachedVoices;
+    }
+    if ('speechSynthesis' in window) { loadBestVoices(); window.speechSynthesis.onvoiceschanged = loadBestVoices; }
+    function pickPriorityVoice(langCode) {
+      const voices = cachedVoices.length ? cachedVoices : loadBestVoices();
+      const prefix = (langCode || 'en').toLowerCase().slice(0, 2);
+      const filtered = voices.filter(v => v.lang && v.lang.toLowerCase().startsWith(prefix) && !/david|zira/i.test(v.name));
+      const priorities = [/Google US English/i, /Microsoft Aria/i, /Microsoft Jenny/i, /Microsoft Guy/i, /Natural/i, /Samantha/i, /Alex/i];
+      for (const rx of priorities) { const hit = filtered.find(v => rx.test(v.name)); if (hit) return hit; }
+      return filtered[0] || voices.find(v => v.lang && v.lang.toLowerCase().startsWith(prefix)) || null;
+    }
+    window.speakTextPro = function(text, langCode) {
+      if (!('speechSynthesis' in window)) { const n = g('ttsNotice'); if (n) n.style.display = 'block'; return; }
+      try { window.speechSynthesis.cancel(); if (window.speechSynthesis.paused) window.speechSynthesis.resume(); } catch (e) {}
+      const u = new SpeechSynthesisUtterance(text);
+      u.lang = langCode || 'en-US'; u.volume = 1.0; u.rate = 0.92;
+      const v = pickPriorityVoice(u.lang); if (v) u.voice = v;
+      const keepAlive = setInterval(() => {
+        if (!window.speechSynthesis.speaking) clearInterval(keepAlive);
+        else if (window.speechSynthesis.paused) window.speechSynthesis.resume();
+      }, 2500);
+      u.onend = () => clearInterval(keepAlive);
+      u.onerror = () => clearInterval(keepAlive);
+      setTimeout(() => window.speechSynthesis.speak(u), 40);
+    };
+
+    // 2. GOOGLE SHEETS WEBHOOK
+    function getActiveWebhookUrl() {
+      try { const s = localStorage.getItem('toan12_c2_otc2_webhook_url'); if (s && s.trim()) return s.trim(); } catch (e) {}
+      return DEFAULT_WEBHOOK_URL;
+    }
+    function setWebhookStatus(msg, isOk) {
+      const el = g('webhookStatusMsg'); if (!el) return;
+      el.textContent = msg; el.classList.remove('hidden');
+      el.style.background = isOk ? 'var(--emerald-bg)' : 'var(--rose-bg)';
+      el.style.color = isOk ? 'var(--emerald-300)' : 'var(--rose-300)';
+      el.style.border = isOk ? '1px solid var(--emerald-bd)' : '1px solid var(--rose-bd)';
+    }
+    function refreshWebhookBadge() {
+      const url = getActiveWebhookUrl();
+      const badge = g('webhookBadge'), inp = g('webhookUrlInput');
+      if (inp && !inp.value) inp.value = url;
+      if (!badge) return;
+      if (url) {
+        badge.textContent = v21Lang === 'en' ? '✅ Sheets Connected' : '✅ Đã kết nối Sheets';
+        badge.style.background = 'var(--emerald-bg)'; badge.style.color = 'var(--emerald-300)'; badge.style.borderColor = 'var(--emerald-bd)';
+      } else {
+        badge.textContent = v21Lang === 'en' ? 'No Sheets Link' : 'Chưa gắn link Sheets';
+        badge.style.background = 'var(--orange-bg)'; badge.style.color = 'var(--orange-600)'; badge.style.borderColor = 'var(--orange-bd)';
+      }
+    }
+    function sendPayloadToSheets(payload, isTest) {
+      const url = getActiveWebhookUrl();
+      if (!url) { setWebhookStatus('⚠️ Chưa có link Google Apps Script. Hãy bấm "⚙️ Link Sheets (GV)" để dán link.', false); return; }
+      setWebhookStatus(isTest ? '⏳ Đang gửi thử 1 dòng dữ liệu về Google Sheets...' : '⏳ Đang gửi kết quả bài làm về Google Sheets...', true);
+      fetch(url, { method: 'POST', mode: 'no-cors', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(payload) })
+        .then(() => setWebhookStatus(isTest ? '✅ Đã gửi dòng kiểm tra thành công!' : `✅ Đã nộp điểm của ${payload.studentName} (${payload.studentClass}) về Google Sheets thành công!`, true))
+        .catch(err => setWebhookStatus('❌ Lỗi kết nối mạng: ' + (err && err.message ? err.message : 'Vui lòng thử lại.'), false));
+    }
+    function initSheetsWebhookUI() {
+      try {
+        if (g('stuNameInput')) g('stuNameInput').value = localStorage.getItem('toan12_stu_name') || '';
+        if (g('stuClassInput')) g('stuClassInput').value = localStorage.getItem('toan12_stu_class') || '';
+      } catch (e) {}
+      if (g('stuNameInput')) g('stuNameInput').addEventListener('input', e => { try { localStorage.setItem('toan12_stu_name', e.target.value); } catch (err) {} });
+      if (g('stuClassInput')) g('stuClassInput').addEventListener('input', e => { try { localStorage.setItem('toan12_stu_class', e.target.value); } catch (err) {} });
+      if (g('btnToggleWebhookCfg') && g('webhookCfgPanel')) g('btnToggleWebhookCfg').addEventListener('click', () => g('webhookCfgPanel').classList.toggle('hidden'));
+      if (g('btnSaveWebhookUrl')) g('btnSaveWebhookUrl').addEventListener('click', () => {
+        const val = (g('webhookUrlInput') ? g('webhookUrlInput').value : '').trim();
+        try { if (val) localStorage.setItem('toan12_c2_otc2_webhook_url', val); else localStorage.removeItem('toan12_c2_otc2_webhook_url'); } catch (e) {}
+        refreshWebhookBadge();
+        setWebhookStatus(val ? '✅ Đã lưu link Apps Script! Bấm "💾 Tải file index.html (Gắn cứng Video & Script)" ở tab Video để lưu vĩnh viễn.' : '⚠️ Đã xóa link tùy chỉnh.', true);
+      });
+      if (g('btnTestWebhook')) g('btnTestWebhook').addEventListener('click', () => {
+        sendPayloadToSheets({
+          lessonCode: LESSON_CODE, lessonTitle: LESSON_TITLE,
+          studentName: (g('stuNameInput') && g('stuNameInput').value.trim()) || 'Học sinh Test',
+          studentClass: (g('stuClassInput') && g('stuClassInput').value.trim()) || '12A1',
+          score: '10.00', detail: 'Dòng kiểm tra kết nối từ Pro LMS v2.1 (Ôn tập Chương II)',
+          timestamp: new Date().toLocaleString('vi-VN')
+        }, true);
+      });
+      if (g('btnSubmitExam')) g('btnSubmitExam').addEventListener('click', (e) => {
+        if (!getActiveWebhookUrl()) return;
+        const stuName = g('stuNameInput') ? g('stuNameInput').value.trim() : '';
+        const stuClass = g('stuClassInput') ? g('stuClassInput').value.trim() : '';
+        if (!stuName || !stuClass) {
+          e.stopImmediatePropagation();
+          setWebhookStatus('⚠️ Vui lòng nhập đầy đủ Họ và tên + Lớp trước khi nộp bài về Google Sheets!', false);
+          return;
+        }
+        setTimeout(() => {
+          const banner = g('scoreBanner');
+          const summaryTxt = banner ? banner.innerText.replace(/\s+/g, ' ').trim() : '';
+          const m = summaryTxt.match(/(\d+[,.]\d+)\s*\/\s*10/);
+          sendPayloadToSheets({
+            lessonCode: LESSON_CODE, lessonTitle: LESSON_TITLE,
+            studentName: stuName, studentClass: stuClass,
+            score: m ? m[1].replace(',', '.') : '', detail: summaryTxt,
+            progress: g('progPercent') ? g('progPercent').textContent : '',
+            timestamp: new Date().toLocaleString('vi-VN')
+          }, false);
+        }, 120);
+      }, true);
+      refreshWebhookBadge();
+    }
+
+    // 3. DUAL-PANE BILINGUAL ENGINE
+    const sgkEl = g(V21_META.sgk_id), theoryEl = g(V21_META.theory_id);
+    const h1El = document.querySelector('h1'), goalEl = document.querySelector('.lesson-hero p');
+    function setupDualPane(parentEl, enHtml, prefix) {
+      if (!parentEl || !enHtml) return null;
+      const viPane = document.createElement('div'); viPane.id = prefix + 'ViPane'; viPane.className = 'v21-vi-pane';
+      Array.from(parentEl.children).forEach(k => viPane.appendChild(k));
+      const enPane = document.createElement('div'); enPane.id = prefix + 'EnPane'; enPane.className = 'v21-en-pane';
+      enPane.style.display = 'none'; enPane.innerHTML = enHtml;
+      parentEl.appendChild(viPane); parentEl.appendChild(enPane);
+      return { viPane, enPane, typesetDone: false };
+    }
+    const sgkDual = setupDualPane(sgkEl, V21_META.en_sgk, 'v21Sgk');
+    const theoryDual = setupDualPane(theoryEl, V21_META.en_theory, 'v21Theory');
+    const viH1Snap = h1El ? h1El.innerHTML : '', viGoalSnap = goalEl ? goalEl.innerHTML : '';
+
+    // 4. MULTI-VIDEO PLAYER & HARD-BAKE index.html EXPORTER
+    function parseVideoSource(raw) {
+      if (!raw) return null;
+      let s = String(raw).trim();
+      const iframeSrc = s.match(/src=["']([^"']+)["']/i);
+      if (iframeSrc) s = iframeSrc[1].trim();
+      if (/^[A-Za-z0-9_-]{11}$/.test(s)) return { kind: 'yt', id: s, cleanUrl: 'https://youtu.be/' + s, embed: 'https://www.youtube-nocookie.com/embed/' + s + '?rel=0' };
+      const ytMatch = s.match(/(?:youtu\.be\/|youtube(?:-nocookie)?\.com\/(?:embed\/|shorts\/|live\/|v\/|watch\?(?:[^#&]*&)?v=))([A-Za-z0-9_-]{11})/i);
+      if (ytMatch) { const id = ytMatch[1]; return { kind: 'yt', id, cleanUrl: 'https://youtu.be/' + id, embed: 'https://www.youtube-nocookie.com/embed/' + id + '?rel=0' }; }
+      const gdMatch = s.match(/drive\.google\.com\/(?:file\/d\/|open\?id=|uc\?id=)([A-Za-z0-9_-]{15,})/i);
+      if (gdMatch) { const id = gdMatch[1]; return { kind: 'gd', id, cleanUrl: 'https://drive.google.com/file/d/' + id + '/view', embed: 'https://drive.google.com/file/d/' + id + '/preview' }; }
+      if (/^https?:\/\/.+\.(mp4|webm|ogg)(\?.*)?$/i.test(s)) return { kind: 'mp4', id: s, cleanUrl: s, embed: s };
+      return null;
+    }
+
+    function renderV21Video() {
+      const isEn = (v21Lang === 'en');
+      if (g('videoTitleEl')) g('videoTitleEl').textContent = isEn ? V21_META.en_vid_title : V21_META.vi_vid_title;
+      if (g('videoSubEl')) g('videoSubEl').textContent = isEn
+        ? 'Embed YouTube, Shorts, Live, Google Drive, or MP4 videos — then export index.html with videos & script hard-baked.'
+        : 'Hỗ trợ nhúng 1 hoặc nhiều video YouTube, Shorts, Live, Google Drive, MP4 (kèm Referrer-Policy chống Lỗi 153) — giáo viên dán link rồi xuất file index.html gắn cứng.';
+      if (g('btnExportHtmlWithVideo')) g('btnExportHtmlWithVideo').textContent = isEn
+        ? '💾 Export index.html (Bake Video & Script)'
+        : '💾 Tải file index.html (Gắn cứng Video & Script)';
+      if (g('vidPanelHead')) g('vidPanelHead').textContent = (isEn ? '📺 Lesson Video Playlist' : '📺 Danh sách Video bài giảng') + ' (' + v21Videos.length + ')';
+      if (g('inpVidTitle')) g('inpVidTitle').placeholder = isEn ? 'Video title (e.g. Part 1 – MC 2.25–2.34)' : 'Tên video (vd: Phần 1 – Chữa Trắc nghiệm 2.25–2.34)';
+      if (g('inpVidUrl')) g('inpVidUrl').placeholder = isEn ? 'Paste YouTube, Shorts, Live, Drive, or MP4 link...' : 'Dán link YouTube, Shorts, Live, Google Drive hoặc MP4...';
+      if (g('btnAddVideo')) g('btnAddVideo').textContent = isEn ? '➕ Add Video' : '➕ Thêm video';
+
+      const stage = g('videoStage');
+      if (stage) {
+        if (v21Videos.length > 0 && v21ActiveIdx >= 0 && v21ActiveIdx < v21Videos.length) {
+          const cur = v21Videos[v21ActiveIdx];
+          const parsed = parseVideoSource(cur.url);
+          if (parsed) {
+            stage.innerHTML = parsed.kind === 'mp4'
+              ? '<video src="' + parsed.embed.replace(/"/g, '&quot;') + '" controls playsinline style="width:100%;height:100%;background:#000;"></video>'
+              : '<iframe src="' + parsed.embed + '" title="' + cur.title.replace(/"/g, '&quot;') + '" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>';
+          }
+        } else {
+          stage.innerHTML = '<div class="v21-placeholder-ico">▶</div><div style="font-size:15px;font-weight:800;margin-bottom:4px;">' + (isEn ? 'No videos embedded yet' : 'Chưa có video nào được nhúng') + '</div><div style="font-size:12.5px;color:#cbd5e1;max-width:440px;">' + (isEn ? 'Paste a YouTube, Shorts, Live, Google Drive, or MP4 link on the right, then click “➕ Add Video”.' : 'Nhập tên phần (tuỳ chọn) và dán link YouTube, Shorts, Live, Google Drive hoặc MP4 vào khung bên phải, rồi bấm “➕ Thêm video”.') + '</div>';
+        }
+      }
+
+      const list = g('videoPlaylist'); if (!list) return;
+      if (v21Videos.length === 0) {
+        list.innerHTML = '<div style="font-size:12px;opacity:0.7;text-align:center;padding:10px 4px;">' + (isEn ? 'No videos in the playlist yet.' : 'Chưa có video nào trong danh sách.') + '</div>';
+      } else {
+        list.innerHTML = v21Videos.map((v, idx) =>
+          '<div class="vid-item ' + (idx === v21ActiveIdx ? 'active' : '') + '" data-vidx="' + idx + '">' +
+          '<span style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap;">' + (idx === v21ActiveIdx ? '▶ ' : '') + (idx + 1) + '. ' + v.title.replace(/</g, '&lt;') + '</span>' +
+          '<button type="button" class="vid-del" data-vdel="' + idx + '" title="Remove">✕</button></div>'
+        ).join('');
+        list.querySelectorAll('.vid-item').forEach(el => el.addEventListener('click', e => {
+          if (e.target.closest('.vid-del')) return;
+          v21ActiveIdx = Number(el.dataset.vidx); renderV21Video();
+        }));
+        list.querySelectorAll('.vid-del').forEach(btn => btn.addEventListener('click', e => {
+          e.stopPropagation();
+          v21Videos.splice(Number(btn.dataset.vdel), 1);
+          if (v21Videos.length === 0) v21ActiveIdx = -1;
+          else if (v21ActiveIdx >= v21Videos.length) v21ActiveIdx = v21Videos.length - 1;
+          renderV21Video();
+        }));
+      }
+    }
+
+    function handleAddVideo() {
+      const inp = g('inpVidUrl'); if (!inp) return;
+      const urlVal = (inp.value || '').trim(), errEl = g('videoErrMsg');
+      if (!urlVal) { if (errEl) errEl.textContent = v21Lang === 'en' ? 'Please paste a link first.' : 'Hãy dán link YouTube, Google Drive hoặc MP4 vào ô phía trên.'; inp.focus(); return; }
+      const parsed = parseVideoSource(urlVal);
+      if (!parsed) { if (errEl) errEl.textContent = v21Lang === 'en' ? 'Unsupported link format.' : 'Link chưa đúng định dạng YouTube, Shorts, Live, Google Drive hoặc MP4.'; return; }
+      if (errEl) errEl.textContent = '';
+      const rawTitle = (g('inpVidTitle') ? g('inpVidTitle').value : '').trim();
+      v21Videos.push({ title: rawTitle || ((v21Lang === 'en' ? 'Lecture Video #' : 'Video bài giảng #') + (v21Videos.length + 1)), url: parsed.cleanUrl });
+      v21ActiveIdx = v21Videos.length - 1;
+      if (g('inpVidTitle')) g('inpVidTitle').value = '';
+      inp.value = ''; renderV21Video();
+    }
+    if (g('btnAddVideo')) g('btnAddVideo').addEventListener('click', handleAddVideo);
+    if (g('inpVidUrl')) g('inpVidUrl').addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); handleAddVideo(); } });
+    if (g('inpVidTitle')) g('inpVidTitle').addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); handleAddVideo(); } });
+
+    if (g('btnExportHtmlWithVideo')) g('btnExportHtmlWithVideo').addEventListener('click', () => {
+      const serializedVideos = JSON.stringify(v21Videos);
+      const serializedWebhook = JSON.stringify(getActiveWebhookUrl());
+      const stripInjected = (s) => String(s || '').replace(new RegExp('<scr' + 'ipt[^>]*data-bard-client-injected[^>]*>[\\s\\S]*?<\\/' + 'script>', 'gi'), '');
+      const cleanHead = stripInjected(V21_ORIG_HEAD);
+      const updatedBody = stripInjected(V21_ORIG_BODY)
+        .replace(/const LESSON_VIDEOS\s*=\s*\[[\s\S]*?\];/, 'const LESSON_VIDEOS = ' + serializedVideos + ';')
+        .replace(/const DEFAULT_WEBHOOK_URL\s*=\s*["'][^"']*["'];/, 'const DEFAULT_WEBHOOK_URL = ' + serializedWebhook + ';');
+      const fullDoc = '<!DOCTYPE html>\n<html lang="' + v21Lang + '">\n<head>' + cleanHead + '<\/head>\n<body>' + updatedBody + '<\/body>\n<\/html>';
+      const blob = new Blob([fullDoc], { type: 'text/html;charset=utf-8' });
+      const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = V21_DOWNLOAD_NAME;
+      document.body.appendChild(a); a.click(); a.remove();
+      setTimeout(() => URL.revokeObjectURL(a.href), 1500);
+    });
+
+    // 5. VI/EN LANGUAGE SWITCH
+    function v21TranslateStr(s) {
+      let out = s;
+      for (let i = 0; i < V21_PHRASES.length; i++) {
+        const p = V21_PHRASES[i];
+        if (out.indexOf(p[0]) !== -1) out = out.split(p[0]).join(p[1]);
+      }
+      return out;
+    }
+    function v21WalkNodes(root, toEn) {
+      if (!root) return;
+      const skipSel = 'script, style, code, mjx-container, .topbar-lang, .vocab-en, .vocab-ipa, .vocab-vi, .vocab-def, #videoTitleEl, #videoSubEl, #vidPanelHead, #videoPlaylist, #videoErrMsg, .v21-vi-pane, .v21-en-pane';
+      const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, {
+        acceptNode(n) {
+          const p = n.parentElement;
+          if (!p || !n.nodeValue || !n.nodeValue.trim() || p.closest(skipSel)) return NodeFilter.FILTER_REJECT;
+          return NodeFilter.FILTER_ACCEPT;
+        }
+      });
+      const nodes = []; let cur;
+      while ((cur = walker.nextNode())) nodes.push(cur);
+      nodes.forEach(n => {
+        if (n.__v21Vi === undefined) n.__v21Vi = n.nodeValue;
+        n.nodeValue = toEn ? v21TranslateStr(n.__v21Vi) : n.__v21Vi;
+      });
+    }
+    function applyV21Language(lang) {
+      v21Lang = lang === 'en' ? 'en' : 'vi';
+      if (g('btnVI')) g('btnVI').classList.toggle('active', v21Lang === 'vi');
+      if (g('btnEN')) g('btnEN').classList.toggle('active', v21Lang === 'en');
+      try { localStorage.setItem('toan12_pref_lang', v21Lang); } catch (e) {}
+      if (h1El) h1El.innerHTML = v21Lang === 'en' ? V21_META.en_h1 : viH1Snap;
+      if (goalEl) goalEl.innerHTML = v21Lang === 'en' ? V21_META.en_goal : viGoalSnap;
+      if (sgkDual) {
+        sgkDual.viPane.style.display = v21Lang === 'en' ? 'none' : '';
+        sgkDual.enPane.style.display = v21Lang === 'en' ? '' : 'none';
+        if (v21Lang === 'en' && !sgkDual.typesetDone) { sgkDual.typesetDone = true; v21Typeset(sgkDual.enPane); }
+      }
+      if (theoryDual) {
+        theoryDual.viPane.style.display = v21Lang === 'en' ? 'none' : '';
+        theoryDual.enPane.style.display = v21Lang === 'en' ? '' : 'none';
+        if (v21Lang === 'en' && !theoryDual.typesetDone) { theoryDual.typesetDone = true; v21Typeset(theoryDual.enPane); }
+      }
+      v21WalkNodes(document.body, v21Lang === 'en');
+      renderV21Video();
+      refreshWebhookBadge();
+    }
+    if (g('btnVI')) g('btnVI').addEventListener('click', () => applyV21Language('vi'));
+    if (g('btnEN')) g('btnEN').addEventListener('click', () => applyV21Language('en'));
+
+    initSheetsWebhookUI();
+    renderV21Video();
+    try { if (localStorage.getItem('toan12_pref_lang') === 'en') applyV21Language('en'); } catch (e) {}
+  })();
+  </script></body>
+</html>
